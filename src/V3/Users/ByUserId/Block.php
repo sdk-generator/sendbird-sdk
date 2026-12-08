@@ -20,9 +20,9 @@ final class Block extends \SendbirdSDK\SendbirdPlatformSDK
      * Type: string
      * Description: Specifies the unique ID of the target user.
      */
-    public static function get(string $user_id, ?\SendbirdSDK\GetParams\V3\Users\ByUserId\Block $params = null): \SendbirdSDK\DTOs\ListBlockedUsersResponse
+    public static function get(string $user_id, ?\SendbirdSDK\Params\Query\V3\Users\ByUserId\Block\Get $query = null, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Block\Get $headers = null): \SendbirdSDK\DTOs\ListBlockedUsersResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Block::class)->get($user_id, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Block::class)->get($user_id, $query, $headers);
     }
 
     /** POST /v3/users/{user_id}/block [operationId: blockAUser] */
@@ -43,9 +43,9 @@ final class Block extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/moderation/blocking-users/block-users#1-block-users](https://sendbird.com/docs/chat/platform-api/v3/moderation/blocking-users/block-users#1-block-users)
      */
-    public static function post(string $user_id, ?\SendbirdSDK\PostParams\V3\Users\ByUserId\Block $params = null): \SendbirdSDK\DTOs\BlockAUserResponse
+    public static function post(string $user_id, \SendbirdSDK\DTOs\BlockAUserRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Block\Post $headers = null): \SendbirdSDK\DTOs\BlockAUserResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Block::class)->post($user_id, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Block::class)->post($user_id, $body, $headers);
     }
 
     /** DELETE /v3/users/{user_id}/block/{target_id} [operationId: unblockAUser] */
@@ -58,8 +58,8 @@ final class Block extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * https://sendbird.com/docs/chat/platform-api/v3/moderation/blocking-users/unblock-a-user#1-unblock-a-user
      */
-    public static function deleteByTargetId(\SendbirdSDK\PathParams\V3\Users\ByUserId\Block\ByTargetId $identifier, ?\SendbirdSDK\DeleteParams\V3\Users\ByUserId\Block\ByTargetId $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function deleteByTargetId(\SendbirdSDK\PathParams\V3\Users\ByUserId\Block\ByTargetId $identifier, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Block\ByTargetId\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Block::class)->deleteByTargetId($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Block::class)->deleteByTargetId($identifier, $headers);
     }
 }

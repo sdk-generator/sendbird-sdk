@@ -22,8 +22,8 @@ final class MyGroupChannels extends \SendbirdSDK\SendbirdPlatformSDK
      * Type: string
      * Description: Specifies the unique ID of the target user.
      */
-    public static function get(string $user_id, \SendbirdSDK\GetParams\V3\Users\ByUserId\MyGroupChannels $params): \SendbirdSDK\DTOs\ListMyGroupChannelsResponse
+    public static function get(string $user_id, ?\SendbirdSDK\Params\Query\V3\Users\ByUserId\MyGroupChannels\Get $query = null, ?\SendbirdSDK\Headers\V3\Users\ByUserId\MyGroupChannels\Get $headers = null): \SendbirdSDK\DTOs\ListMyGroupChannelsResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\MyGroupChannels::class)->get($user_id, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\MyGroupChannels::class)->get($user_id, $query, $headers);
     }
 }

@@ -16,8 +16,8 @@ final class MarkAsRead extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * https://sendbird.com/docs/chat/platform-api/v3/message/read-receipts/mark-all-messages-as-read-message#1-mark-all-messages-as-read
      */
-    public static function put(string $channel_url, ?\SendbirdSDK\PutParams\V3\GroupChannels\ByChannelUrl\Messages\MarkAsRead $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function put(string $channel_url, \SendbirdSDK\DTOs\MarkChannelMessagesAsReadRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Messages\MarkAsRead\Put $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Messages\MarkAsRead::class)->put($channel_url, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Messages\MarkAsRead::class)->put($channel_url, $body, $headers);
     }
 }

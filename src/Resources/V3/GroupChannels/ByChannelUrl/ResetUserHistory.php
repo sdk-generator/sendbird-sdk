@@ -31,10 +31,10 @@ final class ResetUserHistory extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/reset-chat-history#1-reset-chat-history
      */
-    public function put(string $channel_url, ?\SendbirdSDK\PutParams\V3\GroupChannels\ByChannelUrl\ResetUserHistory $params = null): \SendbirdSDK\DTOs\ResetChatHistoryResponse
+    public function put(string $channel_url, \SendbirdSDK\DTOs\ResetChatHistoryRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\ResetUserHistory\Put $headers = null): \SendbirdSDK\DTOs\ResetChatHistoryResponse
     {
         /** @var \SendbirdSDK\DTOs\ResetChatHistoryResponse $result */
-        $result = $this->executeArguments(self::operation(self::PUT), path: ['channel_url' => $channel_url], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['channel_url' => $channel_url], body: $body, headers: $headers);
         return $result;
     }
 }

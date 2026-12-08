@@ -18,9 +18,9 @@ final class CountPreference extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-unread-count/get-count-preference-of-a-channel#1-get-count-preference-of-a-channel
      */
-    public static function getByChannelUrl(\SendbirdSDK\PathParams\V3\Users\ByUserId\CountPreference\ByChannelUrl $identifier, ?\SendbirdSDK\GetParams\V3\Users\ByUserId\CountPreference\ByChannelUrl $params = null): \SendbirdSDK\DTOs\View\CountPreferenceOfAChannel\Response
+    public static function getByChannelUrl(\SendbirdSDK\PathParams\V3\Users\ByUserId\CountPreference\ByChannelUrl $identifier, ?\SendbirdSDK\Headers\V3\Users\ByUserId\CountPreference\ByChannelUrl\Get $headers = null): \SendbirdSDK\DTOs\View\CountPreferenceOfAChannel\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\CountPreference::class)->getByChannelUrl($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\CountPreference::class)->getByChannelUrl($identifier, $headers);
     }
 
     /** PUT /v3/users/{user_id}/count_preference/{channel_url} [operationId: updateCountPreferenceOfAChannel] */
@@ -35,8 +35,8 @@ final class CountPreference extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-unread-count/update-count-preference-of-a-channel#1-update-count-preference-of-a-channel
      */
-    public static function putByChannelUrl(\SendbirdSDK\PathParams\V3\Users\ByUserId\CountPreference\ByChannelUrl $identifier, ?\SendbirdSDK\PutParams\V3\Users\ByUserId\CountPreference\ByChannelUrl $params = null): \SendbirdSDK\DTOs\Update\CountPreferenceOfChannelByUrl\Response
+    public static function putByChannelUrl(\SendbirdSDK\PathParams\V3\Users\ByUserId\CountPreference\ByChannelUrl $identifier, \SendbirdSDK\DTOs\Update\CountPreferenceOfAChannel\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\CountPreference\ByChannelUrl\Put $headers = null): \SendbirdSDK\DTOs\Update\CountPreferenceOfChannelByUrl\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\CountPreference::class)->putByChannelUrl($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\CountPreference::class)->putByChannelUrl($identifier, $body, $headers);
     }
 }

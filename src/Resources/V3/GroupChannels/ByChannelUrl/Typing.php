@@ -31,10 +31,10 @@ final class Typing extends \SendbirdSDK\Client
      * Type: string
      * Description: Specifies the URL of the channel to set typing indicators.
      */
-    public function delete(string $channel_url, ?\SendbirdSDK\DeleteParams\V3\GroupChannels\ByChannelUrl\Typing $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function delete(string $channel_url, \SendbirdSDK\DTOs\StartTypingIndicatorsRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Typing\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), path: ['channel_url' => $channel_url], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['channel_url' => $channel_url], body: $body, headers: $headers);
         return $result;
     }
 
@@ -65,10 +65,10 @@ final class Typing extends \SendbirdSDK\Client
      * Type: string
      * Description: Specifies the URL of the channel to set typing indicators.
      */
-    public function post(string $channel_url, ?\SendbirdSDK\PostParams\V3\GroupChannels\ByChannelUrl\Typing $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function post(string $channel_url, \SendbirdSDK\DTOs\StartTypingIndicatorsRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Typing\Post $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['channel_url' => $channel_url], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['channel_url' => $channel_url], body: $body, headers: $headers);
         return $result;
     }
 }

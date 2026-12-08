@@ -28,8 +28,8 @@ final class Migration extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * https://sendbird.com/docs/chat/platform-api/v3/message/migration/migrate-messages#1-migrate-messages
      */
-    public static function postByTargetChannelUrl(string $target_channel_url, ?\SendbirdSDK\PostParams\V3\Migration\ByTargetChannelUrl $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function postByTargetChannelUrl(string $target_channel_url, \SendbirdSDK\DTOs\MigrateMessages\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Migration\ByTargetChannelUrl\Post $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Migration::class)->postByTargetChannelUrl($target_channel_url, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Migration::class)->postByTargetChannelUrl($target_channel_url, $body, $headers);
     }
 }

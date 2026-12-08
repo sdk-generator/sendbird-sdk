@@ -27,10 +27,13 @@ final class MyGroupChannels extends \SendbirdSDK\Client
      * Type: string
      * Description: Specifies the unique ID of the target user.
      */
-    public function get(string $user_id, \SendbirdSDK\GetParams\V3\Users\ByUserId\MyGroupChannels $params): \SendbirdSDK\DTOs\ListMyGroupChannelsResponse
+    public function get(string $user_id, ?\SendbirdSDK\Params\Query\V3\Users\ByUserId\MyGroupChannels\Get $query = null, ?\SendbirdSDK\Headers\V3\Users\ByUserId\MyGroupChannels\Get $headers = null): \SendbirdSDK\DTOs\ListMyGroupChannelsResponse
     {
+        if ($headers === null) {
+            throw new \InvalidArgumentException('Required header parameters are absent.');
+        }
         /** @var \SendbirdSDK\DTOs\ListMyGroupChannelsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['user_id' => $user_id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['user_id' => $user_id], query: $query, headers: $headers);
         return $result;
     }
 }

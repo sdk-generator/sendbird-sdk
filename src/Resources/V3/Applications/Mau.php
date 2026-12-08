@@ -24,10 +24,10 @@ final class Mau extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/statistics/daus-and-maus/get-number-of-monthly-active-users#1-get-number-of-monthly-active-users](https://sendbird.com/docs/chat/platform-api/v3/statistics/daus-and-maus/get-number-of-monthly-active-users#1-get-number-of-monthly-active-users)
      */
-    public function get(?\SendbirdSDK\GetParams\V3\Applications\Mau $params = null): \SendbirdSDK\DTOs\View\NumberOfMonthlyActiveUsers\Response
+    public function get(?\SendbirdSDK\Params\Query\V3\Applications\Mau\Get $query = null, ?\SendbirdSDK\Headers\V3\Applications\Mau\Get $headers = null): \SendbirdSDK\DTOs\View\NumberOfMonthlyActiveUsers\Response
     {
         /** @var \SendbirdSDK\DTOs\View\NumberOfMonthlyActiveUsers\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query, headers: $headers);
         return $result;
     }
 }

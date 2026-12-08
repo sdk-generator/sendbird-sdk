@@ -21,10 +21,10 @@ final class ByTokenType extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-device-tokens/remove-a-registration-or-device-token-from-an-owner#1-remove-a-registration-or-device-token-from-an-owner
      */
-    public function deleteByToken(\SendbirdSDK\PathParams\V3\Push\DeviceTokens\ByTokenType\ByToken $identifier, ?\SendbirdSDK\DeleteParams\V3\Push\DeviceTokens\ByTokenType\ByToken $params = null): \SendbirdSDK\Collections\V3\Push\DeviceTokens\ByTokenType\ByToken\Delete\ByTokenTypeByTokenCollection
+    public function deleteByToken(\SendbirdSDK\PathParams\V3\Push\DeviceTokens\ByTokenType\ByToken $identifier, ?\SendbirdSDK\Headers\V3\Push\DeviceTokens\ByTokenType\ByToken\Delete $headers = null): \SendbirdSDK\Collections\V3\Push\DeviceTokens\ByTokenType\ByToken\Delete\ByTokenTypeByTokenCollection
     {
         /** @var \SendbirdSDK\Collections\V3\Push\DeviceTokens\ByTokenType\ByToken\Delete\ByTokenTypeByTokenCollection $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_TOKEN), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_TOKEN), path: $identifier, headers: $headers);
         return $result;
     }
 
@@ -44,10 +44,10 @@ final class ByTokenType extends \SendbirdSDK\Client
      * https://sendbird.com/docs/chat/v3/platform-api/guides/user#2-view-who-owns-a-registration-or-device-token
      * ----------------------------
      */
-    public function getByToken(\SendbirdSDK\PathParams\V3\Push\DeviceTokens\ByTokenType\ByToken $identifier, ?\SendbirdSDK\GetParams\V3\Push\DeviceTokens\ByTokenType\ByToken $params = null): \SendbirdSDK\Collections\V3\Push\DeviceTokens\ByTokenType\ByToken\Delete\ByTokenTypeByTokenCollection
+    public function getByToken(\SendbirdSDK\PathParams\V3\Push\DeviceTokens\ByTokenType\ByToken $identifier, ?\SendbirdSDK\Headers\V3\Push\DeviceTokens\ByTokenType\ByToken\Get $headers = null): \SendbirdSDK\Collections\V3\Push\DeviceTokens\ByTokenType\ByToken\Delete\ByTokenTypeByTokenCollection
     {
         /** @var \SendbirdSDK\Collections\V3\Push\DeviceTokens\ByTokenType\ByToken\Delete\ByTokenTypeByTokenCollection $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_TOKEN), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_TOKEN), path: $identifier, headers: $headers);
         return $result;
     }
 }

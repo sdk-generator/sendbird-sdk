@@ -19,8 +19,8 @@ final class Dau extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/statistics/daus-and-maus/get-number-of-daily-active-users#1-get-number-of-daily-active-users](https://sendbird.com/docs/chat/platform-api/v3/statistics/daus-and-maus/get-number-of-daily-active-users#1-get-number-of-daily-active-users)
      */
-    public static function get(?\SendbirdSDK\GetParams\V3\Applications\Dau $params = null): \SendbirdSDK\DTOs\View\NumberOfDailyActiveUsers\Response
+    public static function get(?\SendbirdSDK\Params\Query\V3\Applications\Dau\Get $query = null, ?\SendbirdSDK\Headers\V3\Applications\Dau\Get $headers = null): \SendbirdSDK\DTOs\View\NumberOfDailyActiveUsers\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Applications\Dau::class)->get($params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Applications\Dau::class)->get($query, $headers);
     }
 }

@@ -20,8 +20,8 @@ final class Send extends \SendbirdSDK\SendbirdPlatformSDK
      * Type: string
      * Description: Specifies the ID of the bot to send a message.
      */
-    public static function post(string $bot_userid, ?\SendbirdSDK\PostParams\V3\Bots\ByBotUserid\Send $params = null): \SendbirdSDK\DTOs\Send\ABotMessage\Response
+    public static function post(string $bot_userid, \SendbirdSDK\DTOs\Send\ABotMessage\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Send\Post $headers = null): \SendbirdSDK\DTOs\Send\ABotMessage\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Bots\ByBotUserid\Send::class)->post($bot_userid, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Bots\ByBotUserid\Send::class)->post($bot_userid, $body, $headers);
     }
 }

@@ -27,10 +27,10 @@ final class Announcements extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/message/announcements/create-an-announcement#1-create-an-announcement](https://sendbird.com/docs/chat/platform-api/v3/message/announcements/create-an-announcement#1-create-an-announcement)
      */
-    public function post(?\SendbirdSDK\PostParams\V3\Announcements $params = null): \SendbirdSDK\DTOs\ScheduleAnAnnouncement\Response
+    public function post(\SendbirdSDK\DTOs\ScheduleAnAnnouncement\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Announcements\Post $headers = null): \SendbirdSDK\DTOs\ScheduleAnAnnouncement\Response
     {
         /** @var \SendbirdSDK\DTOs\ScheduleAnAnnouncement\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body, headers: $headers);
         return $result;
     }
 }

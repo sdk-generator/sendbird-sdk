@@ -16,9 +16,9 @@ final class ChannelInvitationPreference extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/get-channel-invitation-preference#1-get-channel-invitation-preference](https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/get-channel-invitation-preference#1-get-channel-invitation-preference)
      */
-    public static function get(string $user_id, ?\SendbirdSDK\GetParams\V3\Users\ByUserId\ChannelInvitationPreference $params = null): \SendbirdSDK\DTOs\Get\ChannelInvitationPreference\Response
+    public static function get(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\ChannelInvitationPreference\Get $headers = null): \SendbirdSDK\DTOs\Get\ChannelInvitationPreference\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\ChannelInvitationPreference::class)->get($user_id, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\ChannelInvitationPreference::class)->get($user_id, $headers);
     }
 
     /** PUT /v3/users/{user_id}/channel_invitation_preference [operationId: updateChannelInvitationPreference] */
@@ -31,8 +31,8 @@ final class ChannelInvitationPreference extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/update-channel-invitation-preference#1-update-channel-invitation-preference
      */
-    public static function put(string $user_id, ?\SendbirdSDK\PutParams\V3\Users\ByUserId\ChannelInvitationPreference $params = null): \SendbirdSDK\DTOs\Update\ChannelInvitationPreference\Response
+    public static function put(string $user_id, \SendbirdSDK\DTOs\Update\ChannelInvitationPreference\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\ChannelInvitationPreference\Put $headers = null): \SendbirdSDK\DTOs\Update\ChannelInvitationPreference\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\ChannelInvitationPreference::class)->put($user_id, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\ChannelInvitationPreference::class)->put($user_id, $body, $headers);
     }
 }

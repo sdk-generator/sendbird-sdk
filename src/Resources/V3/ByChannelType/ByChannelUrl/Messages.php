@@ -30,10 +30,13 @@ final class Messages extends \SendbirdSDK\Client
      * Type: string
      * Description: Specifies the URL of the channel to retrieve a list of past messages.
      */
-    public function get(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages $identifier, \SendbirdSDK\GetParams\V3\ByChannelType\ByChannelUrl\Messages $params): \SendbirdSDK\DTOs\ListMessagesResponse
+    public function get(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages $identifier, ?\SendbirdSDK\Params\Query\V3\ByChannelType\ByChannelUrl\Messages\Get $query = null, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Messages\Get $headers = null): \SendbirdSDK\DTOs\ListMessagesResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \SendbirdSDK\DTOs\ListMessagesResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: $identifier, query: $query, headers: $headers);
         return $result;
     }
 
@@ -60,10 +63,10 @@ final class Messages extends \SendbirdSDK\Client
      * https://sendbird.com/docs/chat/platform-api/v3/message/messaging-basics/send-a-message#1-send-a-message
      * ----------------------------
      */
-    public function post(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages $identifier, ?\SendbirdSDK\PostParams\V3\ByChannelType\ByChannelUrl\Messages $params = null): \SendbirdSDK\DTOs\Sendbird\Message\Response
+    public function post(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages $identifier, \SendbirdSDK\DTOs\Send\AMessage\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Messages\Post $headers = null): \SendbirdSDK\DTOs\Sendbird\Message\Response
     {
         /** @var \SendbirdSDK\DTOs\Sendbird\Message\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, body: $body, headers: $headers);
         return $result;
     }
 
@@ -83,10 +86,10 @@ final class Messages extends \SendbirdSDK\Client
      * https://sendbird.com/docs/chat/platform-api/v3/message/messaging-basics/delete-a-message#1-delete-a-message
      * ----------------------------
      */
-    public function deleteByMessageId(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId $identifier, ?\SendbirdSDK\DeleteParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function deleteByMessageId(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId $identifier, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_MESSAGE_ID), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_MESSAGE_ID), path: $identifier, headers: $headers);
         return $result;
     }
 
@@ -116,10 +119,10 @@ final class Messages extends \SendbirdSDK\Client
      *      Type: long
      *      Description: Specifies the unique ID of the message to retrieve.
      */
-    public function getByMessageId(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId $identifier, ?\SendbirdSDK\GetParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId $params = null): \SendbirdSDK\DTOs\Sendbird\Message\Response
+    public function getByMessageId(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId $identifier, ?\SendbirdSDK\Params\Query\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\Get $query = null, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\Get $headers = null): \SendbirdSDK\DTOs\Sendbird\Message\Response
     {
         /** @var \SendbirdSDK\DTOs\Sendbird\Message\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_MESSAGE_ID), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_MESSAGE_ID), path: $identifier, query: $query, headers: $headers);
         return $result;
     }
 
@@ -145,10 +148,10 @@ final class Messages extends \SendbirdSDK\Client
      * https://sendbird.com/docs/chat/platform-api/v3/message/messaging-basics/update-a-message#1-update-a-message
      * ----------------------------
      */
-    public function putByMessageId(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId $identifier, ?\SendbirdSDK\PutParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId $params = null): \SendbirdSDK\DTOs\Sendbird\Message\Response
+    public function putByMessageId(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId $identifier, \SendbirdSDK\DTOs\Update\AMessage\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\Put $headers = null): \SendbirdSDK\DTOs\Sendbird\Message\Response
     {
         /** @var \SendbirdSDK\DTOs\Sendbird\Message\Response $result */
-        $result = $this->executeArguments(self::operation(self::PUT_BY_MESSAGE_ID), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_MESSAGE_ID), path: $identifier, body: $body, headers: $headers);
         return $result;
     }
 }

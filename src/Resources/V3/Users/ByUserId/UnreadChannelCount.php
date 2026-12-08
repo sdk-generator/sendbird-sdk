@@ -21,10 +21,10 @@ final class UnreadChannelCount extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-unread-count/get-number-of-channels-with-unread-messages#1-get-number-of-channels-with-unread-messages
      */
-    public function get(string $user_id, ?\SendbirdSDK\GetParams\V3\Users\ByUserId\UnreadChannelCount $params = null): \SendbirdSDK\DTOs\View\NumberOfChannelsWithUnreadMessages\Response
+    public function get(string $user_id, ?\SendbirdSDK\Params\Query\V3\Users\ByUserId\UnreadChannelCount\Get $query = null, ?\SendbirdSDK\Headers\V3\Users\ByUserId\UnreadChannelCount\Get $headers = null): \SendbirdSDK\DTOs\View\NumberOfChannelsWithUnreadMessages\Response
     {
         /** @var \SendbirdSDK\DTOs\View\NumberOfChannelsWithUnreadMessages\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['user_id' => $user_id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['user_id' => $user_id], query: $query, headers: $headers);
         return $result;
     }
 }

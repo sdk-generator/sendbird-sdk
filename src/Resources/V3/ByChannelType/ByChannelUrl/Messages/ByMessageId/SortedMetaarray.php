@@ -22,10 +22,10 @@ final class SortedMetaarray extends \SendbirdSDK\Client
      * https://sendbird.com/docs/chat/platform-api/v3/message/messaging-basics/message-remove-metadata#1-remove-metadata
      * ----------------------------
      */
-    public function delete(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $identifier, ?\SendbirdSDK\DeleteParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function delete(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $identifier, ?\SendbirdSDK\Params\Query\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray\Delete $query = null, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: $identifier, query: $query, headers: $headers);
         return $result;
     }
 
@@ -51,10 +51,10 @@ final class SortedMetaarray extends \SendbirdSDK\Client
      * https://sendbird.com/docs/chat/platform-api/v3/message/messaging-basics/message-add-metadata#1-add-metadata
      * ----------------------------
      */
-    public function post(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $identifier, ?\SendbirdSDK\PostParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $params = null): \SendbirdSDK\DTOs\Add\ExtraDataToAMessage\Response
+    public function post(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $identifier, \SendbirdSDK\DTOs\Add\ExtraDataToAMessage\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray\Post $headers = null): \SendbirdSDK\DTOs\Add\ExtraDataToAMessage\Response
     {
         /** @var \SendbirdSDK\DTOs\Add\ExtraDataToAMessage\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, body: $body, headers: $headers);
         return $result;
     }
 
@@ -80,10 +80,10 @@ final class SortedMetaarray extends \SendbirdSDK\Client
      * https://sendbird.com/docs/chat/platform-api/v3/message/messaging-basics/message-update-metadata#1-update-metadata
      * ----------------------------
      */
-    public function put(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $identifier, ?\SendbirdSDK\PutParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $params = null): \SendbirdSDK\DTOs\Update\ExtraDataInAMessage\Response
+    public function put(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $identifier, \SendbirdSDK\DTOs\Update\ExtraDataInAMessage\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray\Put $headers = null): \SendbirdSDK\DTOs\Update\ExtraDataInAMessage\Response
     {
         /** @var \SendbirdSDK\DTOs\Update\ExtraDataInAMessage\Response $result */
-        $result = $this->executeArguments(self::operation(self::PUT), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), path: $identifier, body: $body, headers: $headers);
         return $result;
     }
 }

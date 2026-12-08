@@ -19,8 +19,8 @@ final class Token extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-session-tokens/issue-a-session-token#1-issue-a-session-token
      */
-    public static function post(string $user_id, ?\SendbirdSDK\PostParams\V3\Users\ByUserId\Token $params = null): \SendbirdSDK\DTOs\Create\UserToken\Response
+    public static function post(string $user_id, \SendbirdSDK\DTOs\Create\UserToken\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Token\Post $headers = null): \SendbirdSDK\DTOs\Create\UserToken\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Token::class)->post($user_id, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Token::class)->post($user_id, $body, $headers);
     }
 }

@@ -28,10 +28,10 @@ final class Leave extends \SendbirdSDK\Client
      * https://sendbird.com/docs/chat/v3/platform-api/guides/group-channel#2-leave-a-channel
      * ----------------------------
      */
-    public function put(string $channel_url, ?\SendbirdSDK\PutParams\V3\GroupChannels\ByChannelUrl\Leave $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function put(string $channel_url, \SendbirdSDK\DTOs\LeaveAChannelRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Leave\Put $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::PUT), path: ['channel_url' => $channel_url], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['channel_url' => $channel_url], body: $body, headers: $headers);
         return $result;
     }
 }

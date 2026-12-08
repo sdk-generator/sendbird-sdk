@@ -19,8 +19,8 @@ final class Accept extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/channel/inviting-a-user/accept-an-invitation-channel#1-accept-an-invitation](https://sendbird.com/docs/chat/platform-api/v3/channel/inviting-a-user/accept-an-invitation-channel#1-accept-an-invitation)
      */
-    public static function put(string $channel_url, ?\SendbirdSDK\PutParams\V3\GroupChannels\ByChannelUrl\Accept $params = null): \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail
+    public static function put(string $channel_url, \SendbirdSDK\DTOs\AcceptAnInvitationRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Accept\Put $headers = null): \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Accept::class)->put($channel_url, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Accept::class)->put($channel_url, $body, $headers);
     }
 }

@@ -33,10 +33,10 @@ final class Leave extends \SendbirdSDK\Client
      * Type: string
      * Description: Specifies the unique ID of the user to leave all joined group channels.
      */
-    public function put(string $user_id, ?\SendbirdSDK\PutParams\V3\Users\ByUserId\MyGroupChannels\Leave $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function put(string $user_id, \SendbirdSDK\DTOs\LeaveMyGroupChannelsRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\MyGroupChannels\Leave\Put $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::PUT), path: ['user_id' => $user_id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['user_id' => $user_id], body: $body, headers: $headers);
         return $result;
     }
 }

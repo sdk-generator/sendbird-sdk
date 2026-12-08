@@ -17,8 +17,8 @@ final class Leave extends \SendbirdSDK\SendbirdPlatformSDK
      * https://sendbird.com/docs/chat/v3/platform-api/guides/group-channel#2-leave-a-channel
      * ----------------------------
      */
-    public static function put(string $channel_url, ?\SendbirdSDK\PutParams\V3\GroupChannels\ByChannelUrl\Leave $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function put(string $channel_url, \SendbirdSDK\DTOs\LeaveAChannelRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Leave\Put $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Leave::class)->put($channel_url, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Leave::class)->put($channel_url, $body, $headers);
     }
 }

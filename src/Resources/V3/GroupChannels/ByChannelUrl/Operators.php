@@ -25,10 +25,13 @@ final class Operators extends \SendbirdSDK\Client
      * Type: string
      * Description: Specifies the URL of the channel to cancel the registration of operators.
      */
-    public function delete(string $channel_url, \SendbirdSDK\DeleteParams\V3\GroupChannels\ByChannelUrl\Operators $params): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function delete(string $channel_url, ?\SendbirdSDK\Params\Query\V3\GroupChannels\ByChannelUrl\Operators\Delete $query = null, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Operators\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), path: ['channel_url' => $channel_url], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['channel_url' => $channel_url], query: $query, headers: $headers);
         return $result;
     }
 
@@ -51,10 +54,10 @@ final class Operators extends \SendbirdSDK\Client
      * Type: string
      * Description: Specifies the URL of the channel to retrieve a list of operators.
      */
-    public function get(string $channel_url, ?\SendbirdSDK\GetParams\V3\GroupChannels\ByChannelUrl\Operators $params = null): \SendbirdSDK\DTOs\ListOperatorsResponse
+    public function get(string $channel_url, ?\SendbirdSDK\Params\Query\V3\GroupChannels\ByChannelUrl\Operators\Get $query = null, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Operators\Get $headers = null): \SendbirdSDK\DTOs\ListOperatorsResponse
     {
         /** @var \SendbirdSDK\DTOs\ListOperatorsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['channel_url' => $channel_url], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['channel_url' => $channel_url], query: $query, headers: $headers);
         return $result;
     }
 
@@ -79,10 +82,10 @@ final class Operators extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/assigning-a-user-role/register-operators-to-a-group-channel#1-register-operators-to-a-group-channel
      */
-    public function post(string $channel_url, ?\SendbirdSDK\PostParams\V3\GroupChannels\ByChannelUrl\Operators $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function post(string $channel_url, \SendbirdSDK\DTOs\RegisterOperatorsToAGroupChannelRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Operators\Post $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['channel_url' => $channel_url], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['channel_url' => $channel_url], body: $body, headers: $headers);
         return $result;
     }
 }

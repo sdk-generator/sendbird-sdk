@@ -33,10 +33,10 @@ final class PushPreference extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/reset-push-notification-preferences#1-reset-push-notification-preferences](https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/reset-push-notification-preferences#1-reset-push-notification-preferences)
      */
-    public function delete(string $user_id, ?\SendbirdSDK\DeleteParams\V3\Users\ByUserId\PushPreference $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function delete(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\PushPreference\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), path: ['user_id' => $user_id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['user_id' => $user_id], headers: $headers);
         return $result;
     }
 
@@ -58,10 +58,10 @@ final class PushPreference extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/get-push-notification-preferences#1-get-push-notification-preferences](https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/get-push-notification-preferences#1-get-push-notification-preferences)
      */
-    public function get(string $user_id, ?\SendbirdSDK\GetParams\V3\Users\ByUserId\PushPreference $params = null): \SendbirdSDK\DTOs\View\PushPreferences\Response
+    public function get(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\PushPreference\Get $headers = null): \SendbirdSDK\DTOs\View\PushPreferences\Response
     {
         /** @var \SendbirdSDK\DTOs\View\PushPreferences\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: ['user_id' => $user_id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: ['user_id' => $user_id], headers: $headers);
         return $result;
     }
 
@@ -89,10 +89,10 @@ final class PushPreference extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/update-push-notification-preferences#1-update-push-notification-preferences](https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/update-push-notification-preferences#1-update-push-notification-preferences)
      */
-    public function put(string $user_id, ?\SendbirdSDK\PutParams\V3\Users\ByUserId\PushPreference $params = null): \SendbirdSDK\DTOs\Update\PushPreferences\Response
+    public function put(string $user_id, \SendbirdSDK\DTOs\Update\PushPreferences\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\PushPreference\Put $headers = null): \SendbirdSDK\DTOs\Update\PushPreferences\Response
     {
         /** @var \SendbirdSDK\DTOs\Update\PushPreferences\Response $result */
-        $result = $this->executeArguments(self::operation(self::PUT), path: ['user_id' => $user_id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['user_id' => $user_id], body: $body, headers: $headers);
         return $result;
     }
 
@@ -114,10 +114,10 @@ final class PushPreference extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/get-push-notification-preferences-for-a-channel#1-get-push-notification-preferences-for-a-channel](https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/get-push-notification-preferences-for-a-channel#1-get-push-notification-preferences-for-a-channel)
      */
-    public function getByChannelUrl(\SendbirdSDK\PathParams\V3\Users\ByUserId\PushPreference\ByChannelUrl $identifier, ?\SendbirdSDK\GetParams\V3\Users\ByUserId\PushPreference\ByChannelUrl $params = null): \SendbirdSDK\DTOs\View\PushPreferencesForAChannel\Response
+    public function getByChannelUrl(\SendbirdSDK\PathParams\V3\Users\ByUserId\PushPreference\ByChannelUrl $identifier, ?\SendbirdSDK\Headers\V3\Users\ByUserId\PushPreference\ByChannelUrl\Get $headers = null): \SendbirdSDK\DTOs\View\PushPreferencesForAChannel\Response
     {
         /** @var \SendbirdSDK\DTOs\View\PushPreferencesForAChannel\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_CHANNEL_URL), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_CHANNEL_URL), path: $identifier, headers: $headers);
         return $result;
     }
 
@@ -145,10 +145,10 @@ final class PushPreference extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/update-push-notification-preferences-for-a-channel#1-update-push-notification-preferences-for-a-channel](https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/update-push-notification-preferences-for-a-channel#1-update-push-notification-preferences-for-a-channel)
      */
-    public function putByChannelUrl(\SendbirdSDK\PathParams\V3\Users\ByUserId\PushPreference\ByChannelUrl $identifier, ?\SendbirdSDK\PutParams\V3\Users\ByUserId\PushPreference\ByChannelUrl $params = null): \SendbirdSDK\DTOs\Update\PushPreferencesForAChannel\Response
+    public function putByChannelUrl(\SendbirdSDK\PathParams\V3\Users\ByUserId\PushPreference\ByChannelUrl $identifier, \SendbirdSDK\DTOs\Update\PushPreferencesForAChannel\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\PushPreference\ByChannelUrl\Put $headers = null): \SendbirdSDK\DTOs\Update\PushPreferencesForAChannel\Response
     {
         /** @var \SendbirdSDK\DTOs\Update\PushPreferencesForAChannel\Response $result */
-        $result = $this->executeArguments(self::operation(self::PUT_BY_CHANNEL_URL), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_CHANNEL_URL), path: $identifier, body: $body, headers: $headers);
         return $result;
     }
 }
