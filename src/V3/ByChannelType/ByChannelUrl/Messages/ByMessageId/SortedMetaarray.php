@@ -17,9 +17,9 @@ final class SortedMetaarray extends \SendbirdSDK\SendbirdPlatformSDK
      * https://sendbird.com/docs/chat/platform-api/v3/message/messaging-basics/message-remove-metadata#1-remove-metadata
      * ----------------------------
      */
-    public static function delete(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $identifier, ?\SendbirdSDK\DeleteParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function delete(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $identifier, ?\SendbirdSDK\Params\Query\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray\Delete $query = null, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray::class)->delete($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray::class)->delete($identifier, $query, $headers);
     }
 
     /** POST /v3/{channel_type}/{channel_url}/messages/{message_id}/sorted_metaarray [operationId: addExtraDataToAMessage] */
@@ -33,9 +33,9 @@ final class SortedMetaarray extends \SendbirdSDK\SendbirdPlatformSDK
      * https://sendbird.com/docs/chat/platform-api/v3/message/messaging-basics/message-add-metadata#1-add-metadata
      * ----------------------------
      */
-    public static function post(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $identifier, ?\SendbirdSDK\PostParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $params = null): \SendbirdSDK\DTOs\Add\ExtraDataToAMessage\Response
+    public static function post(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $identifier, \SendbirdSDK\DTOs\Add\ExtraDataToAMessage\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray\Post $headers = null): \SendbirdSDK\DTOs\Add\ExtraDataToAMessage\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray::class)->post($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray::class)->post($identifier, $body, $headers);
     }
 
     /** PUT /v3/{channel_type}/{channel_url}/messages/{message_id}/sorted_metaarray [operationId: updateExtraDataInAMessage] */
@@ -49,8 +49,8 @@ final class SortedMetaarray extends \SendbirdSDK\SendbirdPlatformSDK
      * https://sendbird.com/docs/chat/platform-api/v3/message/messaging-basics/message-update-metadata#1-update-metadata
      * ----------------------------
      */
-    public static function put(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $identifier, ?\SendbirdSDK\PutParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $params = null): \SendbirdSDK\DTOs\Update\ExtraDataInAMessage\Response
+    public static function put(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $identifier, \SendbirdSDK\DTOs\Update\ExtraDataInAMessage\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray\Put $headers = null): \SendbirdSDK\DTOs\Update\ExtraDataInAMessage\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray::class)->put($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray::class)->put($identifier, $body, $headers);
     }
 }

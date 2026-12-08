@@ -29,10 +29,10 @@ final class Metadata extends \SendbirdSDK\Client
      *      Type: string
      *      Description: Specifies the URL of the channel which has the metadata to delete.
      */
-    public function delete(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, ?\SendbirdSDK\DeleteParams\V3\ByChannelType\ByChannelUrl\Metadata $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function delete(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Metadata\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: $identifier, headers: $headers);
         return $result;
     }
 
@@ -59,10 +59,10 @@ final class Metadata extends \SendbirdSDK\Client
      *      Type: string
      *      Description: Specifies the URL of the target channel.
      */
-    public function get(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, ?\SendbirdSDK\GetParams\V3\ByChannelType\ByChannelUrl\Metadata $params = null): \SendbirdSDK\DTOs\View\AChannelMetadata\Response
+    public function get(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, ?\SendbirdSDK\Params\Query\V3\ByChannelType\ByChannelUrl\Metadata\Get $query = null, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Metadata\Get $headers = null): \SendbirdSDK\DTOs\View\AChannelMetadata\Response
     {
         /** @var \SendbirdSDK\DTOs\View\AChannelMetadata\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), path: $identifier, query: $query, headers: $headers);
         return $result;
     }
 
@@ -88,10 +88,10 @@ final class Metadata extends \SendbirdSDK\Client
      * https://sendbird.com/docs/chat/platform-api/v3/channel/managing-metadata/channel-create-metadata#1-create-metadata
      * ----------------------------
      */
-    public function post(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, ?\SendbirdSDK\PostParams\V3\ByChannelType\ByChannelUrl\Metadata $params = null): \SendbirdSDK\DTOs\Create\AChannelMetadata\Response
+    public function post(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, \SendbirdSDK\DTOs\Create\AChannelMetadata\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Metadata\Post $headers = null): \SendbirdSDK\DTOs\Create\AChannelMetadata\Response
     {
         /** @var \SendbirdSDK\DTOs\Create\AChannelMetadata\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: $identifier, body: $body, headers: $headers);
         return $result;
     }
 
@@ -124,10 +124,10 @@ final class Metadata extends \SendbirdSDK\Client
      *      Type: string
      *      Description: Specifies the URL of the target channel.
      */
-    public function put(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, ?\SendbirdSDK\PutParams\V3\ByChannelType\ByChannelUrl\Metadata $params = null): \SendbirdSDK\DTOs\Update\AChannelMetadata\Response
+    public function put(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, \SendbirdSDK\DTOs\Update\AChannelMetadata\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Metadata\Put $headers = null): \SendbirdSDK\DTOs\Update\AChannelMetadata\Response
     {
         /** @var \SendbirdSDK\DTOs\Update\AChannelMetadata\Response $result */
-        $result = $this->executeArguments(self::operation(self::PUT), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), path: $identifier, body: $body, headers: $headers);
         return $result;
     }
 }

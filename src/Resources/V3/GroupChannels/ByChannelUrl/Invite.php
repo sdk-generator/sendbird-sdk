@@ -30,10 +30,10 @@ final class Invite extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/channel/inviting-a-user/invite-as-members-channel#1-invite-as-members](https://sendbird.com/docs/chat/platform-api/v3/channel/inviting-a-user/invite-as-members-channel#1-invite-as-members)
      */
-    public function post(string $channel_url, ?\SendbirdSDK\PostParams\V3\GroupChannels\ByChannelUrl\Invite $params = null): \SendbirdSDK\DTOs\InviteAsMembers\Response
+    public function post(string $channel_url, \SendbirdSDK\DTOs\InviteAsMembers\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Invite\Post $headers = null): \SendbirdSDK\DTOs\InviteAsMembers\Response
     {
         /** @var \SendbirdSDK\DTOs\InviteAsMembers\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['channel_url' => $channel_url], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['channel_url' => $channel_url], body: $body, headers: $headers);
         return $result;
     }
 }

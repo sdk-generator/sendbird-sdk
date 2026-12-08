@@ -19,8 +19,8 @@ final class Invite extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/channel/inviting-a-user/invite-as-members-channel#1-invite-as-members](https://sendbird.com/docs/chat/platform-api/v3/channel/inviting-a-user/invite-as-members-channel#1-invite-as-members)
      */
-    public static function post(string $channel_url, ?\SendbirdSDK\PostParams\V3\GroupChannels\ByChannelUrl\Invite $params = null): \SendbirdSDK\DTOs\InviteAsMembers\Response
+    public static function post(string $channel_url, \SendbirdSDK\DTOs\InviteAsMembers\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Invite\Post $headers = null): \SendbirdSDK\DTOs\InviteAsMembers\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Invite::class)->post($channel_url, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Invite::class)->post($channel_url, $body, $headers);
     }
 }

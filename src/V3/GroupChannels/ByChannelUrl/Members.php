@@ -23,9 +23,9 @@ final class Members extends \SendbirdSDK\SendbirdPlatformSDK
      * Type: string
      * Description: Specifies the URL of the channel to retrieve a list of members of.
      */
-    public static function get(string $channel_url, ?\SendbirdSDK\GetParams\V3\GroupChannels\ByChannelUrl\Members $params = null): \SendbirdSDK\DTOs\GroupChannelListMembersResponse
+    public static function get(string $channel_url, ?\SendbirdSDK\Params\Query\V3\GroupChannels\ByChannelUrl\Members\Get $query = null, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Members\Get $headers = null): \SendbirdSDK\DTOs\GroupChannelListMembersResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Members::class)->get($channel_url, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Members::class)->get($channel_url, $query, $headers);
     }
 
     /** GET /v3/group_channels/{channel_url}/members/{user_id} [operationId: checkIfMember] */
@@ -41,8 +41,8 @@ final class Members extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/channel/listing-users/check-if-user-is-a-member#1-check-if-user-is-a-member](https://sendbird.com/docs/chat/platform-api/v3/channel/listing-users/check-if-user-is-a-member#1-check-if-user-is-a-member)
      */
-    public static function getByUserId(\SendbirdSDK\PathParams\V3\GroupChannels\ByChannelUrl\Members\ByUserId $identifier, ?\SendbirdSDK\GetParams\V3\GroupChannels\ByChannelUrl\Members\ByUserId $params = null): \SendbirdSDK\DTOs\CheckIfMemberResponse
+    public static function getByUserId(\SendbirdSDK\PathParams\V3\GroupChannels\ByChannelUrl\Members\ByUserId $identifier, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Members\ByUserId\Get $headers = null): \SendbirdSDK\DTOs\CheckIfMemberResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Members::class)->getByUserId($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Members::class)->getByUserId($identifier, $headers);
     }
 }

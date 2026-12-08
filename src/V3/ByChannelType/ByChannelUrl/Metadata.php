@@ -24,9 +24,9 @@ final class Metadata extends \SendbirdSDK\SendbirdPlatformSDK
      *      Type: string
      *      Description: Specifies the URL of the channel which has the metadata to delete.
      */
-    public static function delete(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, ?\SendbirdSDK\DeleteParams\V3\ByChannelType\ByChannelUrl\Metadata $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function delete(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Metadata\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\ByChannelType\ByChannelUrl\Metadata::class)->delete($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\ByChannelType\ByChannelUrl\Metadata::class)->delete($identifier, $headers);
     }
 
     /** GET /v3/{channel_type}/{channel_url}/metadata [operationId: viewAChannelMetadataWhenRetrievingAllItemsOfAChannelMetadata] */
@@ -47,9 +47,9 @@ final class Metadata extends \SendbirdSDK\SendbirdPlatformSDK
      *      Type: string
      *      Description: Specifies the URL of the target channel.
      */
-    public static function get(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, ?\SendbirdSDK\GetParams\V3\ByChannelType\ByChannelUrl\Metadata $params = null): \SendbirdSDK\DTOs\View\AChannelMetadata\Response
+    public static function get(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, ?\SendbirdSDK\Params\Query\V3\ByChannelType\ByChannelUrl\Metadata\Get $query = null, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Metadata\Get $headers = null): \SendbirdSDK\DTOs\View\AChannelMetadata\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\ByChannelType\ByChannelUrl\Metadata::class)->get($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\ByChannelType\ByChannelUrl\Metadata::class)->get($identifier, $query, $headers);
     }
 
     /** POST /v3/{channel_type}/{channel_url}/metadata [operationId: createAChannelMetadata] */
@@ -63,9 +63,9 @@ final class Metadata extends \SendbirdSDK\SendbirdPlatformSDK
      * https://sendbird.com/docs/chat/platform-api/v3/channel/managing-metadata/channel-create-metadata#1-create-metadata
      * ----------------------------
      */
-    public static function post(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, ?\SendbirdSDK\PostParams\V3\ByChannelType\ByChannelUrl\Metadata $params = null): \SendbirdSDK\DTOs\Create\AChannelMetadata\Response
+    public static function post(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, \SendbirdSDK\DTOs\Create\AChannelMetadata\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Metadata\Post $headers = null): \SendbirdSDK\DTOs\Create\AChannelMetadata\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\ByChannelType\ByChannelUrl\Metadata::class)->post($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\ByChannelType\ByChannelUrl\Metadata::class)->post($identifier, $body, $headers);
     }
 
     /** PUT /v3/{channel_type}/{channel_url}/metadata [operationId: updateAChannelMetadata] */
@@ -86,8 +86,8 @@ final class Metadata extends \SendbirdSDK\SendbirdPlatformSDK
      *      Type: string
      *      Description: Specifies the URL of the target channel.
      */
-    public static function put(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, ?\SendbirdSDK\PutParams\V3\ByChannelType\ByChannelUrl\Metadata $params = null): \SendbirdSDK\DTOs\Update\AChannelMetadata\Response
+    public static function put(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, \SendbirdSDK\DTOs\Update\AChannelMetadata\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Metadata\Put $headers = null): \SendbirdSDK\DTOs\Update\AChannelMetadata\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\ByChannelType\ByChannelUrl\Metadata::class)->put($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\ByChannelType\ByChannelUrl\Metadata::class)->put($identifier, $body, $headers);
     }
 }

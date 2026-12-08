@@ -16,8 +16,8 @@ final class Join extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/join-a-channel#1-join-a-channel](https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/join-a-channel#1-join-a-channel)
      */
-    public static function put(string $channel_url, ?\SendbirdSDK\PutParams\V3\GroupChannels\ByChannelUrl\Join $params = null): \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail
+    public static function put(string $channel_url, \SendbirdSDK\DTOs\JoinAChannelRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Join\Put $headers = null): \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Join::class)->put($channel_url, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Join::class)->put($channel_url, $body, $headers);
     }
 }

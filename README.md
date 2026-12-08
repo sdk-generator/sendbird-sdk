@@ -35,14 +35,14 @@ composer require sdk-generator/sendbird-sdk
 <?php
 use SendbirdSDK\Configuration;
 use SendbirdSDK\SendbirdPlatformSDK;
-use SendbirdSDK\GetParams\V3\Applications\Dau as DauParams;
+use SendbirdSDK\Headers\V3\Applications\Dau\Get as DauHeaders;
 use SendbirdSDK\V3\Applications\Dau;
 
 $configuration = new Configuration();
 $configuration->serverVariables = ['app_id' => getenv('SENDBIRD_APP_ID') ?: ''];
 SendbirdPlatformSDK::configure($configuration);
 
-$users = Dau::get(new DauParams((object) ['ApiToken' => getenv('SENDBIRD_API_TOKEN') ?: '']));
+$users = Dau::get(headers: new DauHeaders(apiToken: getenv('SENDBIRD_API_TOKEN') ?: ''));
 
 echo json_encode($users), "\n";
 ```
@@ -88,7 +88,7 @@ try {
 
 - Sendbird publishes official libraries; this one is generated and unofficial.
 - The contract had defects the generator repaired (see NOTICE.md).
-- Version `0.1.0` is a first release: the API of the SDK follows the contract, and a regenerated contract can rename classes. Pin a version.
+- The public SDK follows the API contract. Pin a compatible version and review the changelog before upgrading.
 - The SDK has been checked against its contract (generation, static analysis, serialization of requests); it has not been run against the live service unless the section above says so. Use test credentials first.
 
 ## Documentation

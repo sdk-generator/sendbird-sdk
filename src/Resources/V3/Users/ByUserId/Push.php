@@ -21,10 +21,10 @@ final class Push extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-device-tokens/remove-a-registration-or-device-token#1-remove-a-registration-or-device-token
      */
-    public function delete(string $user_id, ?\SendbirdSDK\DeleteParams\V3\Users\ByUserId\Push $params = null): \SendbirdSDK\DTOs\Remove\AllRegistrationOrDeviceToken\Response
+    public function delete(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Push\Delete $headers = null): \SendbirdSDK\DTOs\Remove\AllRegistrationOrDeviceToken\Response
     {
         /** @var \SendbirdSDK\DTOs\Remove\AllRegistrationOrDeviceToken\Response $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), path: ['user_id' => $user_id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['user_id' => $user_id], headers: $headers);
         return $result;
     }
 
@@ -43,10 +43,10 @@ final class Push extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-device-tokens/list-registration-or-device-tokens#1-list-registration-or-device-tokens
      */
-    public function getByTokenType(\SendbirdSDK\PathParams\V3\Users\ByUserId\Push\ByTokenType $identifier, ?\SendbirdSDK\GetParams\V3\Users\ByUserId\Push\ByTokenType $params = null): \SendbirdSDK\DTOs\ListRegistrationOrDeviceTokensResponse
+    public function getByTokenType(\SendbirdSDK\PathParams\V3\Users\ByUserId\Push\ByTokenType $identifier, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Push\ByTokenType\Get $headers = null): \SendbirdSDK\DTOs\ListRegistrationOrDeviceTokensResponse
     {
         /** @var \SendbirdSDK\DTOs\ListRegistrationOrDeviceTokensResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_TOKEN_TYPE), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_TOKEN_TYPE), path: $identifier, headers: $headers);
         return $result;
     }
 
@@ -78,10 +78,10 @@ final class Push extends \SendbirdSDK\Client
      * https://sendbird.com/docs/chat/v3/platform-api/guides/user#2-add-a-registration-or-device-token
      * ----------------------------
      */
-    public function postByTokenType(\SendbirdSDK\PathParams\V3\Users\ByUserId\Push\ByTokenType $identifier, ?\SendbirdSDK\PostParams\V3\Users\ByUserId\Push\ByTokenType $params = null): \SendbirdSDK\DTOs\Add\ARegistrationOrDeviceToken\Response
+    public function postByTokenType(\SendbirdSDK\PathParams\V3\Users\ByUserId\Push\ByTokenType $identifier, \SendbirdSDK\DTOs\Add\ARegistrationOrDeviceToken\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Push\ByTokenType\Post $headers = null): \SendbirdSDK\DTOs\Add\ARegistrationOrDeviceToken\Response
     {
         /** @var \SendbirdSDK\DTOs\Add\ARegistrationOrDeviceToken\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST_BY_TOKEN_TYPE), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST_BY_TOKEN_TYPE), path: $identifier, body: $body, headers: $headers);
         return $result;
     }
 }

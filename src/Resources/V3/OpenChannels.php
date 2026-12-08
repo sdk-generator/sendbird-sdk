@@ -21,10 +21,10 @@ final class OpenChannels extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/channel/listing-channels-in-an-application/list-open-channels#1-list-open-channels](https://sendbird.com/docs/chat/platform-api/v3/channel/listing-channels-in-an-application/list-open-channels#1-list-open-channels)
      */
-    public function get(?\SendbirdSDK\GetParams\V3\OpenChannels $params = null): \SendbirdSDK\DTOs\ListOpenChannelsResponse
+    public function get(?\SendbirdSDK\Params\Query\V3\OpenChannels\Get $query = null, ?\SendbirdSDK\Headers\V3\OpenChannels\Get $headers = null): \SendbirdSDK\DTOs\ListOpenChannelsResponse
     {
         /** @var \SendbirdSDK\DTOs\ListOpenChannelsResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query, headers: $headers);
         return $result;
     }
 
@@ -51,10 +51,10 @@ final class OpenChannels extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/v3/platform-api/guides/open-channel#2-create-a-channel](https://sendbird.com/docs/chat/v3/platform-api/guides/open-channel#2-create-a-channel)
      */
-    public function post(?\SendbirdSDK\PostParams\V3\OpenChannels $params = null): \SendbirdSDK\DTOs\Sendbird\OpenChannel
+    public function post(\SendbirdSDK\DTOs\Create\AnOpenChannel\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\OpenChannels\Post $headers = null): \SendbirdSDK\DTOs\Sendbird\OpenChannel
     {
         /** @var \SendbirdSDK\DTOs\Sendbird\OpenChannel $result */
-        $result = $this->executeArguments(self::operation(self::POST), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body, headers: $headers);
         return $result;
     }
 
@@ -73,10 +73,10 @@ final class OpenChannels extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/delete-an-open-channel#1-delete-an-open-channel
      */
-    public function deleteByChannelUrl(string $channel_url, ?\SendbirdSDK\DeleteParams\V3\OpenChannels\ByChannelUrl $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function deleteByChannelUrl(string $channel_url, ?\SendbirdSDK\Headers\V3\OpenChannels\ByChannelUrl\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_CHANNEL_URL), path: ['channel_url' => $channel_url], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_CHANNEL_URL), path: ['channel_url' => $channel_url], headers: $headers);
         return $result;
     }
 
@@ -95,10 +95,10 @@ final class OpenChannels extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/channel/listing-channels-in-an-application/get-an-open-channel#1-get-an-open-channel](https://sendbird.com/docs/chat/platform-api/v3/channel/listing-channels-in-an-application/get-an-open-channel#1-get-an-open-channel)
      */
-    public function getByChannelUrl(string $channel_url, ?\SendbirdSDK\GetParams\V3\OpenChannels\ByChannelUrl $params = null): \SendbirdSDK\DTOs\Sendbird\OpenChannel
+    public function getByChannelUrl(string $channel_url, ?\SendbirdSDK\Params\Query\V3\OpenChannels\ByChannelUrl\Get $query = null, ?\SendbirdSDK\Headers\V3\OpenChannels\ByChannelUrl\Get $headers = null): \SendbirdSDK\DTOs\Sendbird\OpenChannel
     {
         /** @var \SendbirdSDK\DTOs\Sendbird\OpenChannel $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_CHANNEL_URL), path: ['channel_url' => $channel_url], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_CHANNEL_URL), path: ['channel_url' => $channel_url], query: $query, headers: $headers);
         return $result;
     }
 
@@ -123,10 +123,10 @@ final class OpenChannels extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/update-an-open-channel#1-update-an-open-channel
      */
-    public function putByChannelUrl(string $channel_url, ?\SendbirdSDK\PutParams\V3\OpenChannels\ByChannelUrl $params = null): \SendbirdSDK\DTOs\Sendbird\OpenChannel
+    public function putByChannelUrl(string $channel_url, \SendbirdSDK\DTOs\Update\AnOpenChannel\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\OpenChannels\ByChannelUrl\Put $headers = null): \SendbirdSDK\DTOs\Sendbird\OpenChannel
     {
         /** @var \SendbirdSDK\DTOs\Sendbird\OpenChannel $result */
-        $result = $this->executeArguments(self::operation(self::PUT_BY_CHANNEL_URL), path: ['channel_url' => $channel_url], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_CHANNEL_URL), path: ['channel_url' => $channel_url], body: $body, headers: $headers);
         return $result;
     }
 }

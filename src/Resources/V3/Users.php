@@ -21,10 +21,10 @@ final class Users extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/listing-users/list-users#1-list-users
      */
-    public function get(?\SendbirdSDK\GetParams\V3\Users $params = null): \SendbirdSDK\DTOs\ListUsersResponse
+    public function get(?\SendbirdSDK\Params\Query\V3\Users\Get $query = null, ?\SendbirdSDK\Headers\V3\Users\Get $headers = null): \SendbirdSDK\DTOs\ListUsersResponse
     {
         /** @var \SendbirdSDK\DTOs\ListUsersResponse $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query, headers: $headers);
         return $result;
     }
 
@@ -49,10 +49,10 @@ final class Users extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/creating-users/create-a-user#1-create-a-user
      */
-    public function post(?\SendbirdSDK\PostParams\V3\Users $params = null): \SendbirdSDK\DTOs\Sendbird\User
+    public function post(\SendbirdSDK\DTOs\Create\AUser\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\Post $headers = null): \SendbirdSDK\DTOs\Sendbird\User
     {
         /** @var \SendbirdSDK\DTOs\Sendbird\User $result */
-        $result = $this->executeArguments(self::operation(self::POST), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), body: $body, headers: $headers);
         return $result;
     }
 
@@ -74,10 +74,10 @@ final class Users extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/managing-users/delete-a-user#1-delete-a-user](https://sendbird.com/docs/chat/platform-api/v3/user/managing-users/delete-a-user#1-delete-a-user)
      */
-    public function deleteByUserId(string $user_id, ?\SendbirdSDK\DeleteParams\V3\Users\ByUserId $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function deleteByUserId(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_USER_ID), path: ['user_id' => $user_id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_USER_ID), path: ['user_id' => $user_id], headers: $headers);
         return $result;
     }
 
@@ -100,10 +100,10 @@ final class Users extends \SendbirdSDK\Client
      * Type: string
      * Description: Specifies the unique ID of the user to retrieve.
      */
-    public function getByUserId(string $user_id, ?\SendbirdSDK\GetParams\V3\Users\ByUserId $params = null): \SendbirdSDK\DTOs\Sendbird\User
+    public function getByUserId(string $user_id, ?\SendbirdSDK\Params\Query\V3\Users\ByUserId\Get $query = null, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Get $headers = null): \SendbirdSDK\DTOs\Sendbird\User
     {
         /** @var \SendbirdSDK\DTOs\Sendbird\User $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_USER_ID), path: ['user_id' => $user_id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_USER_ID), path: ['user_id' => $user_id], query: $query, headers: $headers);
         return $result;
     }
 
@@ -133,10 +133,10 @@ final class Users extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/managing-users/update-a-user#1-update-a-user](https://sendbird.com/docs/chat/platform-api/v3/user/managing-users/update-a-user#1-update-a-user)
      */
-    public function putByUserId(string $user_id, ?\SendbirdSDK\PutParams\V3\Users\ByUserId $params = null): \SendbirdSDK\DTOs\Sendbird\User
+    public function putByUserId(string $user_id, \SendbirdSDK\DTOs\Update\AUser\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Put $headers = null): \SendbirdSDK\DTOs\Sendbird\User
     {
         /** @var \SendbirdSDK\DTOs\Sendbird\User $result */
-        $result = $this->executeArguments(self::operation(self::PUT_BY_USER_ID), path: ['user_id' => $user_id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_USER_ID), path: ['user_id' => $user_id], body: $body, headers: $headers);
         return $result;
     }
 }

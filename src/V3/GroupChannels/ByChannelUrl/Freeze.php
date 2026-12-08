@@ -19,8 +19,8 @@ final class Freeze extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/moderation/freezing-a-channel/freeze-a-group-channel#1-freeze-a-group-channel](https://sendbird.com/docs/chat/platform-api/v3/moderation/freezing-a-channel/freeze-a-group-channel#1-freeze-a-group-channel)
      */
-    public static function put(string $channel_url, ?\SendbirdSDK\PutParams\V3\GroupChannels\ByChannelUrl\Freeze $params = null): \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail
+    public static function put(string $channel_url, \SendbirdSDK\DTOs\FreezeAGroupChannelRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Freeze\Put $headers = null): \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Freeze::class)->put($channel_url, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Freeze::class)->put($channel_url, $body, $headers);
     }
 }

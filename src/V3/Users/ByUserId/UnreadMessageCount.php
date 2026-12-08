@@ -23,8 +23,8 @@ final class UnreadMessageCount extends \SendbirdSDK\SendbirdPlatformSDK
      * Type: string
      * Description: Specifies the unique ID of a user.
      */
-    public static function get(string $user_id, ?\SendbirdSDK\GetParams\V3\Users\ByUserId\UnreadMessageCount $params = null): \SendbirdSDK\DTOs\View\NumberOfUnreadMessages\Response
+    public static function get(string $user_id, ?\SendbirdSDK\Params\Query\V3\Users\ByUserId\UnreadMessageCount\Get $query = null, ?\SendbirdSDK\Headers\V3\Users\ByUserId\UnreadMessageCount\Get $headers = null): \SendbirdSDK\DTOs\View\NumberOfUnreadMessages\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\UnreadMessageCount::class)->get($user_id, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\UnreadMessageCount::class)->get($user_id, $query, $headers);
     }
 }

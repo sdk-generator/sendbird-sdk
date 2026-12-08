@@ -95,10 +95,10 @@ final class Send extends \SendbirdSDK\Client
      * Type: string
      * Description: Specifies the ID of the bot to send a message.
      */
-    public function post(string $bot_userid, ?\SendbirdSDK\PostParams\V3\Bots\ByBotUserid\Send $params = null): \SendbirdSDK\DTOs\Send\ABotMessage\Response
+    public function post(string $bot_userid, \SendbirdSDK\DTOs\Send\ABotMessage\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Send\Post $headers = null): \SendbirdSDK\DTOs\Send\ABotMessage\Response
     {
         /** @var \SendbirdSDK\DTOs\Send\ABotMessage\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['bot_userid' => $bot_userid], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['bot_userid' => $bot_userid], body: $body, headers: $headers);
         return $result;
     }
 }

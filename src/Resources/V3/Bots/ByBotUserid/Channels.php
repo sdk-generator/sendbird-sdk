@@ -21,10 +21,10 @@ final class Channels extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/bot/managing-a-bot/leave-channels#1-leave-channels](https://sendbird.com/docs/chat/platform-api/v3/bot/managing-a-bot/leave-channels#1-leave-channels)
      */
-    public function delete(string $bot_userid, ?\SendbirdSDK\DeleteParams\V3\Bots\ByBotUserid\Channels $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function delete(string $bot_userid, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Channels\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), path: ['bot_userid' => $bot_userid], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['bot_userid' => $bot_userid], headers: $headers);
         return $result;
     }
 
@@ -49,10 +49,10 @@ final class Channels extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/bot/managing-a-bot/join-channels#1-join-channels](https://sendbird.com/docs/chat/platform-api/v3/bot/managing-a-bot/join-channels#1-join-channels)
      */
-    public function post(string $bot_userid, ?\SendbirdSDK\PostParams\V3\Bots\ByBotUserid\Channels $params = null): \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail
+    public function post(string $bot_userid, \SendbirdSDK\DTOs\JoinChannelsRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Channels\Post $headers = null): \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail
     {
         /** @var \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['bot_userid' => $bot_userid], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['bot_userid' => $bot_userid], body: $body, headers: $headers);
         return $result;
     }
 
@@ -71,10 +71,10 @@ final class Channels extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/bot/managing-a-bot/leave-channels#1-leave-channels](https://sendbird.com/docs/chat/platform-api/v3/bot/managing-a-bot/leave-channels#1-leave-channels)
      */
-    public function deleteByChannelUrl(\SendbirdSDK\PathParams\V3\Bots\ByBotUserid\Channels\ByChannelUrl $identifier, ?\SendbirdSDK\DeleteParams\V3\Bots\ByBotUserid\Channels\ByChannelUrl $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function deleteByChannelUrl(\SendbirdSDK\PathParams\V3\Bots\ByBotUserid\Channels\ByChannelUrl $identifier, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Channels\ByChannelUrl\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_CHANNEL_URL), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_CHANNEL_URL), path: $identifier, headers: $headers);
         return $result;
     }
 }

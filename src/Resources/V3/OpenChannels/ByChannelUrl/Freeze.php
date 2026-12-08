@@ -30,10 +30,10 @@ final class Freeze extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/moderation/freezing-a-channel/freeze-an-open-channel#1-freeze-an-open-channel](https://sendbird.com/docs/chat/platform-api/v3/moderation/freezing-a-channel/freeze-an-open-channel#1-freeze-an-open-channel)
      */
-    public function put(string $channel_url, ?\SendbirdSDK\PutParams\V3\OpenChannels\ByChannelUrl\Freeze $params = null): \SendbirdSDK\DTOs\Sendbird\OpenChannel
+    public function put(string $channel_url, \SendbirdSDK\DTOs\FreezeAnOpenChannelRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\OpenChannels\ByChannelUrl\Freeze\Put $headers = null): \SendbirdSDK\DTOs\Sendbird\OpenChannel
     {
         /** @var \SendbirdSDK\DTOs\Sendbird\OpenChannel $result */
-        $result = $this->executeArguments(self::operation(self::PUT), path: ['channel_url' => $channel_url], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['channel_url' => $channel_url], body: $body, headers: $headers);
         return $result;
     }
 }

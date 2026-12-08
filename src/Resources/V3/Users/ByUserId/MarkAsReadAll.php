@@ -27,10 +27,10 @@ final class MarkAsReadAll extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/marking-messages-as-read/mark-all-of-a-users-messages-as-read#1-mark-all-of-a-user-s-messages-as-read
      */
-    public function put(string $user_id, ?\SendbirdSDK\PutParams\V3\Users\ByUserId\MarkAsReadAll $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function put(string $user_id, \SendbirdSDK\DTOs\MarkAllMessagesAsReadRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\MarkAsReadAll\Put $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::PUT), path: ['user_id' => $user_id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['user_id' => $user_id], body: $body, headers: $headers);
         return $result;
     }
 }

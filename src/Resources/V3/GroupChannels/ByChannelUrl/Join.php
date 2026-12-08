@@ -27,10 +27,10 @@ final class Join extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/join-a-channel#1-join-a-channel](https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/join-a-channel#1-join-a-channel)
      */
-    public function put(string $channel_url, ?\SendbirdSDK\PutParams\V3\GroupChannels\ByChannelUrl\Join $params = null): \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail
+    public function put(string $channel_url, \SendbirdSDK\DTOs\JoinAChannelRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Join\Put $headers = null): \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail
     {
         /** @var \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail $result */
-        $result = $this->executeArguments(self::operation(self::PUT), path: ['channel_url' => $channel_url], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['channel_url' => $channel_url], body: $body, headers: $headers);
         return $result;
     }
 }

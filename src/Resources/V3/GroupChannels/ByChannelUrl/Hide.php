@@ -25,10 +25,13 @@ final class Hide extends \SendbirdSDK\Client
      * Type: string
      * Description: Specifies the URL of the channel to unhide or unarchive.
      */
-    public function delete(string $channel_url, \SendbirdSDK\DeleteParams\V3\GroupChannels\ByChannelUrl\Hide $params): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function delete(string $channel_url, ?\SendbirdSDK\Params\Query\V3\GroupChannels\ByChannelUrl\Hide\Delete $query = null, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Hide\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
+        if ($query === null) {
+            throw new \InvalidArgumentException('Required query parameters are absent.');
+        }
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), path: ['channel_url' => $channel_url], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['channel_url' => $channel_url], query: $query, headers: $headers);
         return $result;
     }
 
@@ -55,10 +58,10 @@ final class Hide extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/hide-a-channel#1-hide-a-channel](https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/hide-a-channel#1-hide-a-channel)
      */
-    public function put(string $channel_url, ?\SendbirdSDK\PutParams\V3\GroupChannels\ByChannelUrl\Hide $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function put(string $channel_url, \SendbirdSDK\DTOs\HideAChannelRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Hide\Put $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::PUT), path: ['channel_url' => $channel_url], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['channel_url' => $channel_url], body: $body, headers: $headers);
         return $result;
     }
 }

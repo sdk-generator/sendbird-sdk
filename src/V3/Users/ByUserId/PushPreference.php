@@ -28,9 +28,9 @@ final class PushPreference extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/reset-push-notification-preferences#1-reset-push-notification-preferences](https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/reset-push-notification-preferences#1-reset-push-notification-preferences)
      */
-    public static function delete(string $user_id, ?\SendbirdSDK\DeleteParams\V3\Users\ByUserId\PushPreference $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function delete(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\PushPreference\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\PushPreference::class)->delete($user_id, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\PushPreference::class)->delete($user_id, $headers);
     }
 
     /** GET /v3/users/{user_id}/push_preference [operationId: viewPushPreferences] */
@@ -46,9 +46,9 @@ final class PushPreference extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/get-push-notification-preferences#1-get-push-notification-preferences](https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/get-push-notification-preferences#1-get-push-notification-preferences)
      */
-    public static function get(string $user_id, ?\SendbirdSDK\GetParams\V3\Users\ByUserId\PushPreference $params = null): \SendbirdSDK\DTOs\View\PushPreferences\Response
+    public static function get(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\PushPreference\Get $headers = null): \SendbirdSDK\DTOs\View\PushPreferences\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\PushPreference::class)->get($user_id, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\PushPreference::class)->get($user_id, $headers);
     }
 
     /** PUT /v3/users/{user_id}/push_preference [operationId: updatePushPreferences] */
@@ -64,9 +64,9 @@ final class PushPreference extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/update-push-notification-preferences#1-update-push-notification-preferences](https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/update-push-notification-preferences#1-update-push-notification-preferences)
      */
-    public static function put(string $user_id, ?\SendbirdSDK\PutParams\V3\Users\ByUserId\PushPreference $params = null): \SendbirdSDK\DTOs\Update\PushPreferences\Response
+    public static function put(string $user_id, \SendbirdSDK\DTOs\Update\PushPreferences\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\PushPreference\Put $headers = null): \SendbirdSDK\DTOs\Update\PushPreferences\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\PushPreference::class)->put($user_id, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\PushPreference::class)->put($user_id, $body, $headers);
     }
 
     /** GET /v3/users/{user_id}/push_preference/{channel_url} [operationId: viewPushPreferencesForAChannel] */
@@ -82,9 +82,9 @@ final class PushPreference extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/get-push-notification-preferences-for-a-channel#1-get-push-notification-preferences-for-a-channel](https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/get-push-notification-preferences-for-a-channel#1-get-push-notification-preferences-for-a-channel)
      */
-    public static function getByChannelUrl(\SendbirdSDK\PathParams\V3\Users\ByUserId\PushPreference\ByChannelUrl $identifier, ?\SendbirdSDK\GetParams\V3\Users\ByUserId\PushPreference\ByChannelUrl $params = null): \SendbirdSDK\DTOs\View\PushPreferencesForAChannel\Response
+    public static function getByChannelUrl(\SendbirdSDK\PathParams\V3\Users\ByUserId\PushPreference\ByChannelUrl $identifier, ?\SendbirdSDK\Headers\V3\Users\ByUserId\PushPreference\ByChannelUrl\Get $headers = null): \SendbirdSDK\DTOs\View\PushPreferencesForAChannel\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\PushPreference::class)->getByChannelUrl($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\PushPreference::class)->getByChannelUrl($identifier, $headers);
     }
 
     /** PUT /v3/users/{user_id}/push_preference/{channel_url} [operationId: updatePushPreferencesForAChannel] */
@@ -100,8 +100,8 @@ final class PushPreference extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/update-push-notification-preferences-for-a-channel#1-update-push-notification-preferences-for-a-channel](https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/update-push-notification-preferences-for-a-channel#1-update-push-notification-preferences-for-a-channel)
      */
-    public static function putByChannelUrl(\SendbirdSDK\PathParams\V3\Users\ByUserId\PushPreference\ByChannelUrl $identifier, ?\SendbirdSDK\PutParams\V3\Users\ByUserId\PushPreference\ByChannelUrl $params = null): \SendbirdSDK\DTOs\Update\PushPreferencesForAChannel\Response
+    public static function putByChannelUrl(\SendbirdSDK\PathParams\V3\Users\ByUserId\PushPreference\ByChannelUrl $identifier, \SendbirdSDK\DTOs\Update\PushPreferencesForAChannel\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\PushPreference\ByChannelUrl\Put $headers = null): \SendbirdSDK\DTOs\Update\PushPreferencesForAChannel\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\PushPreference::class)->putByChannelUrl($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\PushPreference::class)->putByChannelUrl($identifier, $body, $headers);
     }
 }

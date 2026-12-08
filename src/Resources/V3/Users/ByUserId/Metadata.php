@@ -18,10 +18,10 @@ final class Metadata extends \SendbirdSDK\Client
      * ## Delete metadata You can delete a specific or all metadata of a user. Metadata stores additional user information such as their preference settings.
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-metadata/user-delete-metadata
      */
-    public function delete(string $user_id, ?\SendbirdSDK\DeleteParams\V3\Users\ByUserId\Metadata $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function delete(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Metadata\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE), path: ['user_id' => $user_id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE), path: ['user_id' => $user_id], headers: $headers);
         return $result;
     }
 
@@ -42,10 +42,10 @@ final class Metadata extends \SendbirdSDK\Client
      *
      * ## Create metadata When creating new items of the user metadata. https://sendbird.com/docs/chat/platform-api/v3/user/managing-metadata/user-create-metadata
      */
-    public function post(string $user_id, ?\SendbirdSDK\PostParams\V3\Users\ByUserId\Metadata $params = null): \SendbirdSDK\DTOs\View\AUserMetadata\Response
+    public function post(string $user_id, \SendbirdSDK\DTOs\Create\UserMetadata\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Metadata\Post $headers = null): \SendbirdSDK\DTOs\View\AUserMetadata\Response
     {
         /** @var \SendbirdSDK\DTOs\View\AUserMetadata\Response $result */
-        $result = $this->executeArguments(self::operation(self::POST), path: ['user_id' => $user_id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::POST), path: ['user_id' => $user_id], body: $body, headers: $headers);
         return $result;
     }
 
@@ -67,10 +67,10 @@ final class Metadata extends \SendbirdSDK\Client
      * ## Update metadata When updating existing items of the user metadata by their keys or adding new items to the metadata
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-metadata/user-update-metadata
      */
-    public function put(string $user_id, ?\SendbirdSDK\PutParams\V3\Users\ByUserId\Metadata $params = null): \SendbirdSDK\DTOs\Update\UserMetadata\Response
+    public function put(string $user_id, \SendbirdSDK\DTOs\Update\UserMetadata\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Metadata\Put $headers = null): \SendbirdSDK\DTOs\Update\UserMetadata\Response
     {
         /** @var \SendbirdSDK\DTOs\Update\UserMetadata\Response $result */
-        $result = $this->executeArguments(self::operation(self::PUT), path: ['user_id' => $user_id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['user_id' => $user_id], body: $body, headers: $headers);
         return $result;
     }
 
@@ -86,10 +86,10 @@ final class Metadata extends \SendbirdSDK\Client
      * ## Delete metadata
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-metadata/user-delete-metadata
      */
-    public function deleteByKey(\SendbirdSDK\PathParams\V3\Users\ByUserId\Metadata\ByKey $identifier, ?\SendbirdSDK\DeleteParams\V3\Users\ByUserId\Metadata\ByKey $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function deleteByKey(\SendbirdSDK\PathParams\V3\Users\ByUserId\Metadata\ByKey $identifier, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Metadata\ByKey\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
         /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_KEY), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_KEY), path: $identifier, headers: $headers);
         return $result;
     }
 
@@ -105,10 +105,10 @@ final class Metadata extends \SendbirdSDK\Client
      * ## Get metadata
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-metadata/user-get-metadata
      */
-    public function getByKey(\SendbirdSDK\PathParams\V3\Users\ByUserId\Metadata\ByKey $identifier, ?\SendbirdSDK\GetParams\V3\Users\ByUserId\Metadata\ByKey $params = null): \SendbirdSDK\DTOs\View\AUserMetadata\Response
+    public function getByKey(\SendbirdSDK\PathParams\V3\Users\ByUserId\Metadata\ByKey $identifier, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Metadata\ByKey\Get $headers = null): \SendbirdSDK\DTOs\View\AUserMetadata\Response
     {
         /** @var \SendbirdSDK\DTOs\View\AUserMetadata\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_KEY), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET_BY_KEY), path: $identifier, headers: $headers);
         return $result;
     }
 
@@ -130,10 +130,10 @@ final class Metadata extends \SendbirdSDK\Client
      * ## Update metadata
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-metadata/user-update-metadata
      */
-    public function putByKey(\SendbirdSDK\PathParams\V3\Users\ByUserId\Metadata\ByKey $identifier, ?\SendbirdSDK\PutParams\V3\Users\ByUserId\Metadata\ByKey $params = null): \SendbirdSDK\DTOs\Update\UserMetadata\Response
+    public function putByKey(\SendbirdSDK\PathParams\V3\Users\ByUserId\Metadata\ByKey $identifier, \SendbirdSDK\DTOs\Update\SpecificUserMetadata\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Metadata\ByKey\Put $headers = null): \SendbirdSDK\DTOs\Update\UserMetadata\Response
     {
         /** @var \SendbirdSDK\DTOs\Update\UserMetadata\Response $result */
-        $result = $this->executeArguments(self::operation(self::PUT_BY_KEY), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT_BY_KEY), path: $identifier, body: $body, headers: $headers);
         return $result;
     }
 }

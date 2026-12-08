@@ -16,9 +16,9 @@ final class Bots extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * https://sendbird.com/docs/chat/platform-api/v3/bot/listing-bots/list-bots#1-list-bots
      */
-    public static function get(?\SendbirdSDK\GetParams\V3\Bots $params = null): \SendbirdSDK\DTOs\ListBotsResponse
+    public static function get(?\SendbirdSDK\Params\Query\V3\Bots\Get $query = null, ?\SendbirdSDK\Headers\V3\Bots\Get $headers = null): \SendbirdSDK\DTOs\ListBotsResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Bots::class)->get($params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Bots::class)->get($query, $headers);
     }
 
     /** POST /v3/bots [operationId: createABot] */
@@ -34,9 +34,9 @@ final class Bots extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/bot/creating-a-bot/create-a-bot#1-create-a-bot](https://sendbird.com/docs/chat/platform-api/v3/bot/creating-a-bot/create-a-bot#1-create-a-bot)
      */
-    public static function post(?\SendbirdSDK\PostParams\V3\Bots $params = null): \SendbirdSDK\DTOs\Create\ABot\Response
+    public static function post(\SendbirdSDK\DTOs\Create\ABot\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Bots\Post $headers = null): \SendbirdSDK\DTOs\Create\ABot\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Bots::class)->post($params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Bots::class)->post($body, $headers);
     }
 
     /** DELETE /v3/bots/{bot_userid} [operationId: deleteBotById] */
@@ -50,9 +50,9 @@ final class Bots extends \SendbirdSDK\SendbirdPlatformSDK
      * https://sendbird.com/docs/chat/v3/platform-api/guides/bot-interface#2-delete-a-bot
      * ----------------------------
      */
-    public static function deleteByBotUserid(string $bot_userid, ?\SendbirdSDK\DeleteParams\V3\Bots\ByBotUserid $params = null): \SendbirdSDK\Responses\V3\Bots\ByBotUserid\Delete
+    public static function deleteByBotUserid(string $bot_userid, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Delete $headers = null): \SendbirdSDK\Responses\V3\Bots\ByBotUserid\Delete
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Bots::class)->deleteByBotUserid($bot_userid, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Bots::class)->deleteByBotUserid($bot_userid, $headers);
     }
 
     /** GET /v3/bots/{bot_userid} [operationId: viewBotById] */
@@ -66,9 +66,9 @@ final class Bots extends \SendbirdSDK\SendbirdPlatformSDK
      * https://sendbird.com/docs/chat/v3/platform-api/guides/bot-interface#2-view-a-bot
      * ----------------------------
      */
-    public static function getByBotUserid(string $bot_userid, ?\SendbirdSDK\GetParams\V3\Bots\ByBotUserid $params = null): \SendbirdSDK\DTOs\View\BotById\Response
+    public static function getByBotUserid(string $bot_userid, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Get $headers = null): \SendbirdSDK\DTOs\View\BotById\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Bots::class)->getByBotUserid($bot_userid, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Bots::class)->getByBotUserid($bot_userid, $headers);
     }
 
     /** PUT /v3/bots/{bot_userid} [operationId: updateBotById] */
@@ -82,8 +82,8 @@ final class Bots extends \SendbirdSDK\SendbirdPlatformSDK
      * https://sendbird.com/docs/chat/v3/platform-api/guides/bot-interface#2-update-a-bot
      * ----------------------------
      */
-    public static function putByBotUserid(string $bot_userid, ?\SendbirdSDK\PutParams\V3\Bots\ByBotUserid $params = null): \SendbirdSDK\DTOs\Update\BotById\Response
+    public static function putByBotUserid(string $bot_userid, \SendbirdSDK\DTOs\Update\BotByIdData|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Put $headers = null): \SendbirdSDK\DTOs\Update\BotById\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Bots::class)->putByBotUserid($bot_userid, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Bots::class)->putByBotUserid($bot_userid, $body, $headers);
     }
 }

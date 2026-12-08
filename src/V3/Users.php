@@ -16,9 +16,9 @@ final class Users extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/listing-users/list-users#1-list-users
      */
-    public static function get(?\SendbirdSDK\GetParams\V3\Users $params = null): \SendbirdSDK\DTOs\ListUsersResponse
+    public static function get(?\SendbirdSDK\Params\Query\V3\Users\Get $query = null, ?\SendbirdSDK\Headers\V3\Users\Get $headers = null): \SendbirdSDK\DTOs\ListUsersResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users::class)->get($params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users::class)->get($query, $headers);
     }
 
     /** POST /v3/users [operationId: createAUser] */
@@ -31,9 +31,9 @@ final class Users extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/creating-users/create-a-user#1-create-a-user
      */
-    public static function post(?\SendbirdSDK\PostParams\V3\Users $params = null): \SendbirdSDK\DTOs\Sendbird\User
+    public static function post(\SendbirdSDK\DTOs\Create\AUser\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\Post $headers = null): \SendbirdSDK\DTOs\Sendbird\User
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users::class)->post($params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users::class)->post($body, $headers);
     }
 
     /** DELETE /v3/users/{user_id} [operationId: deleteAUser] */
@@ -49,9 +49,9 @@ final class Users extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/managing-users/delete-a-user#1-delete-a-user](https://sendbird.com/docs/chat/platform-api/v3/user/managing-users/delete-a-user#1-delete-a-user)
      */
-    public static function deleteByUserId(string $user_id, ?\SendbirdSDK\DeleteParams\V3\Users\ByUserId $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function deleteByUserId(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users::class)->deleteByUserId($user_id, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users::class)->deleteByUserId($user_id, $headers);
     }
 
     /** GET /v3/users/{user_id} [operationId: viewAUser] */
@@ -68,9 +68,9 @@ final class Users extends \SendbirdSDK\SendbirdPlatformSDK
      * Type: string
      * Description: Specifies the unique ID of the user to retrieve.
      */
-    public static function getByUserId(string $user_id, ?\SendbirdSDK\GetParams\V3\Users\ByUserId $params = null): \SendbirdSDK\DTOs\Sendbird\User
+    public static function getByUserId(string $user_id, ?\SendbirdSDK\Params\Query\V3\Users\ByUserId\Get $query = null, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Get $headers = null): \SendbirdSDK\DTOs\Sendbird\User
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users::class)->getByUserId($user_id, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users::class)->getByUserId($user_id, $query, $headers);
     }
 
     /** PUT /v3/users/{user_id} [operationId: updateAUser] */
@@ -88,8 +88,8 @@ final class Users extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/managing-users/update-a-user#1-update-a-user](https://sendbird.com/docs/chat/platform-api/v3/user/managing-users/update-a-user#1-update-a-user)
      */
-    public static function putByUserId(string $user_id, ?\SendbirdSDK\PutParams\V3\Users\ByUserId $params = null): \SendbirdSDK\DTOs\Sendbird\User
+    public static function putByUserId(string $user_id, \SendbirdSDK\DTOs\Update\AUser\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Put $headers = null): \SendbirdSDK\DTOs\Sendbird\User
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users::class)->putByUserId($user_id, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users::class)->putByUserId($user_id, $body, $headers);
     }
 }

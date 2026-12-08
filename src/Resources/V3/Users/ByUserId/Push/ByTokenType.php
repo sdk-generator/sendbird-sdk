@@ -21,10 +21,10 @@ final class ByTokenType extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-device-tokens/remove-a-registration-or-device-token#1-remove-a-registration-or-device-token
      */
-    public function deleteByToken(\SendbirdSDK\PathParams\V3\Users\ByUserId\Push\ByTokenType\ByToken $identifier, ?\SendbirdSDK\DeleteParams\V3\Users\ByUserId\Push\ByTokenType\ByToken $params = null): \SendbirdSDK\DTOs\Remove\ARegistrationOrDeviceToken\Response
+    public function deleteByToken(\SendbirdSDK\PathParams\V3\Users\ByUserId\Push\ByTokenType\ByToken $identifier, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Push\ByTokenType\ByToken\Delete $headers = null): \SendbirdSDK\DTOs\Remove\ARegistrationOrDeviceToken\Response
     {
         /** @var \SendbirdSDK\DTOs\Remove\ARegistrationOrDeviceToken\Response $result */
-        $result = $this->executeArguments(self::operation(self::DELETE_BY_TOKEN), path: $identifier, parameters: $params);
+        $result = $this->executeInputs(self::operation(self::DELETE_BY_TOKEN), path: $identifier, headers: $headers);
         return $result;
     }
 }

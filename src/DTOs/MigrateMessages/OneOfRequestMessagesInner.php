@@ -56,4 +56,13 @@ final class OneOfRequestMessagesInner extends \SDKGenerator\Runtime\OneOf
             ],
         ],
     ];
+    protected const array MAP = [
+        'object' => [
+            'message_type' => [
+                'MESG' => 'SendbirdSDK\\DTOs\\MigrateMessages\\TextMessage\\Request',
+                'FILE' => 'SendbirdSDK\\DTOs\\MigrateMessages\\FileMessage\\Request',
+                'ADMM' => 'SendbirdSDK\\DTOs\\MigrateMessages\\AdminMessage\\Request',
+            ],
+        ],
+    ];
 }

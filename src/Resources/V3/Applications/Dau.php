@@ -24,10 +24,10 @@ final class Dau extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/statistics/daus-and-maus/get-number-of-daily-active-users#1-get-number-of-daily-active-users](https://sendbird.com/docs/chat/platform-api/v3/statistics/daus-and-maus/get-number-of-daily-active-users#1-get-number-of-daily-active-users)
      */
-    public function get(?\SendbirdSDK\GetParams\V3\Applications\Dau $params = null): \SendbirdSDK\DTOs\View\NumberOfDailyActiveUsers\Response
+    public function get(?\SendbirdSDK\Params\Query\V3\Applications\Dau\Get $query = null, ?\SendbirdSDK\Headers\V3\Applications\Dau\Get $headers = null): \SendbirdSDK\DTOs\View\NumberOfDailyActiveUsers\Response
     {
         /** @var \SendbirdSDK\DTOs\View\NumberOfDailyActiveUsers\Response $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query, headers: $headers);
         return $result;
     }
 }

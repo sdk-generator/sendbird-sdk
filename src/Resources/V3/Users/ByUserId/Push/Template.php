@@ -32,10 +32,10 @@ final class Template extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/choose-a-push-notification-content-template#1-choose-a-push-notification-content-template
      */
-    public function put(string $user_id, ?\SendbirdSDK\PutParams\V3\Users\ByUserId\Push\Template $params = null): \SendbirdSDK\DTOs\ChooseAPushNotificationContentTemplateResponse
+    public function put(string $user_id, \SendbirdSDK\DTOs\ChooseAPushNotificationContentTemplateRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Push\Template\Put $headers = null): \SendbirdSDK\DTOs\ChooseAPushNotificationContentTemplateResponse
     {
         /** @var \SendbirdSDK\DTOs\ChooseAPushNotificationContentTemplateResponse $result */
-        $result = $this->executeArguments(self::operation(self::PUT), path: ['user_id' => $user_id], parameters: $params);
+        $result = $this->executeInputs(self::operation(self::PUT), path: ['user_id' => $user_id], body: $body, headers: $headers);
         return $result;
     }
 }

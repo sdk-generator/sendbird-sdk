@@ -13,9 +13,9 @@ final class Metadata extends \SendbirdSDK\SendbirdPlatformSDK
      * ## Delete metadata You can delete a specific or all metadata of a user. Metadata stores additional user information such as their preference settings.
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-metadata/user-delete-metadata
      */
-    public static function delete(string $user_id, ?\SendbirdSDK\DeleteParams\V3\Users\ByUserId\Metadata $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function delete(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Metadata\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Metadata::class)->delete($user_id, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Metadata::class)->delete($user_id, $headers);
     }
 
     /** POST /v3/users/{user_id}/metadata [operationId: createUserMetadata] */
@@ -24,9 +24,9 @@ final class Metadata extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * ## Create metadata When creating new items of the user metadata. https://sendbird.com/docs/chat/platform-api/v3/user/managing-metadata/user-create-metadata
      */
-    public static function post(string $user_id, ?\SendbirdSDK\PostParams\V3\Users\ByUserId\Metadata $params = null): \SendbirdSDK\DTOs\View\AUserMetadata\Response
+    public static function post(string $user_id, \SendbirdSDK\DTOs\Create\UserMetadata\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Metadata\Post $headers = null): \SendbirdSDK\DTOs\View\AUserMetadata\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Metadata::class)->post($user_id, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Metadata::class)->post($user_id, $body, $headers);
     }
 
     /** PUT /v3/users/{user_id}/metadata [operationId: updateUserMetadata] */
@@ -36,9 +36,9 @@ final class Metadata extends \SendbirdSDK\SendbirdPlatformSDK
      * ## Update metadata When updating existing items of the user metadata by their keys or adding new items to the metadata
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-metadata/user-update-metadata
      */
-    public static function put(string $user_id, ?\SendbirdSDK\PutParams\V3\Users\ByUserId\Metadata $params = null): \SendbirdSDK\DTOs\Update\UserMetadata\Response
+    public static function put(string $user_id, \SendbirdSDK\DTOs\Update\UserMetadata\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Metadata\Put $headers = null): \SendbirdSDK\DTOs\Update\UserMetadata\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Metadata::class)->put($user_id, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Metadata::class)->put($user_id, $body, $headers);
     }
 
     /** DELETE /v3/users/{user_id}/metadata/{key} [operationId: deleteSpecificUserMetadata] */
@@ -48,9 +48,9 @@ final class Metadata extends \SendbirdSDK\SendbirdPlatformSDK
      * ## Delete metadata
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-metadata/user-delete-metadata
      */
-    public static function deleteByKey(\SendbirdSDK\PathParams\V3\Users\ByUserId\Metadata\ByKey $identifier, ?\SendbirdSDK\DeleteParams\V3\Users\ByUserId\Metadata\ByKey $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function deleteByKey(\SendbirdSDK\PathParams\V3\Users\ByUserId\Metadata\ByKey $identifier, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Metadata\ByKey\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Metadata::class)->deleteByKey($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Metadata::class)->deleteByKey($identifier, $headers);
     }
 
     /** GET /v3/users/{user_id}/metadata/{key} [operationId: viewSpecificUserMetadata] */
@@ -60,9 +60,9 @@ final class Metadata extends \SendbirdSDK\SendbirdPlatformSDK
      * ## Get metadata
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-metadata/user-get-metadata
      */
-    public static function getByKey(\SendbirdSDK\PathParams\V3\Users\ByUserId\Metadata\ByKey $identifier, ?\SendbirdSDK\GetParams\V3\Users\ByUserId\Metadata\ByKey $params = null): \SendbirdSDK\DTOs\View\AUserMetadata\Response
+    public static function getByKey(\SendbirdSDK\PathParams\V3\Users\ByUserId\Metadata\ByKey $identifier, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Metadata\ByKey\Get $headers = null): \SendbirdSDK\DTOs\View\AUserMetadata\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Metadata::class)->getByKey($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Metadata::class)->getByKey($identifier, $headers);
     }
 
     /** PUT /v3/users/{user_id}/metadata/{key} [operationId: updateSpecificUserMetadata] */
@@ -72,8 +72,8 @@ final class Metadata extends \SendbirdSDK\SendbirdPlatformSDK
      * ## Update metadata
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-metadata/user-update-metadata
      */
-    public static function putByKey(\SendbirdSDK\PathParams\V3\Users\ByUserId\Metadata\ByKey $identifier, ?\SendbirdSDK\PutParams\V3\Users\ByUserId\Metadata\ByKey $params = null): \SendbirdSDK\DTOs\Update\UserMetadata\Response
+    public static function putByKey(\SendbirdSDK\PathParams\V3\Users\ByUserId\Metadata\ByKey $identifier, \SendbirdSDK\DTOs\Update\SpecificUserMetadata\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Metadata\ByKey\Put $headers = null): \SendbirdSDK\DTOs\Update\UserMetadata\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Metadata::class)->putByKey($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\Metadata::class)->putByKey($identifier, $body, $headers);
     }
 }

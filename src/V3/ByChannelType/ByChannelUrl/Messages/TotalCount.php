@@ -17,8 +17,8 @@ final class TotalCount extends \SendbirdSDK\SendbirdPlatformSDK
      * https://sendbird.com/docs/chat/platform-api/v3/message/messaging-basics/get-total-number-of-messages-in-a-channel#1-get-total-number-of-messages-in-a-channel
      * ----------------------------
      */
-    public static function get(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\TotalCount $identifier, ?\SendbirdSDK\GetParams\V3\ByChannelType\ByChannelUrl\Messages\TotalCount $params = null): \SendbirdSDK\DTOs\Get\TotalNumberOfMessagesInAChannel\Response
+    public static function get(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\TotalCount $identifier, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Messages\TotalCount\Get $headers = null): \SendbirdSDK\DTOs\Get\TotalNumberOfMessagesInAChannel\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\ByChannelType\ByChannelUrl\Messages\TotalCount::class)->get($identifier, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\ByChannelType\ByChannelUrl\Messages\TotalCount::class)->get($identifier, $headers);
     }
 }

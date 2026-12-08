@@ -18,9 +18,9 @@ final class GroupChannels extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * https://sendbird.com/docs/chat/platform-api/v3/channel/listing-channels-in-an-application/list-group-channels#1-list-group-channels
      */
-    public static function get(\SendbirdSDK\GetParams\V3\GroupChannels $params): \SendbirdSDK\DTOs\GroupChatListChannelsResponse
+    public static function get(?\SendbirdSDK\Params\Query\V3\GroupChannels\Get $query = null, ?\SendbirdSDK\Headers\V3\GroupChannels\Get $headers = null): \SendbirdSDK\DTOs\GroupChatListChannelsResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels::class)->get($params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels::class)->get($query, $headers);
     }
 
     /** POST /v3/group_channels [operationId: createAGroupChannel] */
@@ -35,9 +35,9 @@ final class GroupChannels extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * https://sendbird.com/docs/chat/platform-api/v3/channel/creating-a-channel/create-a-group-channel#1-create-a-group-channel
      */
-    public static function post(?\SendbirdSDK\PostParams\V3\GroupChannels $params = null): \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail
+    public static function post(\SendbirdSDK\DTOs\Create\AGroupChannel\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\Post $headers = null): \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels::class)->post($params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels::class)->post($body, $headers);
     }
 
     /** DELETE /v3/group_channels/{channel_url} [operationId: deleteAGroupChannel] */
@@ -50,9 +50,9 @@ final class GroupChannels extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/delete-a-group-channel#1-delete-a-group-channel](https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/delete-a-group-channel#1-delete-a-group-channel)
      */
-    public static function deleteByChannelUrl(string $channel_url, ?\SendbirdSDK\DeleteParams\V3\GroupChannels\ByChannelUrl $params = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function deleteByChannelUrl(string $channel_url, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels::class)->deleteByChannelUrl($channel_url, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels::class)->deleteByChannelUrl($channel_url, $headers);
     }
 
     /** GET /v3/group_channels/{channel_url} [operationId: getAGroupChannel] */
@@ -69,9 +69,9 @@ final class GroupChannels extends \SendbirdSDK\SendbirdPlatformSDK
      * Type: string
      * Description: Specifies the URL of the channel to retrieve.
      */
-    public static function getByChannelUrl(string $channel_url, ?\SendbirdSDK\GetParams\V3\GroupChannels\ByChannelUrl $params = null): \SendbirdSDK\DTOs\Get\AGroupChannel\Response
+    public static function getByChannelUrl(string $channel_url, ?\SendbirdSDK\Params\Query\V3\GroupChannels\ByChannelUrl\Get $query = null, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Get $headers = null): \SendbirdSDK\DTOs\Get\AGroupChannel\Response
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels::class)->getByChannelUrl($channel_url, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels::class)->getByChannelUrl($channel_url, $query, $headers);
     }
 
     /** PUT /v3/group_channels/{channel_url} [operationId: updateAGroupChannel] */
@@ -84,8 +84,8 @@ final class GroupChannels extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/update-a-group-channel#1-update-a-group-channel
      */
-    public static function putByChannelUrl(string $channel_url, ?\SendbirdSDK\PutParams\V3\GroupChannels\ByChannelUrl $params = null): \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail
+    public static function putByChannelUrl(string $channel_url, \SendbirdSDK\DTOs\Update\AGroupChannel\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Put $headers = null): \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail
     {
-        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels::class)->putByChannelUrl($channel_url, $params);
+        return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels::class)->putByChannelUrl($channel_url, $body, $headers);
     }
 }
