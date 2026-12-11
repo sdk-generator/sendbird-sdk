@@ -11,7 +11,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
     ];
 
     public string $channel_url;
-    public \SendbirdSDK\Enums\InviteAsMembers\Response\CountPreferenceEnum $count_preference;
+    public \SendbirdSDK\Enums\CountPreferenceEnum $count_preference;
     public string $cover_url;
     /**
      * Format: int64
@@ -20,12 +20,12 @@ final class Response extends \SDKGenerator\Runtime\DTO
     public \SendbirdSDK\DTOs\Sendbird\BasicUserInfo $created_by;
     public string $custom_type;
     public string $data;
-    public \SendbirdSDK\DTOs\InviteAsMembers\Response\DeliveryReceiptDTO $delivery_receipt;
+    public \stdClass $delivery_receipt;
     public \SendbirdSDK\DTOs\Sendbird\DisappearingMessage $disappearing_message;
     public bool $freeze;
     public bool $has_ai_bot;
     public bool $has_bot;
-    public \SendbirdSDK\Enums\InviteAsMembers\Response\HiddenStateEnum $hidden_state;
+    public \SendbirdSDK\Enums\HiddenStateEnum $hidden_state;
     public bool $ignore_profanity_filter;
     /**
      * Format: int64
@@ -51,14 +51,14 @@ final class Response extends \SDKGenerator\Runtime\DTO
     public \SendbirdSDK\DTOs\Sendbird\Message\Response $last_message;
     public int $max_length_message;
     public int $member_count;
-    public \SendbirdSDK\Enums\InviteAsMembers\Response\MemberStateEnum $member_state;
-    public \SendbirdSDK\Collections\Sendbird\GroupChannel\MembersCollection $members;
+    public \SendbirdSDK\Enums\MemberStateEnum $member_state;
+    public \SendbirdSDK\Collections\Sendbird\MemberArray $members;
     public int $message_survival_seconds;
-    public ?\SendbirdSDK\DTOs\InviteAsMembers\Response\MetadataDTO $metadata;
-    public \SendbirdSDK\Enums\InviteAsMembers\Response\MyRoleEnum $my_role;
+    public ?\stdClass $metadata;
+    public \SendbirdSDK\Enums\RoleEnum $my_role;
     public string $name;
-    public \SendbirdSDK\Collections\Sendbird\GroupChannelDetail\OperatorsCollection $operators;
-    public \SendbirdSDK\Enums\Sendbird\PushTriggerOption $push_trigger_option;
+    public \SendbirdSDK\Collections\Sendbird\UserArray $operators;
+    public \SendbirdSDK\Enums\PushTriggerOption\SendbirdEnum $push_trigger_option;
     public \SendbirdSDK\DTOs\InviteAsMembers\Response\ReadReceiptMap $read_receipt;
     public \SendbirdSDK\DTOs\Sendbird\SmsFallback $sms_fallback;
     /**
@@ -76,7 +76,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'channel_url' => is_string($value) ? $this->channel_url = $value : parent::assignMember($name, $value),
-            'count_preference' => is_string($value) ? $this->count_preference = \SendbirdSDK\Enums\InviteAsMembers\Response\CountPreferenceEnum::from($value) : parent::assignMember($name, $value),
+            'count_preference' => is_string($value) ? $this->count_preference = \SendbirdSDK\Enums\CountPreferenceEnum::from($value) : parent::assignMember($name, $value),
             'cover_url' => is_string($value) ? $this->cover_url = $value : parent::assignMember($name, $value),
             'created_at' => is_int($value) ? $this->created_at = $value : parent::assignMember($name, $value),
             'created_by' => $value instanceof \stdClass ? $this->created_by = new \SendbirdSDK\DTOs\Sendbird\BasicUserInfo($value) : parent::assignMember($name, $value),
@@ -86,7 +86,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
             'freeze' => is_bool($value) ? $this->freeze = $value : parent::assignMember($name, $value),
             'has_ai_bot' => is_bool($value) ? $this->has_ai_bot = $value : parent::assignMember($name, $value),
             'has_bot' => is_bool($value) ? $this->has_bot = $value : parent::assignMember($name, $value),
-            'hidden_state' => is_string($value) ? $this->hidden_state = \SendbirdSDK\Enums\InviteAsMembers\Response\HiddenStateEnum::from($value) : parent::assignMember($name, $value),
+            'hidden_state' => is_string($value) ? $this->hidden_state = \SendbirdSDK\Enums\HiddenStateEnum::from($value) : parent::assignMember($name, $value),
             'ignore_profanity_filter' => is_bool($value) ? $this->ignore_profanity_filter = $value : parent::assignMember($name, $value),
             'invited_at' => is_int($value) ? $this->invited_at = $value : parent::assignMember($name, $value),
             'inviter' => $value instanceof \stdClass ? $this->inviter = new \SendbirdSDK\DTOs\Sendbird\BasicUserInfo($value) : parent::assignMember($name, $value),
@@ -106,13 +106,14 @@ final class Response extends \SDKGenerator\Runtime\DTO
             'last_message' => $value instanceof \stdClass ? $this->last_message = new \SendbirdSDK\DTOs\Sendbird\Message\Response($value) : parent::assignMember($name, $value),
             'max_length_message' => is_int($value) ? $this->max_length_message = $value : parent::assignMember($name, $value),
             'member_count' => is_int($value) ? $this->member_count = $value : parent::assignMember($name, $value),
-            'member_state' => is_string($value) ? $this->member_state = \SendbirdSDK\Enums\InviteAsMembers\Response\MemberStateEnum::from($value) : parent::assignMember($name, $value),
-            'members' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->members = new \SendbirdSDK\Collections\Sendbird\GroupChannel\MembersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\Member::class)) : parent::assignMember($name, $value),
+            'member_state' => is_string($value) ? $this->member_state = \SendbirdSDK\Enums\MemberStateEnum::from($value) : parent::assignMember($name, $value),
+            'members' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->members = new \SendbirdSDK\Collections\Sendbird\MemberArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\Member::class)) : parent::assignMember($name, $value),
             'message_survival_seconds' => is_int($value) ? $this->message_survival_seconds = $value : parent::assignMember($name, $value),
-            'my_role' => is_string($value) ? $this->my_role = \SendbirdSDK\Enums\InviteAsMembers\Response\MyRoleEnum::from($value) : parent::assignMember($name, $value),
+            'my_role' => is_string($value) ? $this->my_role = \SendbirdSDK\Enums\RoleEnum::from($value) : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'operators' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->operators = new \SendbirdSDK\Collections\Sendbird\GroupChannelDetail\OperatorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\User::class)) : parent::assignMember($name, $value),
-            'push_trigger_option' => is_string($value) ? $this->push_trigger_option = \SendbirdSDK\Enums\Sendbird\PushTriggerOption::from($value) : parent::assignMember($name, $value),
+            'operators' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->operators = new \SendbirdSDK\Collections\Sendbird\UserArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\User::class)) : parent::assignMember($name, $value),
+            'push_trigger_option' => is_string($value) ? $this->push_trigger_option = \SendbirdSDK\Enums\PushTriggerOption\SendbirdEnum::from($value) : parent::assignMember($name, $value),
+            'read_receipt' => $value instanceof \stdClass ? $this->read_receipt = new \SendbirdSDK\DTOs\InviteAsMembers\Response\ReadReceiptMap($value) : parent::assignMember($name, $value),
             'sms_fallback' => $value instanceof \stdClass ? $this->sms_fallback = new \SendbirdSDK\DTOs\Sendbird\SmsFallback($value) : parent::assignMember($name, $value),
             'ts_message_offset' => is_int($value) ? $this->ts_message_offset = $value : parent::assignMember($name, $value),
             'unread_mention_count' => is_int($value) ? $this->unread_mention_count = $value : parent::assignMember($name, $value),

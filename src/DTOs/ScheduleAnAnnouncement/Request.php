@@ -28,7 +28,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     public string $target_at;
     public string $target_channel_type;
     public string $target_custom_type;
-    public \SendbirdSDK\Collections\StringCollection $target_list;
+    public \TypedArray\StringArray $target_list;
     public string $unique_id;
 
     protected function assignMember(string $name, mixed $value): void
@@ -50,7 +50,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
             'target_at' => is_string($value) ? $this->target_at = $value : parent::assignMember($name, $value),
             'target_channel_type' => is_string($value) ? $this->target_channel_type = $value : parent::assignMember($name, $value),
             'target_custom_type' => is_string($value) ? $this->target_custom_type = $value : parent::assignMember($name, $value),
-            'target_list' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->target_list = new \SendbirdSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'target_list' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->target_list = $list : parent::assignMember($name, $value),
             'unique_id' => is_string($value) ? $this->unique_id = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

@@ -6,15 +6,7 @@ namespace SendbirdSDK\Params\Query\V3\ByChannelType\ByChannelUrl\Messages\ByMess
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'include_parent_message_info' => 'include_parent_message_info',
-            'include_poll_details' => 'include_poll_details',
-            'include_reactions' => 'include_reactions',
-            'include_thread_info' => 'include_thread_info',
-            'with_sorted_meta_array' => 'with_sorted_meta_array',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?bool $include_parent_message_info;
     public ?bool $include_poll_details;

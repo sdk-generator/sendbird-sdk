@@ -6,12 +6,7 @@ namespace SendbirdSDK\Params\Query\V3\ByChannelType\ByChannelUrl\Metadata;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'key' => 'key',
-            'keys' => 'keys',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?string $key;
     public ?string $keys;

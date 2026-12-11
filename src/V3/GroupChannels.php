@@ -50,7 +50,7 @@ final class GroupChannels extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/delete-a-group-channel#1-delete-a-group-channel](https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/delete-a-group-channel#1-delete-a-group-channel)
      */
-    public static function deleteByChannelUrl(string $channel_url, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function deleteByChannelUrl(string $channel_url, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Delete $headers = null): \stdClass
     {
         return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels::class)->deleteByChannelUrl($channel_url, $headers);
     }

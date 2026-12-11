@@ -9,7 +9,7 @@ final class Leave extends \SendbirdSDK\Client
     private const array PUT = [
         'method' => 'PUT',
         'path' => '/v3/users/{user_id}/my_group_channels/leave',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
         'requestBody' => [
             'type' => '\\SendbirdSDK\\DTOs\\LeaveMyGroupChannelsRequest',
             'nullable' => false,
@@ -33,9 +33,9 @@ final class Leave extends \SendbirdSDK\Client
      * Type: string
      * Description: Specifies the unique ID of the user to leave all joined group channels.
      */
-    public function put(string $user_id, \SendbirdSDK\DTOs\LeaveMyGroupChannelsRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\MyGroupChannels\Leave\Put $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function put(string $user_id, \SendbirdSDK\DTOs\LeaveMyGroupChannelsRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\MyGroupChannels\Leave\Put $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::PUT), path: ['user_id' => $user_id], body: $body, headers: $headers);
         return $result;
     }

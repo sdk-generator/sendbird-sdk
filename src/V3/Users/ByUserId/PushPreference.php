@@ -28,7 +28,7 @@ final class PushPreference extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/reset-push-notification-preferences#1-reset-push-notification-preferences](https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/reset-push-notification-preferences#1-reset-push-notification-preferences)
      */
-    public static function delete(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\PushPreference\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function delete(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\PushPreference\Delete $headers = null): \stdClass
     {
         return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\PushPreference::class)->delete($user_id, $headers);
     }

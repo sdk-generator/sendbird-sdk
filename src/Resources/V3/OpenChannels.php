@@ -61,7 +61,7 @@ final class OpenChannels extends \SendbirdSDK\Client
     private const array DELETE_BY_CHANNEL_URL = [
         'method' => 'DELETE',
         'path' => '/v3/open_channels/{channel_url}',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
     ];
 
     /**
@@ -73,9 +73,9 @@ final class OpenChannels extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/delete-an-open-channel#1-delete-an-open-channel
      */
-    public function deleteByChannelUrl(string $channel_url, ?\SendbirdSDK\Headers\V3\OpenChannels\ByChannelUrl\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function deleteByChannelUrl(string $channel_url, ?\SendbirdSDK\Headers\V3\OpenChannels\ByChannelUrl\Delete $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::DELETE_BY_CHANNEL_URL), path: ['channel_url' => $channel_url], headers: $headers);
         return $result;
     }

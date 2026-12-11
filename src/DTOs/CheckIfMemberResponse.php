@@ -10,13 +10,13 @@ namespace SendbirdSDK\DTOs;
 final class CheckIfMemberResponse extends \SDKGenerator\Runtime\DTO
 {
     public bool $is_member;
-    public \SendbirdSDK\Enums\CheckIfMemberResponse\StateEnum $state;
+    public \SendbirdSDK\Enums\MemberStateEnum $state;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'is_member' => is_bool($value) ? $this->is_member = $value : parent::assignMember($name, $value),
-            'state' => is_string($value) ? $this->state = \SendbirdSDK\Enums\CheckIfMemberResponse\StateEnum::from($value) : parent::assignMember($name, $value),
+            'state' => is_string($value) ? $this->state = \SendbirdSDK\Enums\MemberStateEnum::from($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

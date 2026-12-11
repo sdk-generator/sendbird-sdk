@@ -6,19 +6,7 @@ namespace SendbirdSDK\Headers\V3\Bots\ByBotUserid;
 
 final class Get extends \SDKGenerator\Runtime\Headers
 {
-    public const array OPERATION_FIELDS = [
-        'header' => [
-            'Api-Token' => 'ApiToken',
-        ],
-    ];
-
-    protected const array PROPERTY_MAP = [
-        'Api-Token' => 'ApiToken',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'ApiToken' => 'Api-Token',
-    ];
-
+    #[\SDKGenerator\Runtime\Wire('Api-Token')]
     public ?string $ApiToken;
 
     public function __construct(string|null|\SDKGenerator\Runtime\Omitted $ApiToken = \SDKGenerator\Runtime\Omitted::Value)

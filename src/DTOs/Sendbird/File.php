@@ -13,7 +13,7 @@ final class File extends \SDKGenerator\Runtime\DTO
     public int $file_size;
     public string $file_type;
     public bool $require_auth;
-    public \SendbirdSDK\Collections\Sendbird\File\ThumbnailsCollection $thumbnails;
+    public \SendbirdSDK\Collections\Sendbird\ThumbnailArray $thumbnails;
     public string $url;
 
     protected function assignMember(string $name, mixed $value): void
@@ -23,7 +23,7 @@ final class File extends \SDKGenerator\Runtime\DTO
             'file_size' => is_int($value) ? $this->file_size = $value : parent::assignMember($name, $value),
             'file_type' => is_string($value) ? $this->file_type = $value : parent::assignMember($name, $value),
             'require_auth' => is_bool($value) ? $this->require_auth = $value : parent::assignMember($name, $value),
-            'thumbnails' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->thumbnails = new \SendbirdSDK\Collections\Sendbird\File\ThumbnailsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\Thumbnail::class)) : parent::assignMember($name, $value),
+            'thumbnails' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->thumbnails = new \SendbirdSDK\Collections\Sendbird\ThumbnailArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\Thumbnail::class)) : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

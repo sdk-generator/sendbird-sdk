@@ -9,13 +9,13 @@ namespace SendbirdSDK\DTOs;
  */
 final class ListBotsResponse extends \SDKGenerator\Runtime\DTO
 {
-    public \SendbirdSDK\Collections\ListBotsResponse\BotsCollection $bots;
+    public \SendbirdSDK\Collections\ListBotsResponseBotsInnerArray $bots;
     public string $next;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'bots' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->bots = new \SendbirdSDK\Collections\ListBotsResponse\BotsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\ListBotsResponseBotsInner::class)) : parent::assignMember($name, $value),
+            'bots' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->bots = new \SendbirdSDK\Collections\ListBotsResponseBotsInnerArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\ListBotsResponseBotsInner::class)) : parent::assignMember($name, $value),
             'next' => is_string($value) ? $this->next = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

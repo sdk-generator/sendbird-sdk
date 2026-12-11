@@ -9,7 +9,7 @@ final class SortedMetaarray extends \SendbirdSDK\Client
     private const array DELETE = [
         'method' => 'DELETE',
         'path' => '/v3/{channel_type}/{channel_url}/messages/{message_id}/sorted_metaarray',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
     ];
 
     /**
@@ -22,9 +22,9 @@ final class SortedMetaarray extends \SendbirdSDK\Client
      * https://sendbird.com/docs/chat/platform-api/v3/message/messaging-basics/message-remove-metadata#1-remove-metadata
      * ----------------------------
      */
-    public function delete(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $identifier, ?\SendbirdSDK\Params\Query\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray\Delete $query = null, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function delete(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray $identifier, ?\SendbirdSDK\Params\Query\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray\Delete $query = null, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray\Delete $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::DELETE), path: $identifier, query: $query, headers: $headers);
         return $result;
     }

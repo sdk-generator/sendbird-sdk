@@ -9,7 +9,7 @@ final class Migration extends \SendbirdSDK\Client
     private const array POST_BY_TARGET_CHANNEL_URL = [
         'method' => 'POST',
         'path' => '/v3/migration/{target_channel_url}',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
         'requestBody' => [
             'type' => '\\SendbirdSDK\\DTOs\\MigrateMessages\\Request',
             'nullable' => false,
@@ -39,9 +39,9 @@ final class Migration extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/message/migration/migrate-messages#1-migrate-messages
      */
-    public function postByTargetChannelUrl(string $target_channel_url, \SendbirdSDK\DTOs\MigrateMessages\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Migration\ByTargetChannelUrl\Post $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function postByTargetChannelUrl(string $target_channel_url, \SendbirdSDK\DTOs\MigrateMessages\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Migration\ByTargetChannelUrl\Post $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::POST_BY_TARGET_CHANNEL_URL), path: ['target_channel_url' => $target_channel_url], body: $body, headers: $headers);
         return $result;
     }

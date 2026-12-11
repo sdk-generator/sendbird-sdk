@@ -9,7 +9,7 @@ namespace SendbirdSDK\DTOs\View;
  */
 final class BotByIdResponseBot extends \SDKGenerator\Runtime\DTO
 {
-    public \SendbirdSDK\DTOs\View\BotByIdResponseBot\BotMetadataDTO $bot_metadata;
+    public \stdClass $bot_metadata;
     public string $bot_nickname;
     public string $bot_profile_url;
     public string $bot_token;

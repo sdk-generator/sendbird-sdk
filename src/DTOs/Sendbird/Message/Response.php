@@ -18,13 +18,13 @@ final class Response extends \SDKGenerator\Runtime\DTO
     public string $custom_type;
     public string $data;
     public \SendbirdSDK\DTOs\Sendbird\ExtendedMessagePayload $extended_message_payload;
-    public \SendbirdSDK\DTOs\Sendbird\Message\Response\FileDTO $file;
-    public \SendbirdSDK\Collections\Sendbird\Message\Response\FilesCollection $files;
+    public \stdClass $file;
+    public \SendbirdSDK\Collections\Sendbird\FileArray $files;
     public bool $is_op_msg;
     public bool $is_removed;
     public bool $is_reply_to_channel;
     public string $mention_type;
-    public \SendbirdSDK\Collections\Sendbird\Message\Response\MentionedUsersCollection $mentioned_users;
+    public \SendbirdSDK\Collections\Sendbird\BasicUserInfoArray $mentioned_users;
     public string $message;
     public \SendbirdSDK\DTOs\Sendbird\MessageResponseMessageEvents $message_events;
     /**
@@ -35,13 +35,13 @@ final class Response extends \SDKGenerator\Runtime\DTO
     public int $message_survival_seconds;
     public int $parent_message_id;
     public \SendbirdSDK\DTOs\Sendbird\ParentMessageInfo $parent_message_info;
-    public \SendbirdSDK\Collections\Sendbird\Message\Response\ReactionsCollection $reactions;
+    public \SendbirdSDK\Collections\Sendbird\ReactionArray $reactions;
     public string $req_id;
     public bool $require_auth;
     public bool $silent;
-    public \SendbirdSDK\Collections\Send\ABotMessage\Request\SortedMetaarrayCollection $sorted_metaarray;
-    public \SendbirdSDK\DTOs\Sendbird\Message\Response\ThreadInfoDTO $thread_info;
-    public \SendbirdSDK\DTOs\Sendbird\Message\Response\TranslationsDTO $translations;
+    public \SendbirdSDK\Collections\Sendbird\SortedMetaarrayInnerArray $sorted_metaarray;
+    public \stdClass $thread_info;
+    public \stdClass $translations;
     public string $type;
     /**
      * Format: int64
@@ -58,12 +58,12 @@ final class Response extends \SDKGenerator\Runtime\DTO
             'custom_type' => is_string($value) ? $this->custom_type = $value : parent::assignMember($name, $value),
             'data' => is_string($value) ? $this->data = $value : parent::assignMember($name, $value),
             'extended_message_payload' => $value instanceof \stdClass ? $this->extended_message_payload = new \SendbirdSDK\DTOs\Sendbird\ExtendedMessagePayload($value) : parent::assignMember($name, $value),
-            'files' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->files = new \SendbirdSDK\Collections\Sendbird\Message\Response\FilesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\File::class)) : parent::assignMember($name, $value),
+            'files' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->files = new \SendbirdSDK\Collections\Sendbird\FileArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\File::class)) : parent::assignMember($name, $value),
             'is_op_msg' => is_bool($value) ? $this->is_op_msg = $value : parent::assignMember($name, $value),
             'is_removed' => is_bool($value) ? $this->is_removed = $value : parent::assignMember($name, $value),
             'is_reply_to_channel' => is_bool($value) ? $this->is_reply_to_channel = $value : parent::assignMember($name, $value),
             'mention_type' => is_string($value) ? $this->mention_type = $value : parent::assignMember($name, $value),
-            'mentioned_users' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->mentioned_users = new \SendbirdSDK\Collections\Sendbird\Message\Response\MentionedUsersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\BasicUserInfo::class)) : parent::assignMember($name, $value),
+            'mentioned_users' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->mentioned_users = new \SendbirdSDK\Collections\Sendbird\BasicUserInfoArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\BasicUserInfo::class)) : parent::assignMember($name, $value),
             'message' => is_string($value) ? $this->message = $value : parent::assignMember($name, $value),
             'message_events' => $value instanceof \stdClass ? $this->message_events = new \SendbirdSDK\DTOs\Sendbird\MessageResponseMessageEvents($value) : parent::assignMember($name, $value),
             'message_id' => is_int($value) ? $this->message_id = $value : parent::assignMember($name, $value),
@@ -71,11 +71,11 @@ final class Response extends \SDKGenerator\Runtime\DTO
             'message_survival_seconds' => is_int($value) ? $this->message_survival_seconds = $value : parent::assignMember($name, $value),
             'parent_message_id' => is_int($value) ? $this->parent_message_id = $value : parent::assignMember($name, $value),
             'parent_message_info' => $value instanceof \stdClass ? $this->parent_message_info = new \SendbirdSDK\DTOs\Sendbird\ParentMessageInfo($value) : parent::assignMember($name, $value),
-            'reactions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->reactions = new \SendbirdSDK\Collections\Sendbird\Message\Response\ReactionsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\Reaction::class)) : parent::assignMember($name, $value),
+            'reactions' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->reactions = new \SendbirdSDK\Collections\Sendbird\ReactionArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\Reaction::class)) : parent::assignMember($name, $value),
             'req_id' => is_string($value) ? $this->req_id = $value : parent::assignMember($name, $value),
             'require_auth' => is_bool($value) ? $this->require_auth = $value : parent::assignMember($name, $value),
             'silent' => is_bool($value) ? $this->silent = $value : parent::assignMember($name, $value),
-            'sorted_metaarray' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sorted_metaarray = new \SendbirdSDK\Collections\Send\ABotMessage\Request\SortedMetaarrayCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\SortedMetaarrayInner::class)) : parent::assignMember($name, $value),
+            'sorted_metaarray' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sorted_metaarray = new \SendbirdSDK\Collections\Sendbird\SortedMetaarrayInnerArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\SortedMetaarrayInner::class)) : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = $value : parent::assignMember($name, $value),
             'updated_at' => is_int($value) ? $this->updated_at = $value : parent::assignMember($name, $value),
             'user' => $value instanceof \stdClass ? $this->user = new \SendbirdSDK\DTOs\Sendbird\BasicUserInfo($value) : parent::assignMember($name, $value),

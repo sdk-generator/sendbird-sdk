@@ -6,21 +6,9 @@ namespace SendbirdSDK\Params\Query\V3\Users;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'active_mode' => 'active_mode',
-            'limit' => 'limit',
-            'metadatakey' => 'metadatakey',
-            'metadatavalues_in' => 'metadatavalues_in',
-            'nickname' => 'nickname',
-            'nickname_startswith' => 'nickname_startswith',
-            'show_bot' => 'show_bot',
-            'token' => 'token',
-            'user_ids' => 'user_ids',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
-    public ?\SendbirdSDK\Enums\V3\Users\Get\Query\ActiveModeEnum $active_mode;
+    public ?\SendbirdSDK\Enums\MemberActiveModeEnum $active_mode;
     public ?int $limit;
     public ?string $metadatakey;
     public ?string $metadatavalues_in;
@@ -30,7 +18,7 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public ?string $token;
     public ?string $user_ids;
 
-    public function __construct(\SendbirdSDK\Enums\V3\Users\Get\Query\ActiveModeEnum|null|\SDKGenerator\Runtime\Omitted $active_mode = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metadatakey = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metadatavalues_in = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $nickname = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $nickname_startswith = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_bot = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $token = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $user_ids = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(\SendbirdSDK\Enums\MemberActiveModeEnum|null|\SDKGenerator\Runtime\Omitted $active_mode = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metadatakey = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metadatavalues_in = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $nickname = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $nickname_startswith = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_bot = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $token = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $user_ids = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($active_mode !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->active_mode = $active_mode;

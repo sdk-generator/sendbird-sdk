@@ -10,13 +10,13 @@ namespace SendbirdSDK\DTOs;
 final class ListBlockedUsersResponse extends \SDKGenerator\Runtime\DTO
 {
     public string $next;
-    public \SendbirdSDK\Collections\Sendbird\GroupChannelDetail\OperatorsCollection $users;
+    public \SendbirdSDK\Collections\Sendbird\UserArray $users;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
             'next' => is_string($value) ? $this->next = $value : parent::assignMember($name, $value),
-            'users' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->users = new \SendbirdSDK\Collections\Sendbird\GroupChannelDetail\OperatorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\User::class)) : parent::assignMember($name, $value),
+            'users' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->users = new \SendbirdSDK\Collections\Sendbird\UserArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\User::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

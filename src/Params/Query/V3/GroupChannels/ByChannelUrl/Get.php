@@ -6,23 +6,15 @@ namespace SendbirdSDK\Params\Query\V3\GroupChannels\ByChannelUrl;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'member_active_mode' => 'member_active_mode',
-            'show_delivery_receipt' => 'show_delivery_receipt',
-            'show_member' => 'show_member',
-            'show_read_receipt' => 'show_read_receipt',
-            'user_id' => 'user_id',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
-    public ?\SendbirdSDK\Enums\V3\GroupChannels\ByChannelUrl\Get\Query\ActiveModeEnum $member_active_mode;
+    public ?\SendbirdSDK\Enums\MemberActiveModeEnum $member_active_mode;
     public ?bool $show_delivery_receipt;
     public ?bool $show_member;
     public ?bool $show_read_receipt;
     public ?string $user_id;
 
-    public function __construct(\SendbirdSDK\Enums\V3\GroupChannels\ByChannelUrl\Get\Query\ActiveModeEnum|null|\SDKGenerator\Runtime\Omitted $member_active_mode = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_delivery_receipt = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_member = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_read_receipt = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $user_id = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(\SendbirdSDK\Enums\MemberActiveModeEnum|null|\SDKGenerator\Runtime\Omitted $member_active_mode = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_delivery_receipt = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_member = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_read_receipt = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $user_id = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($member_active_mode !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->member_active_mode = $member_active_mode;

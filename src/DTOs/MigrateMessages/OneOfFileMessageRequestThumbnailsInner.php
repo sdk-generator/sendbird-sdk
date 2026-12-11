@@ -6,7 +6,7 @@ namespace SendbirdSDK\DTOs\MigrateMessages;
 
 final class OneOfFileMessageRequestThumbnailsInner extends \SDKGenerator\Runtime\OneOf
 {
-    protected const array TYPES = ['string', \SendbirdSDK\DTOs\InnerVariant2DTO::class];
+    protected const array TYPES = ['string', \stdClass::class];
     protected const array SELECTOR = [
         [
             'json' => [

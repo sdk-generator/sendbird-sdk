@@ -22,7 +22,7 @@ final class Leave extends \SendbirdSDK\SendbirdPlatformSDK
      * Type: string
      * Description: Specifies the unique ID of the user to leave all joined group channels.
      */
-    public static function put(string $user_id, \SendbirdSDK\DTOs\LeaveMyGroupChannelsRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\MyGroupChannels\Leave\Put $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function put(string $user_id, \SendbirdSDK\DTOs\LeaveMyGroupChannelsRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\MyGroupChannels\Leave\Put $headers = null): \stdClass
     {
         return self::client()->resource(\SendbirdSDK\Resources\V3\Users\ByUserId\MyGroupChannels\Leave::class)->put($user_id, $body, $headers);
     }

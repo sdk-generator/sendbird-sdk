@@ -30,11 +30,11 @@ final class Request extends \SDKGenerator\Runtime\DTO
     public string $file_name;
     public int $file_size;
     public string $file_type;
-    public \SendbirdSDK\Collections\StringCollection $mentioned_user_ids;
-    public \SendbirdSDK\Enums\MigrateMessages\FileMessage\Request\MessageTypeEnum $message_type;
+    public \TypedArray\StringArray $mentioned_user_ids;
+    public \SendbirdSDK\Enums\MessageType\FileMessageRequestEnum $message_type;
     public bool $require_auth;
-    public \SendbirdSDK\Collections\MigrateMessages\FileMessage\Request\SortedMetaarrayCollection $sorted_metaarray;
-    public \SendbirdSDK\Collections\MigrateMessages\FileMessage\Request\ThumbnailsCollection $thumbnails;
+    public \SendbirdSDK\Collections\SortedMetaarrayArray $sorted_metaarray;
+    public \SendbirdSDK\Collections\MigrateMessages\OneOfFileMessageRequestThumbnailsInnerArray $thumbnails;
     /**
      * Format: int64
      */
@@ -51,8 +51,8 @@ final class Request extends \SDKGenerator\Runtime\DTO
             'file_name' => is_string($value) ? $this->file_name = $value : parent::assignMember($name, $value),
             'file_size' => is_int($value) ? $this->file_size = $value : parent::assignMember($name, $value),
             'file_type' => is_string($value) ? $this->file_type = $value : parent::assignMember($name, $value),
-            'mentioned_user_ids' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->mentioned_user_ids = new \SendbirdSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
-            'message_type' => is_string($value) ? $this->message_type = \SendbirdSDK\Enums\MigrateMessages\FileMessage\Request\MessageTypeEnum::from($value) : parent::assignMember($name, $value),
+            'mentioned_user_ids' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->mentioned_user_ids = $list : parent::assignMember($name, $value),
+            'message_type' => is_string($value) ? $this->message_type = \SendbirdSDK\Enums\MessageType\FileMessageRequestEnum::from($value) : parent::assignMember($name, $value),
             'require_auth' => is_bool($value) ? $this->require_auth = $value : parent::assignMember($name, $value),
             'timestamp' => is_int($value) ? $this->timestamp = $value : parent::assignMember($name, $value),
             'url' => is_string($value) ? $this->url = $value : parent::assignMember($name, $value),

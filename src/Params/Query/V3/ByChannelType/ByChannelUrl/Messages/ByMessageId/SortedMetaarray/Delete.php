@@ -6,11 +6,7 @@ namespace SendbirdSDK\Params\Query\V3\ByChannelType\ByChannelUrl\Messages\ByMess
 
 final class Delete extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'keys' => 'keys',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?string $keys;
 

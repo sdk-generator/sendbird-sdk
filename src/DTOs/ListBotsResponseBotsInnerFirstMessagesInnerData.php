@@ -9,12 +9,12 @@ namespace SendbirdSDK\DTOs;
  */
 final class ListBotsResponseBotsInnerFirstMessagesInnerData extends \SDKGenerator\Runtime\DTO
 {
-    public \SendbirdSDK\Collections\StringCollection $suggested_replies;
+    public \TypedArray\StringArray $suggested_replies;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'suggested_replies' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->suggested_replies = new \SendbirdSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'suggested_replies' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->suggested_replies = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

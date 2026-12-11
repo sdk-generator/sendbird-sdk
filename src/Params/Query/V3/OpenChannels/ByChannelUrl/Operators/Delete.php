@@ -9,12 +9,8 @@ final class Delete extends \SDKGenerator\Runtime\QueryParams
     public const array REQUIRED_FIELDS = [
         'operator_ids',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'delete_all' => 'delete_all',
-            'operator_ids' => 'operator_ids',
-        ],
-    ];
+
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?bool $delete_all;
     public string $operator_ids;

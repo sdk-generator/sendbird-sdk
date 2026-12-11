@@ -10,51 +10,22 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
         'message_id',
         'message_ts',
     ];
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'custom_types' => 'custom_types',
-            'include' => 'include_',
-            'include_parent_message_info' => 'include_parent_message_info',
-            'include_poll_details' => 'include_poll_details',
-            'include_reactions' => 'include_reactions',
-            'include_reply_type' => 'include_reply_type',
-            'include_thread_info' => 'include_thread_info',
-            'including_removed' => 'including_removed',
-            'message_id' => 'message_id',
-            'message_ts' => 'message_ts',
-            'message_type' => 'message_type',
-            'next_limit' => 'next_limit',
-            'operator_filter' => 'operator_filter',
-            'prev_limit' => 'prev_limit',
-            'reverse' => 'reverse',
-            'sender_id' => 'sender_id',
-            'sender_ids' => 'sender_ids',
-            'show_subchannel_messages_only' => 'show_subchannel_messages_only',
-            'user_id' => 'user_id',
-            'with_sorted_meta_array' => 'with_sorted_meta_array',
-        ],
-    ];
 
-    protected const array PROPERTY_MAP = [
-        'include' => 'include_',
-    ];
-    protected const array WIRE_PROPERTY_MAP = [
-        'include_' => 'include',
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?string $custom_types;
-    public ?bool $include_;
+    public ?bool $include;
     public ?bool $include_parent_message_info;
     public ?bool $include_poll_details;
     public ?bool $include_reactions;
-    public ?\SendbirdSDK\Enums\V3\ByChannelType\ByChannelUrl\Messages\Get\Query\ReplyTypeEnum $include_reply_type;
+    public ?\SendbirdSDK\Enums\IncludeReplyTypeEnum $include_reply_type;
     public ?bool $include_thread_info;
     public ?bool $including_removed;
     public int $message_id;
     public int $message_ts;
-    public ?\SendbirdSDK\Enums\V3\ByChannelType\ByChannelUrl\Messages\Get\Query\MessageTypeEnum $message_type;
+    public ?\SendbirdSDK\Enums\MessageType\AMessageRequestEnum $message_type;
     public ?int $next_limit;
-    public ?\SendbirdSDK\Enums\V3\ByChannelType\ByChannelUrl\Messages\Get\Query\OperatorFilterEnum $operator_filter;
+    public ?\SendbirdSDK\Enums\OperatorFilterEnum $operator_filter;
     public ?int $prev_limit;
     public ?bool $reverse;
     public ?string $sender_id;
@@ -63,13 +34,13 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public ?string $user_id;
     public ?bool $with_sorted_meta_array;
 
-    public function __construct(int $message_id, int $message_ts, string|null|\SDKGenerator\Runtime\Omitted $custom_types = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $include_ = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $include_parent_message_info = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $include_poll_details = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $include_reactions = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\V3\ByChannelType\ByChannelUrl\Messages\Get\Query\ReplyTypeEnum|null|\SDKGenerator\Runtime\Omitted $include_reply_type = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $include_thread_info = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $including_removed = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\V3\ByChannelType\ByChannelUrl\Messages\Get\Query\MessageTypeEnum|null|\SDKGenerator\Runtime\Omitted $message_type = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $next_limit = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\V3\ByChannelType\ByChannelUrl\Messages\Get\Query\OperatorFilterEnum|null|\SDKGenerator\Runtime\Omitted $operator_filter = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $prev_limit = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $reverse = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $sender_id = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $sender_ids = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_subchannel_messages_only = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $user_id = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $with_sorted_meta_array = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(int $message_id, int $message_ts, string|null|\SDKGenerator\Runtime\Omitted $custom_types = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $include = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $include_parent_message_info = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $include_poll_details = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $include_reactions = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\IncludeReplyTypeEnum|null|\SDKGenerator\Runtime\Omitted $include_reply_type = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $include_thread_info = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $including_removed = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\MessageType\AMessageRequestEnum|null|\SDKGenerator\Runtime\Omitted $message_type = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $next_limit = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\OperatorFilterEnum|null|\SDKGenerator\Runtime\Omitted $operator_filter = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $prev_limit = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $reverse = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $sender_id = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $sender_ids = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_subchannel_messages_only = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $user_id = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $with_sorted_meta_array = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($custom_types !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->custom_types = $custom_types;
         }
-        if ($include_ !== \SDKGenerator\Runtime\Omitted::Value) {
-            $this->include_ = $include_;
+        if ($include !== \SDKGenerator\Runtime\Omitted::Value) {
+            $this->include = $include;
         }
         if ($include_parent_message_info !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->include_parent_message_info = $include_parent_message_info;

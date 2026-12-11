@@ -6,18 +6,7 @@ namespace SendbirdSDK\Params\Query\V3\OpenChannels;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'channel_urls' => 'channel_urls',
-            'custom_types' => 'custom_types',
-            'limit' => 'limit',
-            'name_contains' => 'name_contains',
-            'show_frozen' => 'show_frozen',
-            'show_metadata' => 'show_metadata',
-            'token' => 'token',
-            'url_contains' => 'url_contains',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?string $channel_urls;
     public ?string $custom_types;

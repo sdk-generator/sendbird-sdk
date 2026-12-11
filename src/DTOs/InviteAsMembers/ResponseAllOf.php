@@ -6,12 +6,12 @@ namespace SendbirdSDK\DTOs\InviteAsMembers;
 
 final class ResponseAllOf extends \SDKGenerator\Runtime\DTO
 {
-    public \SendbirdSDK\Collections\Sendbird\GroupChannelDetail\OperatorsCollection $operators;
+    public \SendbirdSDK\Collections\Sendbird\UserArray $operators;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'operators' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->operators = new \SendbirdSDK\Collections\Sendbird\GroupChannelDetail\OperatorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\User::class)) : parent::assignMember($name, $value),
+            'operators' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->operators = new \SendbirdSDK\Collections\Sendbird\UserArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\User::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

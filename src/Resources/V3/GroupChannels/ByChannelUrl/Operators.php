@@ -9,7 +9,7 @@ final class Operators extends \SendbirdSDK\Client
     private const array DELETE = [
         'method' => 'DELETE',
         'path' => '/v3/group_channels/{channel_url}/operators',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
     ];
 
     /**
@@ -25,12 +25,12 @@ final class Operators extends \SendbirdSDK\Client
      * Type: string
      * Description: Specifies the URL of the channel to cancel the registration of operators.
      */
-    public function delete(string $channel_url, ?\SendbirdSDK\Params\Query\V3\GroupChannels\ByChannelUrl\Operators\Delete $query = null, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Operators\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function delete(string $channel_url, ?\SendbirdSDK\Params\Query\V3\GroupChannels\ByChannelUrl\Operators\Delete $query = null, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Operators\Delete $headers = null): \stdClass
     {
         if ($query === null) {
             throw new \InvalidArgumentException('Required query parameters are absent.');
         }
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::DELETE), path: ['channel_url' => $channel_url], query: $query, headers: $headers);
         return $result;
     }
@@ -64,7 +64,7 @@ final class Operators extends \SendbirdSDK\Client
     private const array POST = [
         'method' => 'POST',
         'path' => '/v3/group_channels/{channel_url}/operators',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
         'requestBody' => [
             'type' => '\\SendbirdSDK\\DTOs\\RegisterOperatorsToAGroupChannelRequest',
             'nullable' => false,
@@ -82,9 +82,9 @@ final class Operators extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/assigning-a-user-role/register-operators-to-a-group-channel#1-register-operators-to-a-group-channel
      */
-    public function post(string $channel_url, \SendbirdSDK\DTOs\RegisterOperatorsToAGroupChannelRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Operators\Post $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function post(string $channel_url, \SendbirdSDK\DTOs\RegisterOperatorsToAGroupChannelRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Operators\Post $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::POST), path: ['channel_url' => $channel_url], body: $body, headers: $headers);
         return $result;
     }

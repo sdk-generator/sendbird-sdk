@@ -66,7 +66,7 @@ final class GroupChannels extends \SendbirdSDK\Client
     private const array DELETE_BY_CHANNEL_URL = [
         'method' => 'DELETE',
         'path' => '/v3/group_channels/{channel_url}',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
     ];
 
     /**
@@ -78,9 +78,9 @@ final class GroupChannels extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/delete-a-group-channel#1-delete-a-group-channel](https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/delete-a-group-channel#1-delete-a-group-channel)
      */
-    public function deleteByChannelUrl(string $channel_url, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function deleteByChannelUrl(string $channel_url, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Delete $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::DELETE_BY_CHANNEL_URL), path: ['channel_url' => $channel_url], headers: $headers);
         return $result;
     }

@@ -9,7 +9,7 @@ final class MarkAsRead extends \SendbirdSDK\Client
     private const array PUT = [
         'method' => 'PUT',
         'path' => '/v3/group_channels/{channel_url}/messages/mark_as_read',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
         'requestBody' => [
             'type' => '\\SendbirdSDK\\DTOs\\MarkChannelMessagesAsReadRequest',
             'nullable' => false,
@@ -27,9 +27,9 @@ final class MarkAsRead extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/message/read-receipts/mark-all-messages-as-read-message#1-mark-all-messages-as-read
      */
-    public function put(string $channel_url, \SendbirdSDK\DTOs\MarkChannelMessagesAsReadRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Messages\MarkAsRead\Put $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function put(string $channel_url, \SendbirdSDK\DTOs\MarkChannelMessagesAsReadRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Messages\MarkAsRead\Put $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::PUT), path: ['channel_url' => $channel_url], body: $body, headers: $headers);
         return $result;
     }

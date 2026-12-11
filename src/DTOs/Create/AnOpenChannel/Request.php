@@ -17,7 +17,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     public bool $is_dynamic_partitioned;
     public bool $is_ephemeral;
     public string $name;
-    public \SendbirdSDK\Collections\StringCollection $operator_ids;
+    public \TypedArray\StringArray $operator_ids;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -29,7 +29,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
             'is_dynamic_partitioned' => is_bool($value) ? $this->is_dynamic_partitioned = $value : parent::assignMember($name, $value),
             'is_ephemeral' => is_bool($value) ? $this->is_ephemeral = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'operator_ids' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->operator_ids = new \SendbirdSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'operator_ids' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->operator_ids = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

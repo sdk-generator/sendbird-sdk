@@ -50,7 +50,7 @@ final class Bots extends \SendbirdSDK\SendbirdPlatformSDK
      * https://sendbird.com/docs/chat/v3/platform-api/guides/bot-interface#2-delete-a-bot
      * ----------------------------
      */
-    public static function deleteByBotUserid(string $bot_userid, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Delete $headers = null): \SendbirdSDK\Responses\V3\Bots\ByBotUserid\Delete
+    public static function deleteByBotUserid(string $bot_userid, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Delete $headers = null): \stdClass
     {
         return self::client()->resource(\SendbirdSDK\Resources\V3\Bots::class)->deleteByBotUserid($bot_userid, $headers);
     }

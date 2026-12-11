@@ -19,7 +19,7 @@ final class User extends \SDKGenerator\Runtime\DTO
      * Format: int64
      */
     public int $created_at;
-    public ?\SendbirdSDK\Collections\StringCollection $discovery_keys;
+    public ?\TypedArray\StringArray $discovery_keys;
     public bool $has_ever_logged_in;
     public bool $is_active;
     public bool $is_created;
@@ -31,13 +31,13 @@ final class User extends \SDKGenerator\Runtime\DTO
      */
     public int $last_seen_at;
     public string $locale;
-    public ?\SendbirdSDK\DTOs\Sendbird\User\MetadataDTO $metadata;
+    public ?\stdClass $metadata;
     public ?string $nickname;
     public string $phone_number;
-    public ?\SendbirdSDK\Collections\StringCollection $preferred_languages;
+    public ?\TypedArray\StringArray $preferred_languages;
     public string $profile_url;
     public bool $require_auth_for_profile_image;
-    public ?\SendbirdSDK\Enums\Sendbird\User\StateEnum $state;
+    public ?\SendbirdSDK\Enums\StateEnum $state;
     public int $unread_channel_count;
     public int $unread_message_count;
     public string $user_id;
@@ -47,7 +47,7 @@ final class User extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'access_token' => is_string($value) ? $this->access_token = $value : parent::assignMember($name, $value),
             'created_at' => is_int($value) ? $this->created_at = $value : parent::assignMember($name, $value),
-            'discovery_keys' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item))) ? $this->discovery_keys = $value === null ? null : new \SendbirdSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'discovery_keys' => $value === null ? $this->discovery_keys = null : (($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->discovery_keys = $list : parent::assignMember($name, $value)),
             'has_ever_logged_in' => is_bool($value) ? $this->has_ever_logged_in = $value : parent::assignMember($name, $value),
             'is_active' => is_bool($value) ? $this->is_active = $value : parent::assignMember($name, $value),
             'is_created' => is_bool($value) ? $this->is_created = $value : parent::assignMember($name, $value),
@@ -58,10 +58,10 @@ final class User extends \SDKGenerator\Runtime\DTO
             'locale' => is_string($value) ? $this->locale = $value : parent::assignMember($name, $value),
             'nickname' => $value === null || is_string($value) ? $this->nickname = $value : parent::assignMember($name, $value),
             'phone_number' => is_string($value) ? $this->phone_number = $value : parent::assignMember($name, $value),
-            'preferred_languages' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item))) ? $this->preferred_languages = $value === null ? null : new \SendbirdSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'preferred_languages' => $value === null ? $this->preferred_languages = null : (($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->preferred_languages = $list : parent::assignMember($name, $value)),
             'profile_url' => is_string($value) ? $this->profile_url = $value : parent::assignMember($name, $value),
             'require_auth_for_profile_image' => is_bool($value) ? $this->require_auth_for_profile_image = $value : parent::assignMember($name, $value),
-            'state' => $value === null || is_string($value) ? $this->state = $value === null ? null : \SendbirdSDK\Enums\Sendbird\User\StateEnum::from($value) : parent::assignMember($name, $value),
+            'state' => $value === null || is_string($value) ? $this->state = $value === null ? null : \SendbirdSDK\Enums\StateEnum::from($value) : parent::assignMember($name, $value),
             'unread_channel_count' => is_int($value) ? $this->unread_channel_count = $value : parent::assignMember($name, $value),
             'unread_message_count' => is_int($value) ? $this->unread_message_count = $value : parent::assignMember($name, $value),
             'user_id' => is_string($value) ? $this->user_id = $value : parent::assignMember($name, $value),

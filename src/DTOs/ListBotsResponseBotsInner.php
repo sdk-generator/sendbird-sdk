@@ -18,7 +18,7 @@ final class ListBotsResponseBotsInner extends \SDKGenerator\Runtime\DTO
      */
     public int $created_at;
     public bool $enable_mark_as_read;
-    public \SendbirdSDK\Collections\ListBotsResponseBotsInner\FirstMessagesCollection $first_messages;
+    public \SendbirdSDK\Collections\ListBotsResponseBotsInnerFirstMessagesInnerArray $first_messages;
     public bool $is_privacy_mode;
     public \SendbirdSDK\DTOs\ListBotsResponseBotsInnerSafeguard $safeguard;
     public bool $show_member;
@@ -32,7 +32,7 @@ final class ListBotsResponseBotsInner extends \SDKGenerator\Runtime\DTO
             'channel_invitation_preference' => is_int($value) ? $this->channel_invitation_preference = $value : parent::assignMember($name, $value),
             'created_at' => is_int($value) ? $this->created_at = $value : parent::assignMember($name, $value),
             'enable_mark_as_read' => is_bool($value) ? $this->enable_mark_as_read = $value : parent::assignMember($name, $value),
-            'first_messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->first_messages = new \SendbirdSDK\Collections\ListBotsResponseBotsInner\FirstMessagesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\ListBotsResponseBotsInnerFirstMessagesInner::class)) : parent::assignMember($name, $value),
+            'first_messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->first_messages = new \SendbirdSDK\Collections\ListBotsResponseBotsInnerFirstMessagesInnerArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\ListBotsResponseBotsInnerFirstMessagesInner::class)) : parent::assignMember($name, $value),
             'is_privacy_mode' => is_bool($value) ? $this->is_privacy_mode = $value : parent::assignMember($name, $value),
             'safeguard' => $value instanceof \stdClass ? $this->safeguard = new \SendbirdSDK\DTOs\ListBotsResponseBotsInnerSafeguard($value) : parent::assignMember($name, $value),
             'show_member' => is_bool($value) ? $this->show_member = $value : parent::assignMember($name, $value),

@@ -11,7 +11,7 @@ final class ParentMessageInfo extends \SDKGenerator\Runtime\DTO
 {
     public string $custom_type;
     public \SendbirdSDK\DTOs\Sendbird\File $file;
-    public \SendbirdSDK\Collections\Sendbird\Message\Response\FilesCollection $files;
+    public \SendbirdSDK\Collections\Sendbird\FileArray $files;
     public string $message;
     /**
      * Format: int64
@@ -25,7 +25,7 @@ final class ParentMessageInfo extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'custom_type' => is_string($value) ? $this->custom_type = $value : parent::assignMember($name, $value),
             'file' => $value instanceof \stdClass ? $this->file = new \SendbirdSDK\DTOs\Sendbird\File($value) : parent::assignMember($name, $value),
-            'files' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->files = new \SendbirdSDK\Collections\Sendbird\Message\Response\FilesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\File::class)) : parent::assignMember($name, $value),
+            'files' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->files = new \SendbirdSDK\Collections\Sendbird\FileArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\File::class)) : parent::assignMember($name, $value),
             'message' => is_string($value) ? $this->message = $value : parent::assignMember($name, $value),
             'ts' => is_int($value) ? $this->ts = $value : parent::assignMember($name, $value),
             'type' => is_string($value) ? $this->type = $value : parent::assignMember($name, $value),
