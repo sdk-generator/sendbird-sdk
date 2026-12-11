@@ -48,7 +48,7 @@ final class OpenChannels extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/delete-an-open-channel#1-delete-an-open-channel
      */
-    public static function deleteByChannelUrl(string $channel_url, ?\SendbirdSDK\Headers\V3\OpenChannels\ByChannelUrl\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function deleteByChannelUrl(string $channel_url, ?\SendbirdSDK\Headers\V3\OpenChannels\ByChannelUrl\Delete $headers = null): \stdClass
     {
         return self::client()->resource(\SendbirdSDK\Resources\V3\OpenChannels::class)->deleteByChannelUrl($channel_url, $headers);
     }

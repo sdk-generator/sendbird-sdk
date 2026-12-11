@@ -71,7 +71,7 @@ final class Block extends \SendbirdSDK\Client
     private const array DELETE_BY_TARGET_ID = [
         'method' => 'DELETE',
         'path' => '/v3/users/{user_id}/block/{target_id}',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
     ];
 
     /**
@@ -83,9 +83,9 @@ final class Block extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/moderation/blocking-users/unblock-a-user#1-unblock-a-user
      */
-    public function deleteByTargetId(\SendbirdSDK\PathParams\V3\Users\ByUserId\Block\ByTargetId $identifier, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Block\ByTargetId\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function deleteByTargetId(\SendbirdSDK\PathParams\V3\Users\ByUserId\Block\ByTargetId $identifier, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Block\ByTargetId\Delete $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::DELETE_BY_TARGET_ID), path: $identifier, headers: $headers);
         return $result;
     }

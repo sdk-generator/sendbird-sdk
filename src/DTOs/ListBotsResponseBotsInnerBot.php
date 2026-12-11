@@ -14,7 +14,7 @@ final class ListBotsResponseBotsInnerBot extends \SDKGenerator\Runtime\DTO
     ];
 
     public string $ai_agent_type;
-    public \SendbirdSDK\DTOs\ListBotsResponseBotsInnerBot\BotMetadataDTO $bot_metadata;
+    public \stdClass $bot_metadata;
     public string $bot_nickname;
     public string $bot_profile_url;
     public bool $bot_require_auth_for_profile_image;

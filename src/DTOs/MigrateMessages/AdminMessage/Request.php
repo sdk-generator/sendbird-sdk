@@ -27,10 +27,10 @@ final class Request extends \SDKGenerator\Runtime\DTO
     public string $data;
     public string $dedup_id;
     public bool $is_silent;
-    public \SendbirdSDK\Collections\StringCollection $mentioned_user_ids;
+    public \TypedArray\StringArray $mentioned_user_ids;
     public string $message;
-    public \SendbirdSDK\Enums\MigrateMessages\AdminMessage\Request\MessageTypeEnum $message_type;
-    public \SendbirdSDK\Collections\MigrateMessages\AdminMessage\Request\SortedMetaarrayCollection $sorted_metaarray;
+    public \SendbirdSDK\Enums\MessageType\AdminMessageRequestEnum $message_type;
+    public \SendbirdSDK\Collections\SortedMetaarrayArray $sorted_metaarray;
     /**
      * Format: int64
      */
@@ -43,9 +43,9 @@ final class Request extends \SDKGenerator\Runtime\DTO
             'data' => is_string($value) ? $this->data = $value : parent::assignMember($name, $value),
             'dedup_id' => is_string($value) ? $this->dedup_id = $value : parent::assignMember($name, $value),
             'is_silent' => is_bool($value) ? $this->is_silent = $value : parent::assignMember($name, $value),
-            'mentioned_user_ids' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->mentioned_user_ids = new \SendbirdSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'mentioned_user_ids' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->mentioned_user_ids = $list : parent::assignMember($name, $value),
             'message' => is_string($value) ? $this->message = $value : parent::assignMember($name, $value),
-            'message_type' => is_string($value) ? $this->message_type = \SendbirdSDK\Enums\MigrateMessages\AdminMessage\Request\MessageTypeEnum::from($value) : parent::assignMember($name, $value),
+            'message_type' => is_string($value) ? $this->message_type = \SendbirdSDK\Enums\MessageType\AdminMessageRequestEnum::from($value) : parent::assignMember($name, $value),
             'timestamp' => is_int($value) ? $this->timestamp = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

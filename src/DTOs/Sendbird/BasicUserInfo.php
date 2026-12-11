@@ -15,11 +15,11 @@ final class BasicUserInfo extends \SDKGenerator\Runtime\DTO
 
     public bool $is_active;
     public bool $is_blocked_by_me;
-    public ?\SendbirdSDK\DTOs\Sendbird\BasicUserInfo\MetadataDTO $metadata;
+    public ?\stdClass $metadata;
     public ?string $nickname;
     public string $profile_url;
     public bool $require_auth_for_profile_image;
-    public \SendbirdSDK\Enums\Sendbird\BasicUserInfo\RoleEnum $role;
+    public \SendbirdSDK\Enums\RoleEnum $role;
     public string $user_id;
 
     protected function assignMember(string $name, mixed $value): void
@@ -30,7 +30,7 @@ final class BasicUserInfo extends \SDKGenerator\Runtime\DTO
             'nickname' => $value === null || is_string($value) ? $this->nickname = $value : parent::assignMember($name, $value),
             'profile_url' => is_string($value) ? $this->profile_url = $value : parent::assignMember($name, $value),
             'require_auth_for_profile_image' => is_bool($value) ? $this->require_auth_for_profile_image = $value : parent::assignMember($name, $value),
-            'role' => is_string($value) ? $this->role = \SendbirdSDK\Enums\Sendbird\BasicUserInfo\RoleEnum::from($value) : parent::assignMember($name, $value),
+            'role' => is_string($value) ? $this->role = \SendbirdSDK\Enums\RoleEnum::from($value) : parent::assignMember($name, $value),
             'user_id' => is_string($value) ? $this->user_id = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

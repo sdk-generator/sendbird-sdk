@@ -13,13 +13,13 @@ final class GroupChannelListMembersResponse extends \SDKGenerator\Runtime\DTO
         'members',
     ];
 
-    public \SendbirdSDK\Collections\Sendbird\GroupChannel\MembersCollection $members;
+    public \SendbirdSDK\Collections\Sendbird\MemberArray $members;
     public string $next;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'members' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->members = new \SendbirdSDK\Collections\Sendbird\GroupChannel\MembersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\Member::class)) : parent::assignMember($name, $value),
+            'members' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->members = new \SendbirdSDK\Collections\Sendbird\MemberArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\Member::class)) : parent::assignMember($name, $value),
             'next' => is_string($value) ? $this->next = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

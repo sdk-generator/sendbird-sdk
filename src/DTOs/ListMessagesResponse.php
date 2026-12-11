@@ -9,12 +9,12 @@ namespace SendbirdSDK\DTOs;
  */
 final class ListMessagesResponse extends \SDKGenerator\Runtime\DTO
 {
-    public \SendbirdSDK\Collections\ListMessagesResponse\MessagesCollection $messages;
+    public \SendbirdSDK\Collections\Sendbird\Message\ResponseArray $messages;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messages = new \SendbirdSDK\Collections\ListMessagesResponse\MessagesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\Message\Response::class)) : parent::assignMember($name, $value),
+            'messages' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->messages = new \SendbirdSDK\Collections\Sendbird\Message\ResponseArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\Message\Response::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

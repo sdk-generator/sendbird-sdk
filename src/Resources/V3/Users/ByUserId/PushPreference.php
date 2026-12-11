@@ -9,7 +9,7 @@ final class PushPreference extends \SendbirdSDK\Client
     private const array DELETE = [
         'method' => 'DELETE',
         'path' => '/v3/users/{user_id}/push_preference',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
     ];
 
     /**
@@ -33,9 +33,9 @@ final class PushPreference extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/reset-push-notification-preferences#1-reset-push-notification-preferences](https://sendbird.com/docs/chat/platform-api/v3/user/configuring-notification-preferences/reset-push-notification-preferences#1-reset-push-notification-preferences)
      */
-    public function delete(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\PushPreference\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function delete(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\PushPreference\Delete $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::DELETE), path: ['user_id' => $user_id], headers: $headers);
         return $result;
     }

@@ -25,9 +25,9 @@ final class OpenChannel extends \SDKGenerator\Runtime\DTO
     public bool $is_dynamic_partitioned;
     public bool $is_ephemeral;
     public int $max_length_message;
-    public ?\SendbirdSDK\DTOs\Sendbird\OpenChannel\MetadataDTO $metadata;
+    public ?\stdClass $metadata;
     public string $name;
-    public \SendbirdSDK\Collections\Sendbird\Message\Response\MentionedUsersCollection $operators;
+    public \SendbirdSDK\Collections\Sendbird\BasicUserInfoArray $operators;
     public int $participant_count;
 
     protected function assignMember(string $name, mixed $value): void
@@ -43,7 +43,7 @@ final class OpenChannel extends \SDKGenerator\Runtime\DTO
             'is_ephemeral' => is_bool($value) ? $this->is_ephemeral = $value : parent::assignMember($name, $value),
             'max_length_message' => is_int($value) ? $this->max_length_message = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'operators' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->operators = new \SendbirdSDK\Collections\Sendbird\Message\Response\MentionedUsersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\BasicUserInfo::class)) : parent::assignMember($name, $value),
+            'operators' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->operators = new \SendbirdSDK\Collections\Sendbird\BasicUserInfoArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\BasicUserInfo::class)) : parent::assignMember($name, $value),
             'participant_count' => is_int($value) ? $this->participant_count = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

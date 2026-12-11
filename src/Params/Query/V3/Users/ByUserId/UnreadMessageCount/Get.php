@@ -6,12 +6,7 @@ namespace SendbirdSDK\Params\Query\V3\Users\ByUserId\UnreadMessageCount;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'custom_types' => 'custom_types',
-            'super_mode' => 'super_mode',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?string $custom_types;
     public ?string $super_mode;

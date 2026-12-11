@@ -9,7 +9,7 @@ namespace SendbirdSDK\DTOs;
  */
 final class ListOpenChannelsResponse extends \SDKGenerator\Runtime\DTO
 {
-    public \SendbirdSDK\Collections\ListOpenChannelsResponse\ChannelsCollection $channels;
+    public \SendbirdSDK\Collections\Sendbird\OpenChannelArray $channels;
     public string $next;
     /**
      * Format: int64
@@ -19,7 +19,7 @@ final class ListOpenChannelsResponse extends \SDKGenerator\Runtime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'channels' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->channels = new \SendbirdSDK\Collections\ListOpenChannelsResponse\ChannelsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\OpenChannel::class)) : parent::assignMember($name, $value),
+            'channels' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->channels = new \SendbirdSDK\Collections\Sendbird\OpenChannelArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\OpenChannel::class)) : parent::assignMember($name, $value),
             'next' => is_string($value) ? $this->next = $value : parent::assignMember($name, $value),
             'ts' => is_int($value) ? $this->ts = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),

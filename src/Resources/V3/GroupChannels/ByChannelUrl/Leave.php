@@ -9,7 +9,7 @@ final class Leave extends \SendbirdSDK\Client
     private const array PUT = [
         'method' => 'PUT',
         'path' => '/v3/group_channels/{channel_url}/leave',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
         'requestBody' => [
             'type' => '\\SendbirdSDK\\DTOs\\LeaveAChannelRequest',
             'nullable' => false,
@@ -28,9 +28,9 @@ final class Leave extends \SendbirdSDK\Client
      * https://sendbird.com/docs/chat/v3/platform-api/guides/group-channel#2-leave-a-channel
      * ----------------------------
      */
-    public function put(string $channel_url, \SendbirdSDK\DTOs\LeaveAChannelRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Leave\Put $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function put(string $channel_url, \SendbirdSDK\DTOs\LeaveAChannelRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Leave\Put $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::PUT), path: ['channel_url' => $channel_url], body: $body, headers: $headers);
         return $result;
     }

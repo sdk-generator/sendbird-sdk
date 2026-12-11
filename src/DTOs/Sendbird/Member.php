@@ -18,7 +18,7 @@ final class Member extends \SDKGenerator\Runtime\DTO
      */
     public int $delivered_ts;
     public bool $do_not_disturb;
-    public ?\SendbirdSDK\Collections\StringCollection $friend_discovery_key;
+    public ?\TypedArray\StringArray $friend_discovery_key;
     public ?string $friend_name;
     public bool $is_active;
     public bool $is_blocked_by_me;
@@ -29,7 +29,7 @@ final class Member extends \SDKGenerator\Runtime\DTO
      * Format: int64
      */
     public int $last_seen_at;
-    public ?\SendbirdSDK\DTOs\Sendbird\Member\MetadataDTO $metadata;
+    public ?\stdClass $metadata;
     public string $muted_description;
     /**
      * Format: int64
@@ -38,14 +38,14 @@ final class Member extends \SDKGenerator\Runtime\DTO
     public ?string $nickname;
     public string $profile_url;
     public bool $push_enabled;
-    public \SendbirdSDK\Enums\Sendbird\PushTriggerOption $push_trigger_option;
+    public \SendbirdSDK\Enums\PushTriggerOption\SendbirdEnum $push_trigger_option;
     /**
      * Format: int64
      */
     public int $read_ts;
     public bool $require_auth_for_profile_image;
-    public ?\SendbirdSDK\Enums\Sendbird\Member\RoleEnum $role;
-    public ?\SendbirdSDK\Enums\Sendbird\Member\StateEnum $state;
+    public ?\SendbirdSDK\Enums\RoleEnum $role;
+    public ?\SendbirdSDK\Enums\StateEnum $state;
     public string $user_id;
 
     protected function assignMember(string $name, mixed $value): void
@@ -53,7 +53,7 @@ final class Member extends \SDKGenerator\Runtime\DTO
         match ($name) {
             'delivered_ts' => is_int($value) ? $this->delivered_ts = $value : parent::assignMember($name, $value),
             'do_not_disturb' => is_bool($value) ? $this->do_not_disturb = $value : parent::assignMember($name, $value),
-            'friend_discovery_key' => $value === null || (is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item))) ? $this->friend_discovery_key = $value === null ? null : new \SendbirdSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'friend_discovery_key' => $value === null ? $this->friend_discovery_key = null : (($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->friend_discovery_key = $list : parent::assignMember($name, $value)),
             'friend_name' => $value === null || is_string($value) ? $this->friend_name = $value : parent::assignMember($name, $value),
             'is_active' => is_bool($value) ? $this->is_active = $value : parent::assignMember($name, $value),
             'is_blocked_by_me' => is_bool($value) ? $this->is_blocked_by_me = $value : parent::assignMember($name, $value),
@@ -66,11 +66,11 @@ final class Member extends \SDKGenerator\Runtime\DTO
             'nickname' => $value === null || is_string($value) ? $this->nickname = $value : parent::assignMember($name, $value),
             'profile_url' => is_string($value) ? $this->profile_url = $value : parent::assignMember($name, $value),
             'push_enabled' => is_bool($value) ? $this->push_enabled = $value : parent::assignMember($name, $value),
-            'push_trigger_option' => is_string($value) ? $this->push_trigger_option = \SendbirdSDK\Enums\Sendbird\PushTriggerOption::from($value) : parent::assignMember($name, $value),
+            'push_trigger_option' => is_string($value) ? $this->push_trigger_option = \SendbirdSDK\Enums\PushTriggerOption\SendbirdEnum::from($value) : parent::assignMember($name, $value),
             'read_ts' => is_int($value) ? $this->read_ts = $value : parent::assignMember($name, $value),
             'require_auth_for_profile_image' => is_bool($value) ? $this->require_auth_for_profile_image = $value : parent::assignMember($name, $value),
-            'role' => $value === null || is_string($value) ? $this->role = $value === null ? null : \SendbirdSDK\Enums\Sendbird\Member\RoleEnum::from($value) : parent::assignMember($name, $value),
-            'state' => $value === null || is_string($value) ? $this->state = $value === null ? null : \SendbirdSDK\Enums\Sendbird\Member\StateEnum::from($value) : parent::assignMember($name, $value),
+            'role' => $value === null || is_string($value) ? $this->role = $value === null ? null : \SendbirdSDK\Enums\RoleEnum::from($value) : parent::assignMember($name, $value),
+            'state' => $value === null || is_string($value) ? $this->state = $value === null ? null : \SendbirdSDK\Enums\StateEnum::from($value) : parent::assignMember($name, $value),
             'user_id' => is_string($value) ? $this->user_id = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

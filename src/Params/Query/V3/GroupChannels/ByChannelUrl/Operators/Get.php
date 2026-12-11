@@ -6,12 +6,7 @@ namespace SendbirdSDK\Params\Query\V3\GroupChannels\ByChannelUrl\Operators;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'limit' => 'limit',
-            'token' => 'token',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?int $limit;
     public ?string $token;

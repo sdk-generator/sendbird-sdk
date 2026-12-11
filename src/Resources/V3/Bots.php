@@ -62,7 +62,7 @@ final class Bots extends \SendbirdSDK\Client
     private const array DELETE_BY_BOT_USERID = [
         'method' => 'DELETE',
         'path' => '/v3/bots/{bot_userid}',
-        'responseType' => '\\SendbirdSDK\\Responses\\V3\\Bots\\ByBotUserid\\Delete',
+        'responseType' => '\\stdClass',
     ];
 
     /**
@@ -75,9 +75,9 @@ final class Bots extends \SendbirdSDK\Client
      * https://sendbird.com/docs/chat/v3/platform-api/guides/bot-interface#2-delete-a-bot
      * ----------------------------
      */
-    public function deleteByBotUserid(string $bot_userid, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Delete $headers = null): \SendbirdSDK\Responses\V3\Bots\ByBotUserid\Delete
+    public function deleteByBotUserid(string $bot_userid, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Delete $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\Responses\V3\Bots\ByBotUserid\Delete $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::DELETE_BY_BOT_USERID), path: ['bot_userid' => $bot_userid], headers: $headers);
         return $result;
     }

@@ -9,7 +9,7 @@ final class Channels extends \SendbirdSDK\Client
     private const array DELETE = [
         'method' => 'DELETE',
         'path' => '/v3/bots/{bot_userid}/channels',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
     ];
 
     /**
@@ -21,9 +21,9 @@ final class Channels extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/bot/managing-a-bot/leave-channels#1-leave-channels](https://sendbird.com/docs/chat/platform-api/v3/bot/managing-a-bot/leave-channels#1-leave-channels)
      */
-    public function delete(string $bot_userid, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Channels\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function delete(string $bot_userid, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Channels\Delete $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::DELETE), path: ['bot_userid' => $bot_userid], headers: $headers);
         return $result;
     }
@@ -59,7 +59,7 @@ final class Channels extends \SendbirdSDK\Client
     private const array DELETE_BY_CHANNEL_URL = [
         'method' => 'DELETE',
         'path' => '/v3/bots/{bot_userid}/channels/{channel_url}',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
     ];
 
     /**
@@ -71,9 +71,9 @@ final class Channels extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/bot/managing-a-bot/leave-channels#1-leave-channels](https://sendbird.com/docs/chat/platform-api/v3/bot/managing-a-bot/leave-channels#1-leave-channels)
      */
-    public function deleteByChannelUrl(\SendbirdSDK\PathParams\V3\Bots\ByBotUserid\Channels\ByChannelUrl $identifier, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Channels\ByChannelUrl\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function deleteByChannelUrl(\SendbirdSDK\PathParams\V3\Bots\ByBotUserid\Channels\ByChannelUrl $identifier, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Channels\ByChannelUrl\Delete $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::DELETE_BY_CHANNEL_URL), path: $identifier, headers: $headers);
         return $result;
     }

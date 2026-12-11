@@ -11,7 +11,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
     ];
 
     public bool $include_ts;
-    public ?\SendbirdSDK\DTOs\Create\AChannelMetadata\Request\MetadataDTO $metadata;
+    public ?\stdClass $metadata;
 
     protected function assignMember(string $name, mixed $value): void
     {

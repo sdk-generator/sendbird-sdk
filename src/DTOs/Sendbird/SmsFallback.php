@@ -9,13 +9,13 @@ namespace SendbirdSDK\DTOs\Sendbird;
  */
 final class SmsFallback extends \SDKGenerator\Runtime\DTO
 {
-    public \SendbirdSDK\Collections\StringCollection $exclude_user_ids;
+    public \TypedArray\StringArray $exclude_user_ids;
     public int $wait_seconds;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'exclude_user_ids' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->exclude_user_ids = new \SendbirdSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'exclude_user_ids' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->exclude_user_ids = $list : parent::assignMember($name, $value),
             'wait_seconds' => is_int($value) ? $this->wait_seconds = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

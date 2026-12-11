@@ -9,7 +9,7 @@ final class Metadata extends \SendbirdSDK\Client
     private const array DELETE = [
         'method' => 'DELETE',
         'path' => '/v3/{channel_type}/{channel_url}/metadata',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
     ];
 
     /**
@@ -29,9 +29,9 @@ final class Metadata extends \SendbirdSDK\Client
      *      Type: string
      *      Description: Specifies the URL of the channel which has the metadata to delete.
      */
-    public function delete(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Metadata\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function delete(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Metadata\Delete $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::DELETE), path: $identifier, headers: $headers);
         return $result;
     }
@@ -39,7 +39,7 @@ final class Metadata extends \SendbirdSDK\Client
     private const array GET = [
         'method' => 'GET',
         'path' => '/v3/{channel_type}/{channel_url}/metadata',
-        'responseType' => '\\SendbirdSDK\\DTOs\\View\\AChannelMetadata\\Response',
+        'responseType' => '\\stdClass',
     ];
 
     /**
@@ -59,9 +59,9 @@ final class Metadata extends \SendbirdSDK\Client
      *      Type: string
      *      Description: Specifies the URL of the target channel.
      */
-    public function get(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, ?\SendbirdSDK\Params\Query\V3\ByChannelType\ByChannelUrl\Metadata\Get $query = null, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Metadata\Get $headers = null): \SendbirdSDK\DTOs\View\AChannelMetadata\Response
+    public function get(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, ?\SendbirdSDK\Params\Query\V3\ByChannelType\ByChannelUrl\Metadata\Get $query = null, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Metadata\Get $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\View\AChannelMetadata\Response $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::GET), path: $identifier, query: $query, headers: $headers);
         return $result;
     }
@@ -98,7 +98,7 @@ final class Metadata extends \SendbirdSDK\Client
     private const array PUT = [
         'method' => 'PUT',
         'path' => '/v3/{channel_type}/{channel_url}/metadata',
-        'responseType' => '\\SendbirdSDK\\DTOs\\Update\\AChannelMetadata\\Response',
+        'responseType' => '\\stdClass',
         'requestBody' => [
             'type' => '\\SendbirdSDK\\DTOs\\Update\\AChannelMetadata\\Request',
             'nullable' => false,
@@ -124,9 +124,9 @@ final class Metadata extends \SendbirdSDK\Client
      *      Type: string
      *      Description: Specifies the URL of the target channel.
      */
-    public function put(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, \SendbirdSDK\DTOs\Update\AChannelMetadata\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Metadata\Put $headers = null): \SendbirdSDK\DTOs\Update\AChannelMetadata\Response
+    public function put(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Metadata $identifier, \SendbirdSDK\DTOs\Update\AChannelMetadata\Request|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Metadata\Put $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\Update\AChannelMetadata\Response $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::PUT), path: $identifier, body: $body, headers: $headers);
         return $result;
     }

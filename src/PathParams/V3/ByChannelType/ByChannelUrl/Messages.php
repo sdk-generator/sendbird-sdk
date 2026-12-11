@@ -4,21 +4,20 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl;
 
-final class Messages extends \SDKGenerator\Runtime\DTO
+final class Messages extends \SDKGenerator\Runtime\PathParams
 {
     public const array REQUIRED_FIELDS = [
         'channel_type',
         'channel_url',
     ];
-    public const array OPERATION_FIELDS = [
-        'path' => [
-            'channel_type' => 'channel_type',
-            'channel_url' => 'channel_url',
-        ],
-        'query' => [],
-        'header' => [],
-    ];
 
-    public \SendbirdSDK\Enums\V3\ByChannelType\ByChannelUrl\Messages\Get\Path\ChannelTypeEnum $channel_type;
+    public \SendbirdSDK\Enums\ChannelTypeEnum $channel_type;
     public string $channel_url;
+
+    public function __construct(\SendbirdSDK\Enums\ChannelTypeEnum $channel_type, string $channel_url)
+    {
+        $this->channel_type = $channel_type;
+        $this->channel_url = $channel_url;
+        $this->validateLevel('request');
+    }
 }

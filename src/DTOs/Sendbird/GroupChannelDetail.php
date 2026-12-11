@@ -41,10 +41,10 @@ final class GroupChannelDetail extends \SDKGenerator\Runtime\DTO
     public \SendbirdSDK\DTOs\Sendbird\Message\Response $last_message;
     public int $max_length_message;
     public int $member_count;
-    public \SendbirdSDK\Collections\Sendbird\GroupChannel\MembersCollection $members;
+    public \SendbirdSDK\Collections\Sendbird\MemberArray $members;
     public int $message_survival_seconds;
     public string $name;
-    public \SendbirdSDK\Collections\Sendbird\GroupChannelDetail\OperatorsCollection $operators;
+    public \SendbirdSDK\Collections\Sendbird\UserArray $operators;
     public \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail\ReadReceiptMap $read_receipt;
     public \SendbirdSDK\DTOs\Sendbird\SmsFallback $sms_fallback;
     public int $unread_mention_count;
@@ -60,6 +60,7 @@ final class GroupChannelDetail extends \SDKGenerator\Runtime\DTO
             'created_by' => $value instanceof \stdClass ? $this->created_by = new \SendbirdSDK\DTOs\Sendbird\BasicUserInfo($value) : parent::assignMember($name, $value),
             'custom_type' => is_string($value) ? $this->custom_type = $value : parent::assignMember($name, $value),
             'data' => is_string($value) ? $this->data = $value : parent::assignMember($name, $value),
+            'delivery_receipt' => $value instanceof \stdClass ? $this->delivery_receipt = new \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail\DeliveryReceiptMap($value) : parent::assignMember($name, $value),
             'disappearing_message' => $value instanceof \stdClass ? $this->disappearing_message = new \SendbirdSDK\DTOs\Sendbird\DisappearingMessage($value) : parent::assignMember($name, $value),
             'freeze' => is_bool($value) ? $this->freeze = $value : parent::assignMember($name, $value),
             'has_ai_bot' => is_bool($value) ? $this->has_ai_bot = $value : parent::assignMember($name, $value),
@@ -77,10 +78,11 @@ final class GroupChannelDetail extends \SDKGenerator\Runtime\DTO
             'last_message' => $value instanceof \stdClass ? $this->last_message = new \SendbirdSDK\DTOs\Sendbird\Message\Response($value) : parent::assignMember($name, $value),
             'max_length_message' => is_int($value) ? $this->max_length_message = $value : parent::assignMember($name, $value),
             'member_count' => is_int($value) ? $this->member_count = $value : parent::assignMember($name, $value),
-            'members' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->members = new \SendbirdSDK\Collections\Sendbird\GroupChannel\MembersCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\Member::class)) : parent::assignMember($name, $value),
+            'members' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->members = new \SendbirdSDK\Collections\Sendbird\MemberArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\Member::class)) : parent::assignMember($name, $value),
             'message_survival_seconds' => is_int($value) ? $this->message_survival_seconds = $value : parent::assignMember($name, $value),
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
-            'operators' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->operators = new \SendbirdSDK\Collections\Sendbird\GroupChannelDetail\OperatorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\User::class)) : parent::assignMember($name, $value),
+            'operators' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->operators = new \SendbirdSDK\Collections\Sendbird\UserArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\User::class)) : parent::assignMember($name, $value),
+            'read_receipt' => $value instanceof \stdClass ? $this->read_receipt = new \SendbirdSDK\DTOs\Sendbird\GroupChannelDetail\ReadReceiptMap($value) : parent::assignMember($name, $value),
             'sms_fallback' => $value instanceof \stdClass ? $this->sms_fallback = new \SendbirdSDK\DTOs\Sendbird\SmsFallback($value) : parent::assignMember($name, $value),
             'unread_mention_count' => is_int($value) ? $this->unread_mention_count = $value : parent::assignMember($name, $value),
             'unread_message_count' => is_int($value) ? $this->unread_message_count = $value : parent::assignMember($name, $value),

@@ -10,12 +10,12 @@ final class RegisterOperatorsToAGroupChannelRequest extends \SDKGenerator\Runtim
         'operator_ids',
     ];
 
-    public \SendbirdSDK\Collections\StringCollection $operator_ids;
+    public \TypedArray\StringArray $operator_ids;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'operator_ids' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->operator_ids = new \SendbirdSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'operator_ids' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->operator_ids = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

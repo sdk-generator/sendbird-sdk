@@ -20,7 +20,7 @@ final class Hide extends \SendbirdSDK\SendbirdPlatformSDK
      * Type: string
      * Description: Specifies the URL of the channel to unhide or unarchive.
      */
-    public static function delete(string $channel_url, ?\SendbirdSDK\Params\Query\V3\GroupChannels\ByChannelUrl\Hide\Delete $query = null, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Hide\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function delete(string $channel_url, ?\SendbirdSDK\Params\Query\V3\GroupChannels\ByChannelUrl\Hide\Delete $query = null, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Hide\Delete $headers = null): \stdClass
     {
         return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Hide::class)->delete($channel_url, $query, $headers);
     }
@@ -37,7 +37,7 @@ final class Hide extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/hide-a-channel#1-hide-a-channel](https://sendbird.com/docs/chat/platform-api/v3/channel/managing-a-channel/hide-a-channel#1-hide-a-channel)
      */
-    public static function put(string $channel_url, \SendbirdSDK\DTOs\HideAChannelRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Hide\Put $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function put(string $channel_url, \SendbirdSDK\DTOs\HideAChannelRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\GroupChannels\ByChannelUrl\Hide\Put $headers = null): \stdClass
     {
         return self::client()->resource(\SendbirdSDK\Resources\V3\GroupChannels\ByChannelUrl\Hide::class)->put($channel_url, $body, $headers);
     }

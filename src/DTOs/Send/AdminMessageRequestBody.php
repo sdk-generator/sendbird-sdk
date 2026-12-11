@@ -16,16 +16,16 @@ final class AdminMessageRequestBody extends \SDKGenerator\Runtime\DTO
     public string $data;
     public string $dedup_id;
     public bool $is_silent;
-    public \SendbirdSDK\Enums\Send\AdminMessageRequestBody\MentionTypeEnum $mention_type;
-    public \SendbirdSDK\Collections\StringCollection $mentioned_user_ids;
+    public \SendbirdSDK\Enums\MentionTypeEnum $mention_type;
+    public \TypedArray\StringArray $mentioned_user_ids;
     public string $message;
     /**
      * Specifies the type of the message. The value of ADMM represents an admin message.
      */
-    public \SendbirdSDK\Enums\Send\AdminMessageRequestBody\MessageTypeEnum $message_type;
+    public \SendbirdSDK\Enums\MessageType\AdminMessageRequestEnum $message_type;
     public \SendbirdSDK\DTOs\Send\OneOfTextMessageRequestBodyPushMessageTemplate $push_message_template;
     public bool $send_push;
-    public \SendbirdSDK\Collections\Send\ABotMessage\Request\SortedMetaarrayCollection $sorted_metaarray;
+    public \SendbirdSDK\Collections\Sendbird\SortedMetaarrayInnerArray $sorted_metaarray;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -35,12 +35,12 @@ final class AdminMessageRequestBody extends \SDKGenerator\Runtime\DTO
             'data' => is_string($value) ? $this->data = $value : parent::assignMember($name, $value),
             'dedup_id' => is_string($value) ? $this->dedup_id = $value : parent::assignMember($name, $value),
             'is_silent' => is_bool($value) ? $this->is_silent = $value : parent::assignMember($name, $value),
-            'mention_type' => is_string($value) ? $this->mention_type = \SendbirdSDK\Enums\Send\AdminMessageRequestBody\MentionTypeEnum::from($value) : parent::assignMember($name, $value),
-            'mentioned_user_ids' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->mentioned_user_ids = new \SendbirdSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'mention_type' => is_string($value) ? $this->mention_type = \SendbirdSDK\Enums\MentionTypeEnum::from($value) : parent::assignMember($name, $value),
+            'mentioned_user_ids' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->mentioned_user_ids = $list : parent::assignMember($name, $value),
             'message' => is_string($value) ? $this->message = $value : parent::assignMember($name, $value),
-            'message_type' => is_string($value) ? $this->message_type = \SendbirdSDK\Enums\Send\AdminMessageRequestBody\MessageTypeEnum::from($value) : parent::assignMember($name, $value),
+            'message_type' => is_string($value) ? $this->message_type = \SendbirdSDK\Enums\MessageType\AdminMessageRequestEnum::from($value) : parent::assignMember($name, $value),
             'send_push' => is_bool($value) ? $this->send_push = $value : parent::assignMember($name, $value),
-            'sorted_metaarray' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sorted_metaarray = new \SendbirdSDK\Collections\Send\ABotMessage\Request\SortedMetaarrayCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\SortedMetaarrayInner::class)) : parent::assignMember($name, $value),
+            'sorted_metaarray' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sorted_metaarray = new \SendbirdSDK\Collections\Sendbird\SortedMetaarrayInnerArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Sendbird\SortedMetaarrayInner::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

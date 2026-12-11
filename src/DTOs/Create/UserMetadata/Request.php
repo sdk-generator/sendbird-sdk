@@ -10,5 +10,5 @@ final class Request extends \SDKGenerator\Runtime\DTO
         'metadata',
     ];
 
-    public \SendbirdSDK\DTOs\Create\UserMetadata\Request\MetadataDTO $metadata;
+    public \stdClass $metadata;
 }

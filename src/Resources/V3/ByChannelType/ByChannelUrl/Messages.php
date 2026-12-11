@@ -73,7 +73,7 @@ final class Messages extends \SendbirdSDK\Client
     private const array DELETE_BY_MESSAGE_ID = [
         'method' => 'DELETE',
         'path' => '/v3/{channel_type}/{channel_url}/messages/{message_id}',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
     ];
 
     /**
@@ -86,9 +86,9 @@ final class Messages extends \SendbirdSDK\Client
      * https://sendbird.com/docs/chat/platform-api/v3/message/messaging-basics/delete-a-message#1-delete-a-message
      * ----------------------------
      */
-    public function deleteByMessageId(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId $identifier, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function deleteByMessageId(\SendbirdSDK\PathParams\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId $identifier, ?\SendbirdSDK\Headers\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\Delete $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::DELETE_BY_MESSAGE_ID), path: $identifier, headers: $headers);
         return $result;
     }

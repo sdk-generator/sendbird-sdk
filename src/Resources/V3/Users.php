@@ -59,7 +59,7 @@ final class Users extends \SendbirdSDK\Client
     private const array DELETE_BY_USER_ID = [
         'method' => 'DELETE',
         'path' => '/v3/users/{user_id}',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
     ];
 
     /**
@@ -74,9 +74,9 @@ final class Users extends \SendbirdSDK\Client
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/managing-users/delete-a-user#1-delete-a-user](https://sendbird.com/docs/chat/platform-api/v3/user/managing-users/delete-a-user#1-delete-a-user)
      */
-    public function deleteByUserId(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function deleteByUserId(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Delete $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::DELETE_BY_USER_ID), path: ['user_id' => $user_id], headers: $headers);
         return $result;
     }

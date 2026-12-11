@@ -9,14 +9,14 @@ namespace SendbirdSDK\DTOs\Update;
  */
 final class PushPreferencesRequestDndSchedulesInner extends \SDKGenerator\Runtime\DTO
 {
-    public \SendbirdSDK\Enums\Update\PushPreferencesRequestDndSchedulesInner\DayWeekEnum $day_of_week;
-    public \SendbirdSDK\Collections\Update\PushPreferencesRequestDndSchedulesInner\TimeWindowsCollection $time_windows;
+    public \SendbirdSDK\Enums\DayOfWeekEnum $day_of_week;
+    public \SendbirdSDK\Collections\Update\PushPreferencesRequestDndSchedulesInnerTimeWindowsInnerArray $time_windows;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'day_of_week' => is_string($value) ? $this->day_of_week = \SendbirdSDK\Enums\Update\PushPreferencesRequestDndSchedulesInner\DayWeekEnum::from($value) : parent::assignMember($name, $value),
-            'time_windows' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->time_windows = new \SendbirdSDK\Collections\Update\PushPreferencesRequestDndSchedulesInner\TimeWindowsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Update\PushPreferencesRequestDndSchedulesInnerTimeWindowsInner::class)) : parent::assignMember($name, $value),
+            'day_of_week' => is_string($value) ? $this->day_of_week = \SendbirdSDK\Enums\DayOfWeekEnum::from($value) : parent::assignMember($name, $value),
+            'time_windows' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->time_windows = new \SendbirdSDK\Collections\Update\PushPreferencesRequestDndSchedulesInnerTimeWindowsInnerArray(\SDKGenerator\Runtime\Hydrator::models($value, \SendbirdSDK\DTOs\Update\PushPreferencesRequestDndSchedulesInnerTimeWindowsInner::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

@@ -16,7 +16,7 @@ final class Channels extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/bot/managing-a-bot/leave-channels#1-leave-channels](https://sendbird.com/docs/chat/platform-api/v3/bot/managing-a-bot/leave-channels#1-leave-channels)
      */
-    public static function delete(string $bot_userid, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Channels\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function delete(string $bot_userid, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Channels\Delete $headers = null): \stdClass
     {
         return self::client()->resource(\SendbirdSDK\Resources\V3\Bots\ByBotUserid\Channels::class)->delete($bot_userid, $headers);
     }
@@ -46,7 +46,7 @@ final class Channels extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/bot/managing-a-bot/leave-channels#1-leave-channels](https://sendbird.com/docs/chat/platform-api/v3/bot/managing-a-bot/leave-channels#1-leave-channels)
      */
-    public static function deleteByChannelUrl(\SendbirdSDK\PathParams\V3\Bots\ByBotUserid\Channels\ByChannelUrl $identifier, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Channels\ByChannelUrl\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function deleteByChannelUrl(\SendbirdSDK\PathParams\V3\Bots\ByBotUserid\Channels\ByChannelUrl $identifier, ?\SendbirdSDK\Headers\V3\Bots\ByBotUserid\Channels\ByChannelUrl\Delete $headers = null): \stdClass
     {
         return self::client()->resource(\SendbirdSDK\Resources\V3\Bots\ByBotUserid\Channels::class)->deleteByChannelUrl($identifier, $headers);
     }

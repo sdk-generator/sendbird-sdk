@@ -9,12 +9,12 @@ final class MarkAllMessagesAsReadRequest extends \SDKGenerator\Runtime\DTO
     /**
      * Specifies an array of one or more group channel URLs where unread messages need to be marked as read. If not specified, unread messages in all group channels a user joined are marked as read.
      */
-    public \SendbirdSDK\Collections\StringCollection $channel_urls;
+    public \TypedArray\StringArray $channel_urls;
 
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'channel_urls' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => is_string($item)) ? $this->channel_urls = new \SendbirdSDK\Collections\StringCollection($value) : parent::assignMember($name, $value),
+            'channel_urls' => ($list = \SDKGenerator\Runtime\Hydrator::scalars($value, \TypedArray\StringArray::class, 'string')) !== null ? $this->channel_urls = $list : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

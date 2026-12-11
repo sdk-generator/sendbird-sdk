@@ -10,7 +10,7 @@ final class Request extends \SDKGenerator\Runtime\DTO
         'metadata',
     ];
 
-    public ?\SendbirdSDK\DTOs\Update\UserMetadata\Request\MetadataDTO $metadata;
+    public ?\stdClass $metadata;
     public ?bool $upsert;
 
     protected function assignMember(string $name, mixed $value): void

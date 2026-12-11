@@ -13,7 +13,7 @@ final class Response extends \SDKGenerator\Runtime\DTO
      * Format: int64
      */
     public int $include_ts;
-    public \SendbirdSDK\DTOs\Create\AChannelMetadata\Response\MetadataDTO $metadata;
+    public \stdClass $metadata;
 
     protected function assignMember(string $name, mixed $value): void
     {

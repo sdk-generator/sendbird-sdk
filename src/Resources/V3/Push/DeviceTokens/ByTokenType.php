@@ -9,7 +9,7 @@ final class ByTokenType extends \SendbirdSDK\Client
     private const array DELETE_BY_TOKEN = [
         'method' => 'DELETE',
         'path' => '/v3/push/device_tokens/{token_type}/{token}',
-        'responseType' => '\\SendbirdSDK\\Collections\\V3\\Push\\DeviceTokens\\ByTokenType\\ByToken\\Delete\\ByTokenTypeByTokenCollection',
+        'responseType' => '\\SendbirdSDK\\Collections\\MarkChannelMessagesAsReadRequestArray',
     ];
 
     /**
@@ -21,9 +21,9 @@ final class ByTokenType extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/managing-device-tokens/remove-a-registration-or-device-token-from-an-owner#1-remove-a-registration-or-device-token-from-an-owner
      */
-    public function deleteByToken(\SendbirdSDK\PathParams\V3\Push\DeviceTokens\ByTokenType\ByToken $identifier, ?\SendbirdSDK\Headers\V3\Push\DeviceTokens\ByTokenType\ByToken\Delete $headers = null): \SendbirdSDK\Collections\V3\Push\DeviceTokens\ByTokenType\ByToken\Delete\ByTokenTypeByTokenCollection
+    public function deleteByToken(\SendbirdSDK\PathParams\V3\Push\DeviceTokens\ByTokenType\ByToken $identifier, ?\SendbirdSDK\Headers\V3\Push\DeviceTokens\ByTokenType\ByToken\Delete $headers = null): \SendbirdSDK\Collections\MarkChannelMessagesAsReadRequestArray
     {
-        /** @var \SendbirdSDK\Collections\V3\Push\DeviceTokens\ByTokenType\ByToken\Delete\ByTokenTypeByTokenCollection $result */
+        /** @var \SendbirdSDK\Collections\MarkChannelMessagesAsReadRequestArray $result */
         $result = $this->executeInputs(self::operation(self::DELETE_BY_TOKEN), path: $identifier, headers: $headers);
         return $result;
     }
@@ -31,7 +31,7 @@ final class ByTokenType extends \SendbirdSDK\Client
     private const array GET_BY_TOKEN = [
         'method' => 'GET',
         'path' => '/v3/push/device_tokens/{token_type}/{token}',
-        'responseType' => '\\SendbirdSDK\\Collections\\V3\\Push\\DeviceTokens\\ByTokenType\\ByToken\\Delete\\ByTokenTypeByTokenCollection',
+        'responseType' => '\\SendbirdSDK\\Collections\\MarkChannelMessagesAsReadRequestArray',
     ];
 
     /**
@@ -44,9 +44,9 @@ final class ByTokenType extends \SendbirdSDK\Client
      * https://sendbird.com/docs/chat/v3/platform-api/guides/user#2-view-who-owns-a-registration-or-device-token
      * ----------------------------
      */
-    public function getByToken(\SendbirdSDK\PathParams\V3\Push\DeviceTokens\ByTokenType\ByToken $identifier, ?\SendbirdSDK\Headers\V3\Push\DeviceTokens\ByTokenType\ByToken\Get $headers = null): \SendbirdSDK\Collections\V3\Push\DeviceTokens\ByTokenType\ByToken\Delete\ByTokenTypeByTokenCollection
+    public function getByToken(\SendbirdSDK\PathParams\V3\Push\DeviceTokens\ByTokenType\ByToken $identifier, ?\SendbirdSDK\Headers\V3\Push\DeviceTokens\ByTokenType\ByToken\Get $headers = null): \SendbirdSDK\Collections\MarkChannelMessagesAsReadRequestArray
     {
-        /** @var \SendbirdSDK\Collections\V3\Push\DeviceTokens\ByTokenType\ByToken\Delete\ByTokenTypeByTokenCollection $result */
+        /** @var \SendbirdSDK\Collections\MarkChannelMessagesAsReadRequestArray $result */
         $result = $this->executeInputs(self::operation(self::GET_BY_TOKEN), path: $identifier, headers: $headers);
         return $result;
     }

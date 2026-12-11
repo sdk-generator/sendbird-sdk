@@ -9,7 +9,7 @@ namespace SendbirdSDK\DTOs\MigrateMessages;
  */
 final class Request extends \SDKGenerator\Runtime\DTO
 {
-    public \SendbirdSDK\Collections\MigrateMessages\Request\MessagesCollection $messages;
+    public \SendbirdSDK\Collections\MigrateMessages\OneOfRequestMessagesInnerArray $messages;
     public bool $rewind_read_ts;
     public bool $update_read_ts;
 

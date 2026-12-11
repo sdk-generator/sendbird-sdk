@@ -49,7 +49,7 @@ final class Users extends \SendbirdSDK\SendbirdPlatformSDK
      *
      * [https://sendbird.com/docs/chat/platform-api/v3/user/managing-users/delete-a-user#1-delete-a-user](https://sendbird.com/docs/chat/platform-api/v3/user/managing-users/delete-a-user#1-delete-a-user)
      */
-    public static function deleteByUserId(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Delete $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public static function deleteByUserId(string $user_id, ?\SendbirdSDK\Headers\V3\Users\ByUserId\Delete $headers = null): \stdClass
     {
         return self::client()->resource(\SendbirdSDK\Resources\V3\Users::class)->deleteByUserId($user_id, $headers);
     }

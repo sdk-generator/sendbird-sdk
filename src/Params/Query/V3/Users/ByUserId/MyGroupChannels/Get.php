@@ -6,63 +6,18 @@ namespace SendbirdSDK\Params\Query\V3\Users\ByUserId\MyGroupChannels;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'channel_urls' => 'channel_urls',
-            'created_after' => 'created_after',
-            'created_before' => 'created_before',
-            'custom_type_startswith' => 'custom_type_startswith',
-            'custom_types' => 'custom_types',
-            'distinct_mode' => 'distinct_mode',
-            'hidden_mode' => 'hidden_mode',
-            'include_sorted_metaarray_in_last_message' => 'include_sorted_metaarray_in_last_message',
-            'limit' => 'limit',
-            'member_state_filter' => 'member_state_filter',
-            'members_exactly_in' => 'members_exactly_in',
-            'members_include_in' => 'members_include_in',
-            'members_nickname' => 'members_nickname',
-            'members_nickname_contains' => 'members_nickname_contains',
-            'members_nickname_startswith' => 'members_nickname_startswith',
-            'metacounter_key' => 'metacounter_key',
-            'metacounter_value_gt' => 'metacounter_value_gt',
-            'metacounter_value_gte' => 'metacounter_value_gte',
-            'metacounter_value_lt' => 'metacounter_value_lt',
-            'metacounter_value_lte' => 'metacounter_value_lte',
-            'metacounter_values' => 'metacounter_values',
-            'metadata_key' => 'metadata_key',
-            'metadata_order_key' => 'metadata_order_key',
-            'metadata_value_startswith' => 'metadata_value_startswith',
-            'metadata_values' => 'metadata_values',
-            'name' => 'name',
-            'name_contains' => 'name_contains',
-            'name_startswith' => 'name_startswith',
-            'order' => 'order',
-            'public_mode' => 'public_mode',
-            'query_type' => 'query_type',
-            'search_fields' => 'search_fields',
-            'search_query' => 'search_query',
-            'show_delivery_receipt' => 'show_delivery_receipt',
-            'show_empty' => 'show_empty',
-            'show_frozen' => 'show_frozen',
-            'show_member' => 'show_member',
-            'show_metadata' => 'show_metadata',
-            'show_read_receipt' => 'show_read_receipt',
-            'super_mode' => 'super_mode',
-            'token' => 'token',
-            'unread_filter' => 'unread_filter',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     public ?string $channel_urls;
     public ?int $created_after;
     public ?int $created_before;
     public ?string $custom_type_startswith;
     public ?string $custom_types;
-    public ?\SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\Query\DistinctModeEnum $distinct_mode;
-    public ?\SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\Query\HiddenModeEnum $hidden_mode;
+    public ?\SendbirdSDK\Enums\DistinctModeEnum $distinct_mode;
+    public ?\SendbirdSDK\Enums\HiddenModeEnum $hidden_mode;
     public ?bool $include_sorted_metaarray_in_last_message;
     public ?int $limit;
-    public ?\SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\Query\StateFilterEnum $member_state_filter;
+    public ?\SendbirdSDK\Enums\MemberStateFilterEnum $member_state_filter;
     public ?string $members_exactly_in;
     public ?string $members_include_in;
     public ?string $members_nickname;
@@ -81,8 +36,8 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public ?string $name;
     public ?string $name_contains;
     public ?string $name_startswith;
-    public ?\SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\Query\QueryOrderEnum $order;
-    public ?\SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\Query\PublicModeEnum $public_mode;
+    public ?\SendbirdSDK\Enums\Order\GroupChannelsEnum $order;
+    public ?\SendbirdSDK\Enums\PublicModeEnum $public_mode;
     public ?string $query_type;
     public ?string $search_fields;
     public ?string $search_query;
@@ -92,11 +47,11 @@ final class Get extends \SDKGenerator\Runtime\QueryParams
     public ?bool $show_member;
     public ?bool $show_metadata;
     public ?bool $show_read_receipt;
-    public ?\SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\Query\SuperModeEnum $super_mode;
+    public ?\SendbirdSDK\Enums\SuperModeEnum $super_mode;
     public ?string $token;
-    public ?\SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\Query\UnreadFilterEnum $unread_filter;
+    public ?\SendbirdSDK\Enums\UnreadFilterEnum $unread_filter;
 
-    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $channel_urls = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $created_after = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $created_before = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $custom_type_startswith = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $custom_types = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\Query\DistinctModeEnum|null|\SDKGenerator\Runtime\Omitted $distinct_mode = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\Query\HiddenModeEnum|null|\SDKGenerator\Runtime\Omitted $hidden_mode = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $include_sorted_metaarray_in_last_message = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\Query\StateFilterEnum|null|\SDKGenerator\Runtime\Omitted $member_state_filter = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $members_exactly_in = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $members_include_in = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $members_nickname = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $members_nickname_contains = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $members_nickname_startswith = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metacounter_key = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metacounter_value_gt = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metacounter_value_gte = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metacounter_value_lt = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metacounter_value_lte = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metacounter_values = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metadata_key = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metadata_order_key = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metadata_value_startswith = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metadata_values = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $name = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $name_contains = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $name_startswith = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\Query\QueryOrderEnum|null|\SDKGenerator\Runtime\Omitted $order = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\Query\PublicModeEnum|null|\SDKGenerator\Runtime\Omitted $public_mode = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $query_type = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $search_fields = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $search_query = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_delivery_receipt = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_empty = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_frozen = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_member = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_metadata = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_read_receipt = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\Query\SuperModeEnum|null|\SDKGenerator\Runtime\Omitted $super_mode = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $token = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\Query\UnreadFilterEnum|null|\SDKGenerator\Runtime\Omitted $unread_filter = \SDKGenerator\Runtime\Omitted::Value)
+    public function __construct(string|null|\SDKGenerator\Runtime\Omitted $channel_urls = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $created_after = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $created_before = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $custom_type_startswith = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $custom_types = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\DistinctModeEnum|null|\SDKGenerator\Runtime\Omitted $distinct_mode = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\HiddenModeEnum|null|\SDKGenerator\Runtime\Omitted $hidden_mode = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $include_sorted_metaarray_in_last_message = \SDKGenerator\Runtime\Omitted::Value, int|null|\SDKGenerator\Runtime\Omitted $limit = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\MemberStateFilterEnum|null|\SDKGenerator\Runtime\Omitted $member_state_filter = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $members_exactly_in = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $members_include_in = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $members_nickname = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $members_nickname_contains = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $members_nickname_startswith = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metacounter_key = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metacounter_value_gt = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metacounter_value_gte = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metacounter_value_lt = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metacounter_value_lte = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metacounter_values = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metadata_key = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metadata_order_key = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metadata_value_startswith = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $metadata_values = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $name = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $name_contains = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $name_startswith = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\Order\GroupChannelsEnum|null|\SDKGenerator\Runtime\Omitted $order = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\PublicModeEnum|null|\SDKGenerator\Runtime\Omitted $public_mode = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $query_type = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $search_fields = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $search_query = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_delivery_receipt = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_empty = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_frozen = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_member = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_metadata = \SDKGenerator\Runtime\Omitted::Value, bool|null|\SDKGenerator\Runtime\Omitted $show_read_receipt = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\SuperModeEnum|null|\SDKGenerator\Runtime\Omitted $super_mode = \SDKGenerator\Runtime\Omitted::Value, string|null|\SDKGenerator\Runtime\Omitted $token = \SDKGenerator\Runtime\Omitted::Value, \SendbirdSDK\Enums\UnreadFilterEnum|null|\SDKGenerator\Runtime\Omitted $unread_filter = \SDKGenerator\Runtime\Omitted::Value)
     {
         if ($channel_urls !== \SDKGenerator\Runtime\Omitted::Value) {
             $this->channel_urls = $channel_urls;

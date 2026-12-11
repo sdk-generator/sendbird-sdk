@@ -9,7 +9,7 @@ final class MarkAsReadAll extends \SendbirdSDK\Client
     private const array PUT = [
         'method' => 'PUT',
         'path' => '/v3/users/{user_id}/mark_as_read_all',
-        'responseType' => '\\SendbirdSDK\\DTOs\\EmptyObjectResponse',
+        'responseType' => '\\stdClass',
         'requestBody' => [
             'type' => '\\SendbirdSDK\\DTOs\\MarkAllMessagesAsReadRequest',
             'nullable' => false,
@@ -27,9 +27,9 @@ final class MarkAsReadAll extends \SendbirdSDK\Client
      *
      * https://sendbird.com/docs/chat/platform-api/v3/user/marking-messages-as-read/mark-all-of-a-users-messages-as-read#1-mark-all-of-a-user-s-messages-as-read
      */
-    public function put(string $user_id, \SendbirdSDK\DTOs\MarkAllMessagesAsReadRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\MarkAsReadAll\Put $headers = null): \SendbirdSDK\DTOs\EmptyObjectResponse
+    public function put(string $user_id, \SendbirdSDK\DTOs\MarkAllMessagesAsReadRequest|\SDKGenerator\Runtime\Omitted $body = \SDKGenerator\Runtime\Omitted::Value, ?\SendbirdSDK\Headers\V3\Users\ByUserId\MarkAsReadAll\Put $headers = null): \stdClass
     {
-        /** @var \SendbirdSDK\DTOs\EmptyObjectResponse $result */
+        /** @var \stdClass $result */
         $result = $this->executeInputs(self::operation(self::PUT), path: ['user_id' => $user_id], body: $body, headers: $headers);
         return $result;
     }
