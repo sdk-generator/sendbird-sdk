@@ -9,12 +9,12 @@ use \SDKRuntime\Connector;
 use \SendbirdSDK\SendbirdSDK;
 use \SendbirdSDK\DTOs\GetTotalNumberOfMessagesInAChannelResponse;
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
-use \SendbirdSDK\Path\ChannelTypeChannelUrlPath;
+use \SendbirdSDK\Path\GetTotalNumberOfMessagesInAChannelPath;
 
 final class V3MessagesTotalCountApi extends SendbirdSDK
 {
     public static function getByChannelTypeAndChannelUrl(
-        ChannelTypeChannelUrlPath $path,
+        GetTotalNumberOfMessagesInAChannelPath $path,
         ApiTokenHeaders9d7af650 $headers = new ApiTokenHeaders9d7af650(),
         ?Connector $connector = null,
     ): GetTotalNumberOfMessagesInAChannelResponse {

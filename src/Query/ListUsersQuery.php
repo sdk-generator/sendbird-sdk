@@ -4,11 +4,11 @@ declare(strict_types=1);
 namespace SendbirdSDK\Query;
 
 use \SDKRuntime\Request\QueryParams;
-use \SendbirdSDK\Enums\ActiveMode;
+use \SendbirdSDK\Enums\V3\Users\Get\QueryActiveMode;
 
 final class ListUsersQuery extends QueryParams
 {
-    public ActiveMode $active_mode;
+    public QueryActiveMode $active_mode;
 
     public int $limit;
 

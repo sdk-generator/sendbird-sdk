@@ -10,13 +10,16 @@ use \SDKRuntime\Connector;
 use \SendbirdSDK\SendbirdSDK;
 use \SendbirdSDK\DTOs\{CreateAChannelMetadataRequest, CreateAChannelMetadataResponse, UpdateAChannelMetadataRequest};
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
-use \SendbirdSDK\Path\ChannelTypeChannelUrlPath;
+use \SendbirdSDK\Path\{
+    CreateAChannelMetadataPath, DeleteAChannelMetadataWhenDeletingAllItemsOfAChannelMetadataPath,
+    UpdateAChannelMetadataPath, ViewAChannelMetadataWhenRetrievingAllItemsOfAChannelMetadataPath
+};
 use \SendbirdSDK\Query\ViewAChannelMetadataWhenRetrievingAllItemsOfAChannelMetadataQuery;
 
 final class V3MetadataApi extends SendbirdSDK
 {
     public static function deleteByChannelTypeAndChannelUrl(
-        ChannelTypeChannelUrlPath $path,
+        DeleteAChannelMetadataWhenDeletingAllItemsOfAChannelMetadataPath $path,
         ApiTokenHeaders9d7af650 $headers = new ApiTokenHeaders9d7af650(),
         ?Connector $connector = null,
     ): stdClass {
@@ -32,7 +35,7 @@ final class V3MetadataApi extends SendbirdSDK
     }
 
     public static function getByChannelTypeAndChannelUrl(
-        ChannelTypeChannelUrlPath $path,
+        ViewAChannelMetadataWhenRetrievingAllItemsOfAChannelMetadataPath $path,
         ?ViewAChannelMetadataWhenRetrievingAllItemsOfAChannelMetadataQuery $query = null,
         ApiTokenHeaders9d7af650 $headers = new ApiTokenHeaders9d7af650(),
         ?Connector $connector = null,
@@ -50,7 +53,7 @@ final class V3MetadataApi extends SendbirdSDK
     }
 
     public static function postByChannelTypeAndChannelUrl(
-        ChannelTypeChannelUrlPath $path,
+        CreateAChannelMetadataPath $path,
         CreateAChannelMetadataRequest|null $body = null,
         ApiTokenHeaders9d7af650 $headers = new ApiTokenHeaders9d7af650(),
         ?Connector $connector = null,
@@ -69,7 +72,7 @@ final class V3MetadataApi extends SendbirdSDK
     }
 
     public static function putByChannelTypeAndChannelUrl(
-        ChannelTypeChannelUrlPath $path,
+        UpdateAChannelMetadataPath $path,
         UpdateAChannelMetadataRequest|null $body = null,
         ApiTokenHeaders9d7af650 $headers = new ApiTokenHeaders9d7af650(),
         ?Connector $connector = null,

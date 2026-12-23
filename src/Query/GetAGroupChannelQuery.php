@@ -4,11 +4,11 @@ declare(strict_types=1);
 namespace SendbirdSDK\Query;
 
 use \SDKRuntime\Request\QueryParams;
-use \SendbirdSDK\Enums\MemberActiveMode;
+use \SendbirdSDK\Enums\V3\GroupChannels\ByChannelUrl\Get\QueryMemberActiveMode;
 
 final class GetAGroupChannelQuery extends QueryParams
 {
-    public MemberActiveMode $member_active_mode;
+    public QueryMemberActiveMode $member_active_mode;
 
     public bool $show_delivery_receipt;
 

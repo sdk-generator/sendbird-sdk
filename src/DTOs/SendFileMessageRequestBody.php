@@ -7,7 +7,7 @@ use \stdClass;
 use \SDKRuntime\Attributes\{Required, Wire};
 use \SDKRuntime\Models\DTO;
 use \SendbirdSDK\Collections\{SendFileMessageRequestBodySortedMetaarray, Strings};
-use \SendbirdSDK\Enums\MentionType;
+use \SendbirdSDK\Enums\SendFileMessageRequestBodyMentionType;
 
 final class SendFileMessageRequestBody extends DTO
 {
@@ -30,7 +30,7 @@ final class SendFileMessageRequestBody extends DTO
 
     public bool $mark_as_read;
 
-    public MentionType $mention_type;
+    public SendFileMessageRequestBodyMentionType $mention_type;
 
     public Strings $mentioned_user_ids;
 

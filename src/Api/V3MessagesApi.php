@@ -10,13 +10,13 @@ use \SDKRuntime\Connector;
 use \SendbirdSDK\SendbirdSDK;
 use \SendbirdSDK\DTOs\{ListMessagesResponse, SendAMessageRequest, SendbirdMessageResponse, UpdateAMessageRequest};
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
-use \SendbirdSDK\Path\{ChannelTypeChannelUrlMessageIdPath, ChannelTypeChannelUrlPath};
+use \SendbirdSDK\Path\{DeleteAMessagePath, GetAMessagePath, ListMessagesPath, SendAMessagePath, UpdateAMessagePath};
 use \SendbirdSDK\Query\{GetAMessageQuery, ListMessagesQuery};
 
 final class V3MessagesApi extends SendbirdSDK
 {
     public static function getByChannelTypeAndChannelUrl(
-        ChannelTypeChannelUrlPath $path,
+        ListMessagesPath $path,
         ListMessagesQuery $query,
         ApiTokenHeaders9d7af650 $headers = new ApiTokenHeaders9d7af650(),
         ?Connector $connector = null,
@@ -34,7 +34,7 @@ final class V3MessagesApi extends SendbirdSDK
     }
 
     public static function postByChannelTypeAndChannelUrl(
-        ChannelTypeChannelUrlPath $path,
+        SendAMessagePath $path,
         SendAMessageRequest|null $body = null,
         ApiTokenHeaders9d7af650 $headers = new ApiTokenHeaders9d7af650(),
         ?Connector $connector = null,
@@ -53,7 +53,7 @@ final class V3MessagesApi extends SendbirdSDK
     }
 
     public static function deleteByChannelTypeAndChannelUrlAndMessageId(
-        ChannelTypeChannelUrlMessageIdPath $path,
+        DeleteAMessagePath $path,
         ApiTokenHeaders9d7af650 $headers = new ApiTokenHeaders9d7af650(),
         ?Connector $connector = null,
     ): stdClass {
@@ -69,7 +69,7 @@ final class V3MessagesApi extends SendbirdSDK
     }
 
     public static function getByChannelTypeAndChannelUrlAndMessageId(
-        ChannelTypeChannelUrlMessageIdPath $path,
+        GetAMessagePath $path,
         ?GetAMessageQuery $query = null,
         ApiTokenHeaders9d7af650 $headers = new ApiTokenHeaders9d7af650(),
         ?Connector $connector = null,
@@ -87,7 +87,7 @@ final class V3MessagesApi extends SendbirdSDK
     }
 
     public static function putByChannelTypeAndChannelUrlAndMessageId(
-        ChannelTypeChannelUrlMessageIdPath $path,
+        UpdateAMessagePath $path,
         UpdateAMessageRequest|null $body = null,
         ApiTokenHeaders9d7af650 $headers = new ApiTokenHeaders9d7af650(),
         ?Connector $connector = null,

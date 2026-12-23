@@ -4,7 +4,10 @@ declare(strict_types=1);
 namespace SendbirdSDK\Query;
 
 use \SDKRuntime\Request\QueryParams;
-use \SendbirdSDK\Enums\{DistinctMode, HiddenMode, MemberStateFilter, Order, PublicMode, SuperMode, UnreadFilter};
+use \SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\{
+    QueryDistinctMode, QueryHiddenMode, QueryMemberStateFilter, QueryOrder, QueryPublicMode, QuerySuperMode,
+    QueryUnreadFilter
+};
 
 final class ListMyGroupChannelsQuery extends QueryParams
 {
@@ -18,15 +21,15 @@ final class ListMyGroupChannelsQuery extends QueryParams
 
     public string $custom_types;
 
-    public DistinctMode $distinct_mode;
+    public QueryDistinctMode $distinct_mode;
 
-    public HiddenMode $hidden_mode;
+    public QueryHiddenMode $hidden_mode;
 
     public bool $include_sorted_metaarray_in_last_message;
 
     public int $limit;
 
-    public MemberStateFilter $member_state_filter;
+    public QueryMemberStateFilter $member_state_filter;
 
     public string $members_exactly_in;
 
@@ -64,9 +67,9 @@ final class ListMyGroupChannelsQuery extends QueryParams
 
     public string $name_startswith;
 
-    public Order $order;
+    public QueryOrder $order;
 
-    public PublicMode $public_mode;
+    public QueryPublicMode $public_mode;
 
     public string $query_type;
 
@@ -86,9 +89,9 @@ final class ListMyGroupChannelsQuery extends QueryParams
 
     public bool $show_read_receipt;
 
-    public SuperMode $super_mode;
+    public QuerySuperMode $super_mode;
 
     public string $token;
 
-    public UnreadFilter $unread_filter;
+    public QueryUnreadFilter $unread_filter;
 }

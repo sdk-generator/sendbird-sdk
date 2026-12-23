@@ -7,14 +7,17 @@ use \stdClass;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 use \SendbirdSDK\Collections\{IntegerMap, SendbirdGroupChannelMembers};
-use \SendbirdSDK\Enums\{CountPreference, HiddenState, MemberState, MyRole, SendbirdPushTriggerOption};
+use \SendbirdSDK\Enums\{
+    SendbirdGroupChannelCountPreference, SendbirdGroupChannelHiddenState, SendbirdGroupChannelMemberState,
+    SendbirdGroupChannelMyRole, SendbirdPushTriggerOption
+};
 
 final class SendbirdGroupChannel extends DTO
 {
     #[Required]
     public string $channel_url;
 
-    public CountPreference $count_preference;
+    public SendbirdGroupChannelCountPreference $count_preference;
 
     public string $cover_url;
 
@@ -36,7 +39,7 @@ final class SendbirdGroupChannel extends DTO
 
     public bool $has_bot;
 
-    public HiddenState $hidden_state;
+    public SendbirdGroupChannelHiddenState $hidden_state;
 
     public bool $ignore_profanity_filter;
 
@@ -76,7 +79,7 @@ final class SendbirdGroupChannel extends DTO
 
     public int $member_count;
 
-    public MemberState $member_state;
+    public SendbirdGroupChannelMemberState $member_state;
 
     public SendbirdGroupChannelMembers $members;
 
@@ -84,7 +87,7 @@ final class SendbirdGroupChannel extends DTO
 
     public ?stdClass $metadata;
 
-    public MyRole $my_role;
+    public SendbirdGroupChannelMyRole $my_role;
 
     public string $name;
 

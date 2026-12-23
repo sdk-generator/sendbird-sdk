@@ -13,7 +13,9 @@ use \SendbirdSDK\DTOs\{
     RemoveARegistrationOrDeviceTokenResponse, RemoveAllRegistrationOrDeviceTokenResponse
 };
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
-use \SendbirdSDK\Path\{TokenTokenTypeUserIdPath, TokenTypeUserIdPath};
+use \SendbirdSDK\Path\{
+    AddARegistrationOrDeviceTokenPath, ListRegistrationOrDeviceTokensPath, RemoveARegistrationOrDeviceTokenPath
+};
 
 final class V3UsersPushApi extends SendbirdSDK
 {
@@ -34,7 +36,7 @@ final class V3UsersPushApi extends SendbirdSDK
     }
 
     public static function getByUserIdAndTokenType(
-        TokenTypeUserIdPath $path,
+        ListRegistrationOrDeviceTokensPath $path,
         ApiTokenHeaders9d7af650 $headers = new ApiTokenHeaders9d7af650(),
         ?Connector $connector = null,
     ): ListRegistrationOrDeviceTokensResponse {
@@ -50,7 +52,7 @@ final class V3UsersPushApi extends SendbirdSDK
     }
 
     public static function postByUserIdAndTokenType(
-        TokenTypeUserIdPath $path,
+        AddARegistrationOrDeviceTokenPath $path,
         AddARegistrationOrDeviceTokenRequest|null $body = null,
         ApiTokenHeaders9d7af650 $headers = new ApiTokenHeaders9d7af650(),
         ?Connector $connector = null,
@@ -69,7 +71,7 @@ final class V3UsersPushApi extends SendbirdSDK
     }
 
     public static function deleteByUserIdAndTokenTypeAndToken(
-        TokenTokenTypeUserIdPath $path,
+        RemoveARegistrationOrDeviceTokenPath $path,
         ApiTokenHeaders9d7af650 $headers = new ApiTokenHeaders9d7af650(),
         ?Connector $connector = null,
     ): RemoveARegistrationOrDeviceTokenResponse {

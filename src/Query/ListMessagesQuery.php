@@ -5,7 +5,9 @@ namespace SendbirdSDK\Query;
 
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Request\QueryParams;
-use \SendbirdSDK\Enums\{IncludeReplyType, MessageType2, OperatorFilter};
+use \SendbirdSDK\Enums\V3\ByChannelType\ByChannelUrl\Messages\Get\{
+    QueryIncludeReplyType, QueryMessageType, QueryOperatorFilter
+};
 
 final class ListMessagesQuery extends QueryParams
 {
@@ -19,7 +21,7 @@ final class ListMessagesQuery extends QueryParams
 
     public bool $include_reactions;
 
-    public IncludeReplyType $include_reply_type;
+    public QueryIncludeReplyType $include_reply_type;
 
     public bool $include_thread_info;
 
@@ -31,11 +33,11 @@ final class ListMessagesQuery extends QueryParams
     #[Required]
     public int $message_ts;
 
-    public MessageType2 $message_type;
+    public QueryMessageType $message_type;
 
     public int $next_limit;
 
-    public OperatorFilter $operator_filter;
+    public QueryOperatorFilter $operator_filter;
 
     public int $prev_limit;
 

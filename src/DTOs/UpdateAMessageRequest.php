@@ -6,7 +6,7 @@ namespace SendbirdSDK\DTOs;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 use \SendbirdSDK\Collections\Strings;
-use \SendbirdSDK\Enums\MessageType2;
+use \SendbirdSDK\Enums\UpdateAMessageRequestMessageType;
 
 final class UpdateAMessageRequest extends DTO
 {
@@ -21,7 +21,7 @@ final class UpdateAMessageRequest extends DTO
     public string $message;
 
     #[Required]
-    public MessageType2 $message_type;
+    public UpdateAMessageRequestMessageType $message_type;
 
     public string $url;
 }

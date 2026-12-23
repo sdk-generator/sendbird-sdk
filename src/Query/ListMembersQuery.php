@@ -4,7 +4,9 @@ declare(strict_types=1);
 namespace SendbirdSDK\Query;
 
 use \SDKRuntime\Request\QueryParams;
-use \SendbirdSDK\Enums\{MemberActiveModeFilter, MemberStateFilter, MutedMemberFilter, OperatorFilter, Order2};
+use \SendbirdSDK\Enums\V3\GroupChannels\ByChannelUrl\Members\Get\{
+    QueryMemberActiveModeFilter, QueryMemberStateFilter, QueryMutedMemberFilter, QueryOperatorFilter, QueryOrder
+};
 
 final class ListMembersQuery extends QueryParams
 {
@@ -12,17 +14,17 @@ final class ListMembersQuery extends QueryParams
 
     public int $limit;
 
-    public MemberActiveModeFilter $member_active_mode_filter;
+    public QueryMemberActiveModeFilter $member_active_mode_filter;
 
-    public MemberStateFilter $member_state_filter;
+    public QueryMemberStateFilter $member_state_filter;
 
-    public MutedMemberFilter $muted_member_filter;
+    public QueryMutedMemberFilter $muted_member_filter;
 
     public string $nickname_startswith;
 
-    public OperatorFilter $operator_filter;
+    public QueryOperatorFilter $operator_filter;
 
-    public Order2 $order;
+    public QueryOrder $order;
 
     public bool $show_delivery_receipt;
 

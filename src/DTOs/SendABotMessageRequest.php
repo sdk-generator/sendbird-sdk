@@ -8,7 +8,7 @@ use \Psr\Http\Message\UploadedFileInterface;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 use \SendbirdSDK\Collections\{SendbirdSortedMetaarray, Strings};
-use \SendbirdSDK\Enums\{MentionType, MessageType};
+use \SendbirdSDK\Enums\{SendABotMessageRequestMentionType, SendABotMessageRequestMessageType};
 
 final class SendABotMessageRequest extends DTO
 {
@@ -35,7 +35,7 @@ final class SendABotMessageRequest extends DTO
 
     public bool $mark_as_read;
 
-    public MentionType $mention_type;
+    public SendABotMessageRequestMentionType $mention_type;
 
     public Strings $mentioned;
 
@@ -44,7 +44,7 @@ final class SendABotMessageRequest extends DTO
     public string $message;
 
     #[Required]
-    public MessageType $message_type;
+    public SendABotMessageRequestMessageType $message_type;
 
     public bool $require_auth;
 

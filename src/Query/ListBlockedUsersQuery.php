@@ -4,13 +4,13 @@ declare(strict_types=1);
 namespace SendbirdSDK\Query;
 
 use \SDKRuntime\Request\QueryParams;
-use \SendbirdSDK\Enums\ListModel;
+use \SendbirdSDK\Enums\V3\Users\ByUserId\Block\Get\QueryListModel;
 
 final class ListBlockedUsersQuery extends QueryParams
 {
     public int $limit;
 
-    public ListModel $list;
+    public QueryListModel $list;
 
     public string $metadatakey;
 

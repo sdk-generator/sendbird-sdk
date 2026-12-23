@@ -5,10 +5,10 @@ namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Enums\CountPreference;
+use \SendbirdSDK\Enums\UpdateCountPreferenceOfAChannelRequestCountPreference;
 
 final class UpdateCountPreferenceOfAChannelRequest extends DTO
 {
     #[Required]
-    public CountPreference $count_preference;
+    public UpdateCountPreferenceOfAChannelRequestCountPreference $count_preference;
 }

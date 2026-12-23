@@ -5,11 +5,11 @@ namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
 use \SendbirdSDK\Collections\UpdatePushPreferencesRequestDndSchedulesInnerTimeWindows;
-use \SendbirdSDK\Enums\DayOfWeek;
+use \SendbirdSDK\Enums\UpdatePushPreferencesRequestDndSchedulesInnerDayOfWeek;
 
 final class UpdatePushPreferencesRequestDndSchedulesInner extends DTO
 {
-    public DayOfWeek $day_of_week;
+    public UpdatePushPreferencesRequestDndSchedulesInnerDayOfWeek $day_of_week;
 
     public UpdatePushPreferencesRequestDndSchedulesInnerTimeWindows $time_windows;
 }

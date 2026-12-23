@@ -13,13 +13,13 @@ use \SendbirdSDK\DTOs\{
     UpdateExtraDataInAMessageResponse
 };
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
-use \SendbirdSDK\Path\ChannelTypeChannelUrlMessageIdPath;
+use \SendbirdSDK\Path\{AddExtraDataToAMessagePath, RemoveExtraDataFromAMessagePath, UpdateExtraDataInAMessagePath};
 use \SendbirdSDK\Query\RemoveExtraDataFromAMessageQuery;
 
 final class V3MessagesSortedMetaarrayApi extends SendbirdSDK
 {
     public static function deleteByChannelTypeAndChannelUrlAndMessageId(
-        ChannelTypeChannelUrlMessageIdPath $path,
+        RemoveExtraDataFromAMessagePath $path,
         ?RemoveExtraDataFromAMessageQuery $query = null,
         ApiTokenHeaders9d7af650 $headers = new ApiTokenHeaders9d7af650(),
         ?Connector $connector = null,
@@ -37,7 +37,7 @@ final class V3MessagesSortedMetaarrayApi extends SendbirdSDK
     }
 
     public static function postByChannelTypeAndChannelUrlAndMessageId(
-        ChannelTypeChannelUrlMessageIdPath $path,
+        AddExtraDataToAMessagePath $path,
         AddExtraDataToAMessageRequest|null $body = null,
         ApiTokenHeaders9d7af650 $headers = new ApiTokenHeaders9d7af650(),
         ?Connector $connector = null,
@@ -56,7 +56,7 @@ final class V3MessagesSortedMetaarrayApi extends SendbirdSDK
     }
 
     public static function putByChannelTypeAndChannelUrlAndMessageId(
-        ChannelTypeChannelUrlMessageIdPath $path,
+        UpdateExtraDataInAMessagePath $path,
         UpdateExtraDataInAMessageRequest|null $body = null,
         ApiTokenHeaders9d7af650 $headers = new ApiTokenHeaders9d7af650(),
         ?Connector $connector = null,

@@ -6,7 +6,7 @@ namespace SendbirdSDK\DTOs;
 use \stdClass;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Enums\Role;
+use \SendbirdSDK\Enums\SendbirdBasicUserInfoRole;
 
 final class SendbirdBasicUserInfo extends DTO
 {
@@ -22,7 +22,7 @@ final class SendbirdBasicUserInfo extends DTO
 
     public bool $require_auth_for_profile_image;
 
-    public Role $role;
+    public SendbirdBasicUserInfoRole $role;
 
     #[Required]
     public string $user_id;

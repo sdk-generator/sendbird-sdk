@@ -6,11 +6,11 @@ namespace SendbirdSDK\DTOs;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 use \SendbirdSDK\Collections\Strings;
-use \SendbirdSDK\Enums\Reason;
+use \SendbirdSDK\Enums\LeaveAChannelRequestReason;
 
 final class LeaveAChannelRequest extends DTO
 {
-    public Reason $reason;
+    public LeaveAChannelRequestReason $reason;
 
     public bool $should_leave_all;
 

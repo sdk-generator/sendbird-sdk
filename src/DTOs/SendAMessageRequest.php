@@ -7,7 +7,7 @@ use \stdClass;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 use \SendbirdSDK\Collections\{SendAMessageRequestSortedMetaarray, Strings};
-use \SendbirdSDK\Enums\{MentionType, MessageType2};
+use \SendbirdSDK\Enums\{SendAMessageRequestMentionType, SendAMessageRequestMessageType};
 
 final class SendAMessageRequest extends DTO
 {
@@ -31,14 +31,14 @@ final class SendAMessageRequest extends DTO
 
     public bool $mark_as_read;
 
-    public MentionType $mention_type;
+    public SendAMessageRequestMentionType $mention_type;
 
     public Strings $mentioned_user_ids;
 
     public string $message;
 
     #[Required]
-    public MessageType2 $message_type;
+    public SendAMessageRequestMessageType $message_type;
 
     public int $poll_id;
 
