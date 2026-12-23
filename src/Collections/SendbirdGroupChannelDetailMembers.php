@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace SendbirdSDK\Collections;
+
+use \SendbirdSDK\DTO\SendbirdMember;
+use \TypedArray\TypedCollection;
+
+final class SendbirdGroupChannelDetailMembers extends TypedCollection
+{
+    protected SendbirdMember $type;
+}

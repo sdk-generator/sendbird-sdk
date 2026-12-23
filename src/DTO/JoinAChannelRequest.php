@@ -1,0 +1,15 @@
+<?php
+declare(strict_types=1);
+
+namespace SendbirdSDK\DTO;
+
+use \SDKRuntime\Attributes\Required;
+use \SDKRuntime\Models\DTO;
+
+final class JoinAChannelRequest extends DTO
+{
+    public ?string $access_code;
+
+    #[Required]
+    public string $user_id;
+}
