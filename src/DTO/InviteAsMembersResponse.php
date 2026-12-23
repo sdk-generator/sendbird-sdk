@@ -7,7 +7,7 @@ use \stdClass;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 use \SendbirdSDK\Collections\{IntegerMap, InviteAsMembersResponseOperators, SendbirdGroupChannelMembers};
-use \SendbirdSDK\Enums\{CountPreference, HiddenState, MemberState, Role, SendbirdPushTriggerOption};
+use \SendbirdSDK\Enums\{CountPreference, HiddenState, MemberState, MyRole, SendbirdPushTriggerOption};
 
 final class InviteAsMembersResponse extends DTO
 {
@@ -84,7 +84,7 @@ final class InviteAsMembersResponse extends DTO
 
     public ?stdClass $metadata;
 
-    public Role $my_role;
+    public MyRole $my_role;
 
     public string $name;
 

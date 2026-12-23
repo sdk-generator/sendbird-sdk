@@ -1,5 +1,17 @@
 # Sendbird SDK for PHP: operations
 
+## Enum example
+
+For [`SendbirdGroupChannel`](../src/DTO/SendbirdGroupChannel.php), check that `my_role` is set before comparing it with [`MyRole`](../src/Enums/MyRole.php). The following Runtime 4 example uses the wire value `operator`.
+
+```php
+use \SendbirdSDK\Enums\MyRole;
+
+$matches = isset($record->my_role) && $record->my_role === MyRole::Operator;
+```
+
+## Published Runtime 3 operations
+
 92 operations. Each is a static method of a facade class (`SendbirdSDK\...`); configure the SDK once with `SendbirdPlatformSDK::configure()`, then call them. The same operations are available on a connection object: `Client::connect($configuration)->resource(ResourceClass::class)`.
 
 | Operation | HTTP | Path | Call |

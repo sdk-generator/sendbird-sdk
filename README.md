@@ -11,6 +11,10 @@ Manage users, group and open channels, messages, moderation, bots and announceme
 
 > Unofficial. Not affiliated with, endorsed by or supported by Sendbird. See [NOTICE.md](NOTICE.md).
 
+## Runtime 4 preview
+
+Use [`MyRole`](docs/OPERATIONS.md#enum-example) for `SendbirdGroupChannel::$my_role`. The sections below describe the published Runtime 3 package.
+
 ## Why this SDK
 
 - 92 operations behind your application's own server.
