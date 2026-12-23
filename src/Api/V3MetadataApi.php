@@ -8,7 +8,7 @@ use \stdClass;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\{CreateAChannelMetadataRequest, CreateAChannelMetadataResponse, UpdateAChannelMetadataRequest};
+use \SendbirdSDK\DTOs\{CreateAChannelMetadataRequest, CreateAChannelMetadataResponse, UpdateAChannelMetadataRequest};
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 use \SendbirdSDK\Path\ChannelTypeChannelUrlPath;
 use \SendbirdSDK\Query\ViewAChannelMetadataWhenRetrievingAllItemsOfAChannelMetadataQuery;

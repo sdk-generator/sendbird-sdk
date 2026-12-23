@@ -9,7 +9,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\{JoinChannelsRequest, SendbirdGroupChannelDetail};
+use \SendbirdSDK\DTOs\{JoinChannelsRequest, SendbirdGroupChannelDetail};
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 use \SendbirdSDK\Path\BotUseridChannelUrlPath;
 

@@ -13,6 +13,8 @@ Manage users, group and open channels, messages, moderation, bots and announceme
 
 ## Runtime 4 preview
 
+Import [`SendbirdUser`](docs/OPERATIONS.md#dto-imports) from `SendbirdSDK\DTOs`.
+
 Use [`MyRole`](docs/OPERATIONS.md#enum-example) for `SendbirdGroupChannel::$my_role`. The sections below describe the published Runtime 3 package.
 
 ## Why this SDK

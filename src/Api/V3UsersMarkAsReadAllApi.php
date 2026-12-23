@@ -9,7 +9,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\MarkAllMessagesAsReadRequest;
+use \SendbirdSDK\DTOs\MarkAllMessagesAsReadRequest;
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 
 final class V3UsersMarkAsReadAllApi extends SendbirdSDK

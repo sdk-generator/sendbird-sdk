@@ -8,7 +8,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\{
+use \SendbirdSDK\DTOs\{
     AddARegistrationOrDeviceTokenRequest, AddARegistrationOrDeviceTokenResponse, ListRegistrationOrDeviceTokensResponse,
     RemoveARegistrationOrDeviceTokenResponse, RemoveAllRegistrationOrDeviceTokenResponse
 };

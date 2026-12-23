@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\Collections;
 
-use \SendbirdSDK\DTO\SendbirdMember;
+use \SendbirdSDK\DTOs\SendbirdMember;
 use \TypedArray\TypedCollection;
 
 final class GroupChannelListMembersResponseMembers extends TypedCollection

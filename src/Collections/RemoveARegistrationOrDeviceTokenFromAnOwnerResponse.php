@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\Collections;
 
-use \SendbirdSDK\DTO\MarkChannelMessagesAsReadRequest;
+use \SendbirdSDK\DTOs\MarkChannelMessagesAsReadRequest;
 use \TypedArray\TypedCollection;
 
 final class RemoveARegistrationOrDeviceTokenFromAnOwnerResponse extends TypedCollection

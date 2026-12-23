@@ -8,7 +8,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\{CreateUserTokenRequest, CreateUserTokenResponse};
+use \SendbirdSDK\DTOs\{CreateUserTokenRequest, CreateUserTokenResponse};
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 
 final class V3UsersTokenApi extends SendbirdSDK

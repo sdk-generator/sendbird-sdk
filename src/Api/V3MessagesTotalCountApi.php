@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\GetTotalNumberOfMessagesInAChannelResponse;
+use \SendbirdSDK\DTOs\GetTotalNumberOfMessagesInAChannelResponse;
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 use \SendbirdSDK\Path\ChannelTypeChannelUrlPath;
 

@@ -9,7 +9,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\LeaveAChannelRequest;
+use \SendbirdSDK\DTOs\LeaveAChannelRequest;
 use \SendbirdSDK\Headers\ApiTokenHeadersfccd836a;
 
 final class V3GroupChannelsLeaveApi extends SendbirdSDK

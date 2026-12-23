@@ -9,7 +9,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\MigrateMessagesRequest;
+use \SendbirdSDK\DTOs\MigrateMessagesRequest;
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 
 final class V3MigrationApi extends SendbirdSDK

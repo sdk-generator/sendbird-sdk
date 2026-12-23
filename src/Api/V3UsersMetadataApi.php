@@ -9,7 +9,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\{CreateUserMetadataRequest, UpdateSpecificUserMetadataRequest, UpdateUserMetadataRequest};
+use \SendbirdSDK\DTOs\{CreateUserMetadataRequest, UpdateSpecificUserMetadataRequest, UpdateUserMetadataRequest};
 use \SendbirdSDK\Headers\{ApiTokenHeaders4b619550, ApiTokenHeaders9d7af650};
 use \SendbirdSDK\Path\KeyUserIdPath;
 

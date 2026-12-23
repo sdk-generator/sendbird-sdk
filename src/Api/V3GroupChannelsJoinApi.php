@@ -8,7 +8,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\{JoinAChannelRequest, SendbirdGroupChannelDetail};
+use \SendbirdSDK\DTOs\{JoinAChannelRequest, SendbirdGroupChannelDetail};
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 
 final class V3GroupChannelsJoinApi extends SendbirdSDK

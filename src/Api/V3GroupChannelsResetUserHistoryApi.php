@@ -8,7 +8,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\{ResetChatHistoryRequest, ResetChatHistoryResponse};
+use \SendbirdSDK\DTOs\{ResetChatHistoryRequest, ResetChatHistoryResponse};
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 
 final class V3GroupChannelsResetUserHistoryApi extends SendbirdSDK

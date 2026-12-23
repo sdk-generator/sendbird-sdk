@@ -1,8 +1,16 @@
 # Sendbird SDK for PHP: operations
 
+## DTO imports
+
+In the Runtime 4 preview, named DTOs follow the schema hierarchy. Inline DTOs follow the route and HTTP verb. See [`SendbirdUser`](../src/DTOs/SendbirdUser.php) in this SDK.
+
+```php
+use \SendbirdSDK\DTOs\SendbirdUser;
+```
+
 ## Enum example
 
-For [`SendbirdGroupChannel`](../src/DTO/SendbirdGroupChannel.php), check that `my_role` is set before comparing it with [`MyRole`](../src/Enums/MyRole.php). The following Runtime 4 example uses the wire value `operator`.
+For [`SendbirdGroupChannel`](../src/DTOs/SendbirdGroupChannel.php), check that `my_role` is set before comparing it with [`MyRole`](../src/Enums/MyRole.php). The following Runtime 4 example uses the wire value `operator`.
 
 ```php
 use \SendbirdSDK\Enums\MyRole;

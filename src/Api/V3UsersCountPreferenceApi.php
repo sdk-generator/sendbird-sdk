@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\{
+use \SendbirdSDK\DTOs\{
     UpdateCountPreferenceOfAChannelRequest, UpdateCountPreferenceOfChannelByUrlResponse,
     ViewCountPreferenceOfAChannelResponse
 };

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\Collections;
 
-use \SendbirdSDK\DTO\SendbirdOpenChannel;
+use \SendbirdSDK\DTOs\SendbirdOpenChannel;
 use \TypedArray\TypedCollection;
 
 final class ListOpenChannelsResponseChannels extends TypedCollection

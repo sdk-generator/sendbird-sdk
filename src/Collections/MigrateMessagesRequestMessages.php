@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace SendbirdSDK\Collections;
 
 use \SDKRuntime\Attributes\Discriminator;
-use \SendbirdSDK\DTO\{
+use \SendbirdSDK\DTOs\{
     MigrateMessagesAdminMessageRequest, MigrateMessagesFileMessageRequest, MigrateMessagesTextMessageRequest
 };
 use \TypedArray\TypedCollection;

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\Collections;
 
-use \SendbirdSDK\DTO\SendbirdThumbnail;
+use \SendbirdSDK\DTOs\SendbirdThumbnail;
 use \TypedArray\TypedCollection;
 
 final class SendbirdFileThumbnails extends TypedCollection

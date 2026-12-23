@@ -9,7 +9,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\{CreateAUserRequest, ListUsersResponse, SendbirdUser, UpdateAUserRequest};
+use \SendbirdSDK\DTOs\{CreateAUserRequest, ListUsersResponse, SendbirdUser, UpdateAUserRequest};
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 use \SendbirdSDK\Query\{ListUsersQuery, ViewAUserQuery};
 

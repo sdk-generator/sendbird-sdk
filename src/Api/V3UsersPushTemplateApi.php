@@ -8,7 +8,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\{ChooseAPushNotificationContentTemplateRequest, ChooseAPushNotificationContentTemplateResponse};
+use \SendbirdSDK\DTOs\{ChooseAPushNotificationContentTemplateRequest, ChooseAPushNotificationContentTemplateResponse};
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 
 final class V3UsersPushTemplateApi extends SendbirdSDK

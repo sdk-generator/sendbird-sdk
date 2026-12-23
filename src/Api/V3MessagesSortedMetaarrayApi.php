@@ -8,7 +8,7 @@ use \stdClass;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\{
+use \SendbirdSDK\DTOs\{
     AddExtraDataToAMessageRequest, AddExtraDataToAMessageResponse, UpdateExtraDataInAMessageRequest,
     UpdateExtraDataInAMessageResponse
 };

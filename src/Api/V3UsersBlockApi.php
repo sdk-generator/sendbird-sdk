@@ -9,7 +9,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\{BlockAUserRequest, BlockAUserResponse, ListBlockedUsersResponse};
+use \SendbirdSDK\DTOs\{BlockAUserRequest, BlockAUserResponse, ListBlockedUsersResponse};
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 use \SendbirdSDK\Path\TargetIdUserIdPath;
 use \SendbirdSDK\Query\ListBlockedUsersQuery;

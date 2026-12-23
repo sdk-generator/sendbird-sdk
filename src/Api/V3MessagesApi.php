@@ -8,7 +8,7 @@ use \stdClass;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\{ListMessagesResponse, SendAMessageRequest, SendbirdMessageResponse, UpdateAMessageRequest};
+use \SendbirdSDK\DTOs\{ListMessagesResponse, SendAMessageRequest, SendbirdMessageResponse, UpdateAMessageRequest};
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 use \SendbirdSDK\Path\{ChannelTypeChannelUrlMessageIdPath, ChannelTypeChannelUrlPath};
 use \SendbirdSDK\Query\{GetAMessageQuery, ListMessagesQuery};

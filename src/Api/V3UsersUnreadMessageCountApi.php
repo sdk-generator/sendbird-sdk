@@ -8,7 +8,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\ViewNumberOfUnreadMessagesResponse;
+use \SendbirdSDK\DTOs\ViewNumberOfUnreadMessagesResponse;
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 use \SendbirdSDK\Query\ViewNumberOfUnreadMessagesQuery;
 

@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace SendbirdSDK\Collections;
 
-use \SendbirdSDK\DTO\ListBotsResponseBotsInner;
+use \SendbirdSDK\DTOs\ListBotsResponseBotsInner;
 use \TypedArray\TypedCollection;
 
 final class ListBotsResponseBots extends TypedCollection

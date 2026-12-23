@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\{ScheduleAnAnnouncementRequest, ScheduleAnAnnouncementResponse};
+use \SendbirdSDK\DTOs\{ScheduleAnAnnouncementRequest, ScheduleAnAnnouncementResponse};
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 
 final class V3AnnouncementsApi extends SendbirdSDK

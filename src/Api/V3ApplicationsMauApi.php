@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\ViewNumberOfMonthlyActiveUsersResponse;
+use \SendbirdSDK\DTOs\ViewNumberOfMonthlyActiveUsersResponse;
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 use \SendbirdSDK\Query\DateQuery;
 

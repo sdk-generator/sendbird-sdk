@@ -8,7 +8,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\ListMyGroupChannelsResponse;
+use \SendbirdSDK\DTOs\ListMyGroupChannelsResponse;
 use \SendbirdSDK\Headers\ApiTokenHeadersc9f3cd59;
 use \SendbirdSDK\Query\ListMyGroupChannelsQuery;
 

@@ -8,7 +8,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\{FreezeAGroupChannelRequest, SendbirdGroupChannelDetail};
+use \SendbirdSDK\DTOs\{FreezeAGroupChannelRequest, SendbirdGroupChannelDetail};
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 
 final class V3GroupChannelsFreezeApi extends SendbirdSDK

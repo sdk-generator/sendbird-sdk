@@ -9,7 +9,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\MarkChannelMessagesAsReadRequest;
+use \SendbirdSDK\DTOs\MarkChannelMessagesAsReadRequest;
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 
 final class V3GroupChannelsMessagesMarkAsReadApi extends SendbirdSDK

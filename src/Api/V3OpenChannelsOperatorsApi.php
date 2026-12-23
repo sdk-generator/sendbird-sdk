@@ -9,7 +9,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SendbirdSDK\SendbirdSDK;
-use \SendbirdSDK\DTO\{ListOperatorsResponse, RegisterOperatorsToAGroupChannelRequest};
+use \SendbirdSDK\DTOs\{ListOperatorsResponse, RegisterOperatorsToAGroupChannelRequest};
 use \SendbirdSDK\Headers\ApiTokenHeaders9d7af650;
 use \SendbirdSDK\Query\{LimitTokenQuery, UnregisterOperatorsQuery};
 
