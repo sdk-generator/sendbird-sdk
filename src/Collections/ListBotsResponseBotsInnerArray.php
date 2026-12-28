@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace SendbirdSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\SendbirdSDK\DTOs\ListBotsResponseBotsInner> */
-final class ListBotsResponseBotsInnerArray extends \TypedArray\TypedArray
+use \SendbirdSDK\DTOs\ListBotsResponseBotsInner;
+use \TypedArray\TypedCollection;
+
+final class ListBotsResponseBotsInnerArray extends TypedCollection
 {
-    protected string $expected_type = \SendbirdSDK\DTOs\ListBotsResponseBotsInner::class;
+    protected ListBotsResponseBotsInner $type;
 }

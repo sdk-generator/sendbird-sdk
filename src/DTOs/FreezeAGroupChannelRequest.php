@@ -1,22 +1,13 @@
 <?php
-
 declare(strict_types=1);
 
 namespace SendbirdSDK\DTOs;
 
-final class FreezeAGroupChannelRequest extends \SDKGenerator\Runtime\DTO
+use \SDKRuntime\Attributes\Required;
+use \SDKRuntime\Models\DTO;
+
+final class FreezeAGroupChannelRequest extends DTO
 {
-    public const array REQUIRED_FIELDS = [
-        'freeze',
-    ];
-
+    #[Required]
     public bool $freeze;
-
-    protected function assignMember(string $name, mixed $value): void
-    {
-        match ($name) {
-            'freeze' => is_bool($value) ? $this->freeze = $value : parent::assignMember($name, $value),
-            default => parent::assignMember($name, $value),
-        };
-    }
 }
