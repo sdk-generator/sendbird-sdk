@@ -5,7 +5,7 @@ namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\{IntegerMap, SendbirdGroupChannelDetailMembers, SendbirdGroupChannelDetailOperators};
+use \SendbirdSDK\Collections\{IntegerMap, SendbirdMemberArray, SendbirdUserArray};
 
 final class SendbirdGroupChannelDetail extends DTO
 {
@@ -60,13 +60,13 @@ final class SendbirdGroupChannelDetail extends DTO
 
     public int $member_count;
 
-    public SendbirdGroupChannelDetailMembers $members;
+    public SendbirdMemberArray $members;
 
     public int $message_survival_seconds;
 
     public string $name;
 
-    public SendbirdGroupChannelDetailOperators $operators;
+    public SendbirdUserArray $operators;
 
     public IntegerMap $read_receipt;
 

@@ -4,9 +4,9 @@ declare(strict_types=1);
 namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Enums\UpdateCountPreferenceOfChannelByUrlResponseCountPreference;
+use \SendbirdSDK\Enums\SendbirdGroupChannelCountPreference;
 
 final class UpdateCountPreferenceOfChannelByUrlResponse extends DTO
 {
-    public UpdateCountPreferenceOfChannelByUrlResponseCountPreference $count_preference;
+    public SendbirdGroupChannelCountPreference $count_preference;
 }

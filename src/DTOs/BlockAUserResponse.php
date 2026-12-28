@@ -4,11 +4,11 @@ declare(strict_types=1);
 namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\BlockAUserResponseUsers;
+use \SendbirdSDK\Collections\SendbirdUserArray;
 
 final class BlockAUserResponse extends DTO
 {
     public string $next;
 
-    public BlockAUserResponseUsers $users;
+    public SendbirdUserArray $users;
 }

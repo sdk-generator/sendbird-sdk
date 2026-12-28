@@ -7,7 +7,7 @@ use \stdClass;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 use \SendbirdSDK\Collections\Strings;
-use \SendbirdSDK\Enums\{SendbirdMemberRole, SendbirdMemberState, SendbirdPushTriggerOption};
+use \SendbirdSDK\Enums\{SendbirdBasicUserInfoRole, SendbirdMemberState, SendbirdPushTriggerOption};
 
 final class SendbirdMember extends DTO
 {
@@ -49,7 +49,7 @@ final class SendbirdMember extends DTO
 
     public bool $require_auth_for_profile_image;
 
-    public ?SendbirdMemberRole $role;
+    public ?SendbirdBasicUserInfoRole $role;
 
     public ?SendbirdMemberState $state;
 

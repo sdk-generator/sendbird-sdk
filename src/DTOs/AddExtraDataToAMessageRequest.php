@@ -5,10 +5,10 @@ namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\AddExtraDataToAMessageRequestSortedMetaarray;
+use \SendbirdSDK\Collections\SendbirdSortedMetaarrayInnerArray;
 
 final class AddExtraDataToAMessageRequest extends DTO
 {
     #[Required]
-    public AddExtraDataToAMessageRequestSortedMetaarray $sorted_metaarray;
+    public SendbirdSortedMetaarrayInnerArray $sorted_metaarray;
 }

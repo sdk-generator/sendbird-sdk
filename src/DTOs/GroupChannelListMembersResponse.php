@@ -5,12 +5,12 @@ namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\GroupChannelListMembersResponseMembers;
+use \SendbirdSDK\Collections\SendbirdMemberArray;
 
 final class GroupChannelListMembersResponse extends DTO
 {
     #[Required]
-    public GroupChannelListMembersResponseMembers $members;
+    public SendbirdMemberArray $members;
 
     public string $next;
 }

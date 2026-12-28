@@ -4,9 +4,9 @@ declare(strict_types=1);
 namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\ListMessagesResponseMessages;
+use \SendbirdSDK\Collections\SendbirdMessageResponseArray;
 
 final class ListMessagesResponse extends DTO
 {
-    public ListMessagesResponseMessages $messages;
+    public SendbirdMessageResponseArray $messages;
 }

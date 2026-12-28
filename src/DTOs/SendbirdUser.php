@@ -7,7 +7,7 @@ use \stdClass;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
 use \SendbirdSDK\Collections\Strings;
-use \SendbirdSDK\Enums\SendbirdUserState;
+use \SendbirdSDK\Enums\SendbirdMemberState;
 
 final class SendbirdUser extends DTO
 {
@@ -45,7 +45,7 @@ final class SendbirdUser extends DTO
 
     public bool $require_auth_for_profile_image;
 
-    public ?SendbirdUserState $state;
+    public ?SendbirdMemberState $state;
 
     public int $unread_channel_count;
 

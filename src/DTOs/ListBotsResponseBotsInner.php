@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\ListBotsResponseBotsInnerFirstMessages;
+use \SendbirdSDK\Collections\ListBotsResponseBotsInnerFirstMessagesInnerArray;
 
 final class ListBotsResponseBotsInner extends DTO
 {
@@ -20,7 +20,7 @@ final class ListBotsResponseBotsInner extends DTO
 
     public bool $enable_mark_as_read;
 
-    public ListBotsResponseBotsInnerFirstMessages $first_messages;
+    public ListBotsResponseBotsInnerFirstMessagesInnerArray $first_messages;
 
     public bool $is_privacy_mode;
 

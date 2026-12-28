@@ -6,7 +6,7 @@ namespace SendbirdSDK\DTOs;
 use \stdClass;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\{IntegerMap, SendbirdGroupChannelMembers};
+use \SendbirdSDK\Collections\{IntegerMap, SendbirdMemberArray};
 use \SendbirdSDK\Enums\{
     SendbirdGroupChannelCountPreference, SendbirdGroupChannelHiddenState, SendbirdGroupChannelMemberState,
     SendbirdGroupChannelMyRole, SendbirdPushTriggerOption
@@ -81,7 +81,7 @@ final class SendbirdGroupChannel extends DTO
 
     public SendbirdGroupChannelMemberState $member_state;
 
-    public SendbirdGroupChannelMembers $members;
+    public SendbirdMemberArray $members;
 
     public int $message_survival_seconds;
 

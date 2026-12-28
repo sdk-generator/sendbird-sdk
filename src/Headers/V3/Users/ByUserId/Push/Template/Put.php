@@ -1,0 +1,13 @@
+<?php
+declare(strict_types=1);
+
+namespace SendbirdSDK\Headers\V3\Users\ByUserId\Push\Template;
+
+use \SDKRuntime\Attributes\Wire;
+use \SDKRuntime\Request\Headers;
+
+final class Put extends Headers
+{
+    #[Wire('api-token')]
+    public string $apiToken;
+}

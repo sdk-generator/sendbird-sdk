@@ -5,7 +5,8 @@ namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Attributes\{Length, Required, Wire};
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\{MigrateMessagesAdminMessageRequestSortedMetaarray, Strings};
+use \SendbirdSDK\Collections\Strings;
+use \SendbirdSDK\Collections\MigrateMessagesAdminMessageRequest\SortedMetaarray;
 
 final class MigrateMessagesAdminMessageRequest extends DTO
 {
@@ -26,7 +27,7 @@ final class MigrateMessagesAdminMessageRequest extends DTO
     #[Wire('message_type')]
     public const string MESSAGE_TYPE = 'ADMM';
 
-    public MigrateMessagesAdminMessageRequestSortedMetaarray $sorted_metaarray;
+    public SortedMetaarray $sorted_metaarray;
 
     #[Required]
     public int $timestamp;

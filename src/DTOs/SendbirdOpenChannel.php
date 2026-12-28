@@ -6,7 +6,7 @@ namespace SendbirdSDK\DTOs;
 use \stdClass;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\SendbirdOpenChannelOperators;
+use \SendbirdSDK\Collections\SendbirdBasicUserInfoArray;
 
 final class SendbirdOpenChannel extends DTO
 {
@@ -33,7 +33,7 @@ final class SendbirdOpenChannel extends DTO
 
     public string $name;
 
-    public SendbirdOpenChannelOperators $operators;
+    public SendbirdBasicUserInfoArray $operators;
 
     public int $participant_count;
 }

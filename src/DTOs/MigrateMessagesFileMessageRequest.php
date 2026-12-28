@@ -5,9 +5,8 @@ namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Attributes\{Length, Required, Wire};
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\{
-    MigrateMessagesFileMessageRequestSortedMetaarray, MigrateMessagesFileMessageRequestThumbnails, Strings
-};
+use \SendbirdSDK\Collections\Strings;
+use \SendbirdSDK\Collections\MigrateMessagesFileMessageRequest\{SortedMetaarray, Thumbnails};
 
 final class MigrateMessagesFileMessageRequest extends DTO
 {
@@ -31,9 +30,9 @@ final class MigrateMessagesFileMessageRequest extends DTO
 
     public bool $require_auth;
 
-    public MigrateMessagesFileMessageRequestSortedMetaarray $sorted_metaarray;
+    public SortedMetaarray $sorted_metaarray;
 
-    public MigrateMessagesFileMessageRequestThumbnails $thumbnails;
+    public Thumbnails $thumbnails;
 
     #[Required]
     public int $timestamp;

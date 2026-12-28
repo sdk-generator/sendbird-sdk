@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\SendbirdFileThumbnails;
+use \SendbirdSDK\Collections\SendbirdThumbnailArray;
 
 final class SendbirdFile extends DTO
 {
@@ -16,7 +16,7 @@ final class SendbirdFile extends DTO
 
     public bool $require_auth;
 
-    public SendbirdFileThumbnails $thumbnails;
+    public SendbirdThumbnailArray $thumbnails;
 
     public string $url;
 }

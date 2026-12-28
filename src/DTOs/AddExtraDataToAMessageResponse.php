@@ -4,9 +4,9 @@ declare(strict_types=1);
 namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\AddExtraDataToAMessageResponseSortedMetaarray;
+use \SendbirdSDK\Collections\SendbirdSortedMetaarrayInnerArray;
 
 final class AddExtraDataToAMessageResponse extends DTO
 {
-    public AddExtraDataToAMessageResponseSortedMetaarray $sorted_metaarray;
+    public SendbirdSortedMetaarrayInnerArray $sorted_metaarray;
 }

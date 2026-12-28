@@ -7,7 +7,7 @@ use \stdClass;
 use \Psr\Http\Message\UploadedFileInterface;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\{CreateAGroupChannelRequestUsers, Strings};
+use \SendbirdSDK\Collections\{SendbirdUserArray, Strings};
 
 final class CreateAGroupChannelRequest extends DTO
 {
@@ -48,5 +48,5 @@ final class CreateAGroupChannelRequest extends DTO
     public Strings $user_ids;
 
     #[Required]
-    public CreateAGroupChannelRequestUsers $users;
+    public SendbirdUserArray $users;
 }

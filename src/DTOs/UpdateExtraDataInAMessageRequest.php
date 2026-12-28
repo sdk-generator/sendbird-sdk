@@ -4,13 +4,13 @@ declare(strict_types=1);
 namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\UpdateExtraDataInAMessageRequestSortedMetaarray;
+use \SendbirdSDK\Collections\SendbirdSortedMetaarrayInnerArray;
 
 final class UpdateExtraDataInAMessageRequest extends DTO
 {
     public string $mode;
 
-    public UpdateExtraDataInAMessageRequestSortedMetaarray $sorted_metaarray;
+    public SendbirdSortedMetaarrayInnerArray $sorted_metaarray;
 
     public bool $upsert;
 }

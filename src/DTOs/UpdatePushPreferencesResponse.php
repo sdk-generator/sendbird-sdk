@@ -4,14 +4,14 @@ declare(strict_types=1);
 namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\{Strings, UpdatePushPreferencesResponseDndSchedules};
+use \SendbirdSDK\Collections\{Strings, UpdatePushPreferencesRequestDndSchedulesInnerArray};
 use \SendbirdSDK\Enums\SendbirdPushTriggerOption;
 
 final class UpdatePushPreferencesResponse extends DTO
 {
     public bool $block_push_from_bots;
 
-    public UpdatePushPreferencesResponseDndSchedules $dnd_schedules;
+    public UpdatePushPreferencesRequestDndSchedulesInnerArray $dnd_schedules;
 
     public bool $do_not_disturb;
 

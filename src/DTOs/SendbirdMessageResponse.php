@@ -6,8 +6,7 @@ namespace SendbirdSDK\DTOs;
 use \stdClass;
 use \SDKRuntime\Models\DTO;
 use \SendbirdSDK\Collections\{
-    SendbirdMessageResponseFiles, SendbirdMessageResponseMentionedUsers, SendbirdMessageResponseReactions,
-    SendbirdMessageResponseSortedMetaarray
+    SendbirdBasicUserInfoArray, SendbirdFileArray, SendbirdReactionArray, SendbirdSortedMetaarrayInnerArray
 };
 
 final class SendbirdMessageResponse extends DTO
@@ -26,7 +25,7 @@ final class SendbirdMessageResponse extends DTO
 
     public stdClass $file;
 
-    public SendbirdMessageResponseFiles $files;
+    public SendbirdFileArray $files;
 
     public bool $is_op_msg;
 
@@ -36,7 +35,7 @@ final class SendbirdMessageResponse extends DTO
 
     public string $mention_type;
 
-    public SendbirdMessageResponseMentionedUsers $mentioned_users;
+    public SendbirdBasicUserInfoArray $mentioned_users;
 
     public string $message;
 
@@ -52,7 +51,7 @@ final class SendbirdMessageResponse extends DTO
 
     public SendbirdParentMessageInfo $parent_message_info;
 
-    public SendbirdMessageResponseReactions $reactions;
+    public SendbirdReactionArray $reactions;
 
     public string $req_id;
 
@@ -60,7 +59,7 @@ final class SendbirdMessageResponse extends DTO
 
     public bool $silent;
 
-    public SendbirdMessageResponseSortedMetaarray $sorted_metaarray;
+    public SendbirdSortedMetaarrayInnerArray $sorted_metaarray;
 
     public stdClass $thread_info;
 

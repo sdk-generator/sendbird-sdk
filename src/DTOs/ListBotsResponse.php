@@ -4,11 +4,11 @@ declare(strict_types=1);
 namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\ListBotsResponseBots;
+use \SendbirdSDK\Collections\ListBotsResponseBotsInnerArray;
 
 final class ListBotsResponse extends DTO
 {
-    public ListBotsResponseBots $bots;
+    public ListBotsResponseBotsInnerArray $bots;
 
     public string $next;
 }

@@ -6,8 +6,8 @@ namespace SendbirdSDK\DTOs;
 use \stdClass;
 use \SDKRuntime\Attributes\{Required, Wire};
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\{SendTextMessageRequestBodySortedMetaarray, Strings};
-use \SendbirdSDK\Enums\SendTextMessageRequestBodyMentionType;
+use \SendbirdSDK\Collections\{SendbirdSortedMetaarrayInnerArray, Strings};
+use \SendbirdSDK\Enums\SendABotMessageRequestMentionType;
 
 final class SendTextMessageRequestBody extends DTO
 {
@@ -29,7 +29,7 @@ final class SendTextMessageRequestBody extends DTO
 
     public bool $mark_as_read;
 
-    public SendTextMessageRequestBodyMentionType $mention_type;
+    public SendABotMessageRequestMentionType $mention_type;
 
     public Strings $mentioned_user_ids;
 
@@ -45,7 +45,7 @@ final class SendTextMessageRequestBody extends DTO
 
     public bool $send_push;
 
-    public SendTextMessageRequestBodySortedMetaarray $sorted_metaarray;
+    public SendbirdSortedMetaarrayInnerArray $sorted_metaarray;
 
     public string $sound;
 

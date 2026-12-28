@@ -4,9 +4,9 @@ declare(strict_types=1);
 namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\InviteAsMembersResponseOperators;
+use \SendbirdSDK\Collections\SendbirdUserArray;
 
 final class InviteAsMembersResponseAllOf extends DTO
 {
-    public InviteAsMembersResponseOperators $operators;
+    public SendbirdUserArray $operators;
 }

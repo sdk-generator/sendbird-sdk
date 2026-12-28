@@ -4,11 +4,11 @@ declare(strict_types=1);
 namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\GroupChatListChannelsResponseChannels;
+use \SendbirdSDK\Collections\SendbirdGroupChannelArray;
 
 final class GroupChatListChannelsResponse extends DTO
 {
-    public GroupChatListChannelsResponseChannels $channels;
+    public SendbirdGroupChannelArray $channels;
 
     public string $next;
 

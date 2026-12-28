@@ -4,11 +4,11 @@ declare(strict_types=1);
 namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\ListOpenChannelsResponseChannels;
+use \SendbirdSDK\Collections\SendbirdOpenChannelArray;
 
 final class ListOpenChannelsResponse extends DTO
 {
-    public ListOpenChannelsResponseChannels $channels;
+    public SendbirdOpenChannelArray $channels;
 
     public string $next;
 

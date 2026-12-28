@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\SendbirdParentMessageInfoFiles;
+use \SendbirdSDK\Collections\SendbirdFileArray;
 
 final class SendbirdParentMessageInfo extends DTO
 {
@@ -12,7 +12,7 @@ final class SendbirdParentMessageInfo extends DTO
 
     public SendbirdFile $file;
 
-    public SendbirdParentMessageInfoFiles $files;
+    public SendbirdFileArray $files;
 
     public string $message;
 

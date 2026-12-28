@@ -6,10 +6,10 @@ namespace SendbirdSDK\DTOs;
 use \stdClass;
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\{IntegerMap, InviteAsMembersResponseOperators, SendbirdGroupChannelMembers};
+use \SendbirdSDK\Collections\{IntegerMap, SendbirdMemberArray, SendbirdUserArray};
 use \SendbirdSDK\Enums\{
-    InviteAsMembersResponseCountPreference, InviteAsMembersResponseHiddenState, InviteAsMembersResponseMemberState,
-    InviteAsMembersResponseMyRole, SendbirdPushTriggerOption
+    SendbirdGroupChannelCountPreference, SendbirdGroupChannelHiddenState, SendbirdGroupChannelMemberState,
+    SendbirdGroupChannelMyRole, SendbirdPushTriggerOption
 };
 
 final class InviteAsMembersResponse extends DTO
@@ -17,7 +17,7 @@ final class InviteAsMembersResponse extends DTO
     #[Required]
     public string $channel_url;
 
-    public InviteAsMembersResponseCountPreference $count_preference;
+    public SendbirdGroupChannelCountPreference $count_preference;
 
     public string $cover_url;
 
@@ -39,7 +39,7 @@ final class InviteAsMembersResponse extends DTO
 
     public bool $has_bot;
 
-    public InviteAsMembersResponseHiddenState $hidden_state;
+    public SendbirdGroupChannelHiddenState $hidden_state;
 
     public bool $ignore_profanity_filter;
 
@@ -79,15 +79,15 @@ final class InviteAsMembersResponse extends DTO
 
     public int $member_count;
 
-    public InviteAsMembersResponseMemberState $member_state;
+    public SendbirdGroupChannelMemberState $member_state;
 
-    public SendbirdGroupChannelMembers $members;
+    public SendbirdMemberArray $members;
 
     public int $message_survival_seconds;
 
     public ?stdClass $metadata;
 
-    public InviteAsMembersResponseMyRole $my_role;
+    public SendbirdGroupChannelMyRole $my_role;
 
     public string $name;
 
@@ -105,5 +105,5 @@ final class InviteAsMembersResponse extends DTO
 
     public int $user_last_read;
 
-    public InviteAsMembersResponseOperators $operators;
+    public SendbirdUserArray $operators;
 }

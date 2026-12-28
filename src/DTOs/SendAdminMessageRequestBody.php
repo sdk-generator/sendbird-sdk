@@ -5,8 +5,8 @@ namespace SendbirdSDK\DTOs;
 
 use \SDKRuntime\Attributes\{Required, Wire};
 use \SDKRuntime\Models\DTO;
-use \SendbirdSDK\Collections\{SendAdminMessageRequestBodySortedMetaarray, Strings};
-use \SendbirdSDK\Enums\SendAdminMessageRequestBodyMentionType;
+use \SendbirdSDK\Collections\{SendbirdSortedMetaarrayInnerArray, Strings};
+use \SendbirdSDK\Enums\SendABotMessageRequestMentionType;
 
 final class SendAdminMessageRequestBody extends DTO
 {
@@ -20,7 +20,7 @@ final class SendAdminMessageRequestBody extends DTO
 
     public bool $is_silent;
 
-    public SendAdminMessageRequestBodyMentionType $mention_type;
+    public SendABotMessageRequestMentionType $mention_type;
 
     public Strings $mentioned_user_ids;
 
@@ -34,5 +34,5 @@ final class SendAdminMessageRequestBody extends DTO
 
     public bool $send_push;
 
-    public SendAdminMessageRequestBodySortedMetaarray $sorted_metaarray;
+    public SendbirdSortedMetaarrayInnerArray $sorted_metaarray;
 }
