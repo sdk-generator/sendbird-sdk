@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace SendbirdSDK\Enums;
+namespace SendbirdSDK\Enums\V3\ByChannelType\ByChannelUrl\Messages\Get;
 
 enum QueryOperatorFilter: string
 {

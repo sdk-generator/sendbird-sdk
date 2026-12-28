@@ -4,9 +4,8 @@ declare(strict_types=1);
 namespace SendbirdSDK\Query\V3\GroupChannels\ByChannelUrl\Members;
 
 use \SDKRuntime\Request\QueryParams;
-use \SendbirdSDK\Enums\{QueryMemberStateFilter, QueryOperatorFilter};
 use \SendbirdSDK\Enums\V3\GroupChannels\ByChannelUrl\Members\Get\{
-    QueryMemberActiveModeFilter, QueryMutedMemberFilter, QueryOrder
+    QueryMemberActiveModeFilter, QueryMemberStateFilter, QueryMutedMemberFilter, QueryOperatorFilter, QueryOrder
 };
 
 final class Get extends QueryParams

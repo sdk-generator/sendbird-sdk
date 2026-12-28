@@ -4,15 +4,19 @@ declare(strict_types=1);
 
 require __DIR__ . '/../vendor/autoload.php';
 
-use SendbirdSDK\Configuration;
-use SendbirdSDK\SendbirdPlatformSDK;
-use SendbirdSDK\Headers\V3\Applications\Dau\Get as DauHeaders;
-use SendbirdSDK\V3\Applications\Dau;
+use \SDKRuntime\Connector;
+use \SDKRuntime\Request\UriParams;
+use \SendbirdSDK\Api\V3\Applications\DauApi;
+use \SendbirdSDK\Headers\V3\Applications\Dau\Get as ActivityHeaders;
 
-$configuration = new Configuration();
-$configuration->serverVariables = ['app_id' => getenv('SENDBIRD_APP_ID') ?: ''];
-SendbirdPlatformSDK::configure($configuration);
+$app = getenv('SENDBIRD_APP_ID') ?: throw new RuntimeException('Set SENDBIRD_APP_ID.');
+$token = getenv('SENDBIRD_API_TOKEN') ?: throw new RuntimeException('Set SENDBIRD_API_TOKEN.');
+$connector = new Connector(
+    DauApi::SERVERS[0]['url'],
+    http_errors: true,
+    variables: new UriParams(['app_id' => $app]),
+);
 
-$users = Dau::get(headers: new DauHeaders(apiToken: getenv('SENDBIRD_API_TOKEN') ?: ''));
-
-echo json_encode($users), "\n";
+$headers = new ActivityHeaders(['api-token' => $token]);
+$activity = DauApi::get(headers: $headers, connector: $connector);
+echo $activity->dau, " daily active users\n";

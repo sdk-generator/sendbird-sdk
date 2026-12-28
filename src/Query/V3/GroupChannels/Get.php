@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace SendbirdSDK\Query\V3\GroupChannels;
 
 use \SDKRuntime\Request\QueryParams;
-use \SendbirdSDK\Enums\{QueryDistinctMode, QueryOrder, QueryPublicMode, QuerySuperMode};
+use \SendbirdSDK\Enums\V3\GroupChannels\Get\{QueryDistinctMode, QueryOrder, QueryPublicMode, QuerySuperMode};
 
 final class Get extends QueryParams
 {

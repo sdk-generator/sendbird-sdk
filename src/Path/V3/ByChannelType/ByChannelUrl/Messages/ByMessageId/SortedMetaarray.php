@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace SendbirdSDK\Path\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId;
 
 use \SDKRuntime\Request\UriParams;
-use \SendbirdSDK\Enums\V3\ByChannelType\ByChannelUrl\Messages\PathChannelType;
+use \SendbirdSDK\Enums\V3\ByChannelType\ByChannelUrl\Messages\ByMessageId\SortedMetaarray\PathChannelType;
 
 final class SortedMetaarray extends UriParams
 {

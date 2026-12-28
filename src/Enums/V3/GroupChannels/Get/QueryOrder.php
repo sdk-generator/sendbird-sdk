@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace SendbirdSDK\Enums;
+namespace SendbirdSDK\Enums\V3\GroupChannels\Get;
 
 enum QueryOrder: string
 {

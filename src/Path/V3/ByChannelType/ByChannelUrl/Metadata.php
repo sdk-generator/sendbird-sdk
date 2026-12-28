@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace SendbirdSDK\Path\V3\ByChannelType\ByChannelUrl;
 
 use \SDKRuntime\Request\UriParams;
-use \SendbirdSDK\Enums\V3\ByChannelType\ByChannelUrl\Messages\PathChannelType;
+use \SendbirdSDK\Enums\V3\ByChannelType\ByChannelUrl\Metadata\PathChannelType;
 
 final class Metadata extends UriParams
 {

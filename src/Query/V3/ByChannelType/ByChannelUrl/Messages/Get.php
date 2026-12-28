@@ -5,8 +5,8 @@ namespace SendbirdSDK\Query\V3\ByChannelType\ByChannelUrl\Messages;
 
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Request\QueryParams;
-use \SendbirdSDK\Enums\{QueryOperatorFilter, SendAMessageRequestMessageType};
-use \SendbirdSDK\Enums\V3\ByChannelType\ByChannelUrl\Messages\Get\QueryIncludeReplyType;
+use \SendbirdSDK\Enums\SendAMessageRequestMessageType;
+use \SendbirdSDK\Enums\V3\ByChannelType\ByChannelUrl\Messages\Get\{QueryIncludeReplyType, QueryOperatorFilter};
 
 final class Get extends QueryParams
 {

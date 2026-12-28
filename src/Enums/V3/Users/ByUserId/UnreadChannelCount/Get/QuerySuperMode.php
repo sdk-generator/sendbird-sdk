@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace SendbirdSDK\Enums;
+namespace SendbirdSDK\Enums\V3\Users\ByUserId\UnreadChannelCount\Get;
 
 enum QuerySuperMode: string
 {

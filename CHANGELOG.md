@@ -1,9 +1,11 @@
 # Changelog
 
-## Unreleased
+## [0.6.0] — 2026-12-28
 
-- Reuse matching inline enums and parameter groups in the Runtime 4 preview. Check [enum imports](docs/OPERATIONS.md#enum-example) when upgrading.
-- Update [DTO imports](docs/OPERATIONS.md#dto-imports) for the Runtime 4 preview. Named types follow the schema and inline types follow the route.
+- **Breaking change.** Regenerate [all 92 operations](docs/OPERATIONS.md#operation-index) with SDK Generator 6.0.0. This release requires SDK Runtime 5, SDK Client 0.2 and Typed Array 2.
+- Replace the previous configuration with `SDKRuntime\Connector` and import resources from `SendbirdSDK\Api`. See the [quick start](README.md#quick-start) and [upgrade notes](README.md#upgrading-from-050).
+- Reuse matching inline enums and parameter groups. Check [enum imports](docs/OPERATIONS.md#enum-example) when upgrading.
+- Update [DTO imports](docs/OPERATIONS.md#dto-imports). Named types follow the schema and inline types follow the route.
 
 ## [0.5.0] — 2026-12-11
 

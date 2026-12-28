@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace SendbirdSDK\Path\V3\Users\ByUserId\Push\ByTokenType;
 
 use \SDKRuntime\Request\UriParams;
-use \SendbirdSDK\Enums\V3\Users\ByUserId\Push\ByTokenType\PathTokenType;
+use \SendbirdSDK\Enums\V3\Users\ByUserId\Push\ByTokenType\ByToken\PathTokenType;
 
 final class ByToken extends UriParams
 {

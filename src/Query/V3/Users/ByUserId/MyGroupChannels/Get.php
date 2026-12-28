@@ -4,8 +4,10 @@ declare(strict_types=1);
 namespace SendbirdSDK\Query\V3\Users\ByUserId\MyGroupChannels;
 
 use \SDKRuntime\Request\QueryParams;
-use \SendbirdSDK\Enums\{QueryDistinctMode, QueryMemberStateFilter, QueryOrder, QueryPublicMode, QuerySuperMode};
-use \SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\{QueryHiddenMode, QueryUnreadFilter};
+use \SendbirdSDK\Enums\V3\Users\ByUserId\MyGroupChannels\Get\{
+    QueryDistinctMode, QueryHiddenMode, QueryMemberStateFilter, QueryOrder, QueryPublicMode, QuerySuperMode,
+    QueryUnreadFilter
+};
 
 final class Get extends QueryParams
 {

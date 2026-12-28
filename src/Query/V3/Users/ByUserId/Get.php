@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace SendbirdSDK\Query\V3\Users\ByUserId;
 
 use \SDKRuntime\Request\QueryParams;
-use \SendbirdSDK\Enums\QuerySuperMode;
+use \SendbirdSDK\Enums\V3\Users\ByUserId\Get\QuerySuperMode;
 
 final class Get extends QueryParams
 {
